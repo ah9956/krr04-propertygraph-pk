@@ -1,0 +1,7 @@
+rdflib>=7.0
+owlrl>=6.0
+numpy>=1.24
+networkx>=3.0
+matplotlib>=3.7
+streamlit>=1.40
+pandas>=2.0

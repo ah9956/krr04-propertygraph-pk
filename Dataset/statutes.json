@@ -1,0 +1,84 @@
+{
+  "_meta": {
+    "description": "Statutory provisions referred to in the collected judgments. Section descriptions are short paraphrases written by the team for knowledge-graph labelling (not the official statutory text). Verify against the official Pakistan Code (pakistancode.gov.pk) / Punjab Code before relying on them."
+  },
+  "statutes": [
+    {"id": "DPLSA-1958", "label": "Displaced Persons (Land Settlement) Act, 1958", "short": "Land Settlement Act 1958", "year": 1958, "aliases": ["Land Settlement Act", "Displaced Persons (Land Settlement) Act", "DPLSA"],
+     "sections": [
+       {"id": "s2-3", "label": "Section 2(3)", "about": "Definition of agricultural land, including land and structures subservient to agriculture.", "topics": ["LandClassification"]},
+       {"id": "s5-2", "label": "Section 5(2)", "about": "Provision on the evacuee land placed in the compensation pool for settlement (as cited in 2001 SCMR 585).", "topics": ["EvacueePropertySettlement"]},
+       {"id": "s10", "label": "Section 10", "about": "Transfer/settlement of evacuee agricultural land to displaced persons holding allotments; the scheme applies to agricultural land, so land of a non-agricultural character (e.g. Ghair Mumkin house/abadi) falls outside it.", "topics": ["EvacueePropertySettlement", "LandClassification"]},
+       {"id": "s11", "label": "Section 11", "about": "Powers of the Chief Settlement Commissioner to call for and revise/cancel orders of settlement officers (basis of mukhbari/review proceedings).", "topics": ["EvacueePropertySettlement"]},
+       {"id": "s16", "label": "Section 16", "about": "Provision on rights of transferees of evacuee land (as cited in 2001 SCMR 585).", "topics": ["EvacueePropertySettlement"]}
+     ]},
+    {"id": "LRA-1967", "label": "West Pakistan Land Revenue Act, 1967", "short": "Land Revenue Act 1967", "year": 1967, "aliases": ["Land Revenue Act", "West Pakistan Land Revenue Act", "LRA"],
+     "sections": [
+       {"id": "s42", "label": "Section 42", "about": "Making of entries in the register of mutations: acquisitions of rights are reported to the Patwari, entered, and attested by a Revenue Officer in a public assembly (Majlis-e-Aam).", "topics": ["MutationProcedure"]},
+       {"id": "s42-7", "label": "Section 42(7)", "about": "Conditions for sanctioning a mutation, including identification/presence of the person whose right is being acquired from (the transferor/donor).", "topics": ["MutationProcedure"]},
+       {"id": "s52", "label": "Section 52", "about": "Presumption of truth attaching to entries in the record of rights (rebuttable).", "topics": ["MutationProcedure"]}
+     ]},
+    {"id": "CPC-1908", "label": "Code of Civil Procedure, 1908", "short": "CPC", "year": 1908, "aliases": ["CPC", "Civil Procedure Code"],
+     "sections": [
+       {"id": "s11", "label": "Section 11", "about": "Res judicata: no court shall try a matter directly and substantially in issue in a former suit between the same parties (or those claiming under them), heard and finally decided by a competent court.", "topics": ["ResJudicata"]},
+       {"id": "s12-2", "label": "Section 12(2)", "about": "Challenge to a judgment/decree on the plea of fraud, misrepresentation or want of jurisdiction.", "topics": ["FraudAndMisrepresentation"]},
+       {"id": "s35A", "label": "Section 35-A", "about": "Compensatory costs in respect of false or vexatious claims or defences.", "topics": []},
+       {"id": "s96", "label": "Section 96", "about": "Appeal from original decree.", "topics": []},
+       {"id": "s115", "label": "Section 115", "about": "Revisional jurisdiction of the High Court over subordinate courts.", "topics": ["MisreadingOfEvidence"]},
+       {"id": "O7R14", "label": "Order VII Rule 14", "about": "Production with the plaint of documents on which the plaintiff sues.", "topics": ["UnregisteredDocument"]}
+     ]},
+    {"id": "RegistrationAct-1908", "label": "Registration Act, 1908", "short": "Registration Act", "year": 1908, "aliases": ["Registration Act"],
+     "sections": [
+       {"id": "s17", "label": "Section 17", "about": "Documents of which registration is compulsory (incl. non-testamentary instruments transferring immovable property of value Rs.100 and upwards).", "topics": ["UnregisteredDocument"]},
+       {"id": "s49", "label": "Section 49", "about": "Effect of non-registration of documents required to be registered.", "topics": ["UnregisteredDocument"]}
+     ]},
+    {"id": "QSO-1984", "label": "Qanun-e-Shahadat Order, 1984", "short": "Qanun-e-Shahadat", "year": 1984, "aliases": ["Qanun-e-Shahadat", "QSO", "Evidence law"],
+     "sections": [
+       {"id": "a31", "label": "Article 31", "about": "Admissions: effect of admissions against interest as evidence (as applied in 2003 SCMR 41).", "topics": ["AdmissionAgainstInterest"]},
+       {"id": "a79", "label": "Article 79", "about": "Proof of execution of a document required by law to be attested (calling attesting witnesses).", "topics": ["AttestingWitnesses"]},
+       {"id": "a117", "label": "Article 117", "about": "Burden of proof lies on the person who asserts a fact.", "topics": ["BurdenOfProofOnBeneficiary"]},
+       {"id": "a118", "label": "Article 118", "about": "On whom the burden of proof lies (the party who would fail if no evidence were given).", "topics": ["BurdenOfProofOnBeneficiary"]},
+       {"id": "a129", "label": "Article 129", "about": "Court may presume facts, including that evidence withheld would be unfavourable to the party withholding it (adverse inference).", "topics": ["AdverseInference"]}
+     ]},
+    {"id": "TPA-1882", "label": "Transfer of Property Act, 1882", "short": "Transfer of Property Act", "year": 1882, "aliases": ["Transfer of Property Act", "TPA"],
+     "sections": [
+       {"id": "s123", "label": "Section 123", "about": "Mode of making a gift of immovable property (registered instrument).", "topics": ["EssentialsOfHiba"]},
+       {"id": "s129", "label": "Section 129", "about": "Saving: the gift provisions do not affect rules of Muhammadan law, so a hiba is governed by Muslim personal law (offer, acceptance, possession).", "topics": ["EssentialsOfHiba"]}
+     ]}
+  ],
+  "doctrines": [
+    {"id": "EssentialsOfHiba", "label": "Essentials of a valid Hiba (offer, acceptance, delivery of possession)", "aliases": ["hiba", "gift", "ijab", "qabool", "offer and acceptance", "three conditions of gift"], "category": "MuslimLawDoctrine"},
+    {"id": "DeliveryOfPossession", "label": "Delivery of possession (qabza) in gifts", "aliases": ["possession", "qabza", "physical possession", "delivery of possession"], "category": "MuslimLawDoctrine", "broader": "EssentialsOfHiba"},
+    {"id": "ConstructivePossession", "label": "Constructive possession", "aliases": ["constructive possession", "symbolic possession"], "category": "MuslimLawDoctrine", "broader": "DeliveryOfPossession"},
+    {"id": "HibaBilIwaz", "label": "Hiba-bil-Iwaz (gift for consideration)", "aliases": ["hiba-bil-iwaz", "hiba bil iwaz", "gift for consideration", "in lieu of dower", "iwaz"], "category": "MuslimLawDoctrine"},
+    {"id": "MarzUlMaut", "label": "Marz-ul-Maut (death-illness gift)", "aliases": ["marz-ul-maut", "maraz-ul-maut", "death illness", "donatio mortis causa"], "category": "MuslimLawDoctrine"},
+    {"id": "RevocationOfGift", "label": "Revocation of gift", "aliases": ["revocation", "revoke gift"], "category": "MuslimLawDoctrine"},
+    {"id": "OwnersRightToGift", "label": "Owner's right to gift property during lifetime", "aliases": ["right to gift", "deprive heirs"], "category": "MuslimLawDoctrine"},
+    {"id": "DisinheritanceOfFemaleHeirs", "label": "Gifts depriving female heirs of inheritance", "aliases": ["daughters", "sisters", "female heirs", "inheritance"], "category": "EquitableDoctrine"},
+    {"id": "ProtectionOfPardanashinWomen", "label": "Protection of illiterate / pardanashin women", "aliases": ["pardanashin", "parda nashin", "parda-nashin", "illiterate lady", "parda-observing"], "category": "EquitableDoctrine"},
+    {"id": "BurdenOfProofOnBeneficiary", "label": "Burden of proof on the beneficiary of a transaction", "aliases": ["burden of proof", "onus", "onus of proof", "beneficiary"], "category": "EvidenceDoctrine"},
+    {"id": "AdverseInference", "label": "Adverse inference from withheld evidence", "aliases": ["adverse inference", "withheld evidence"], "category": "EvidenceDoctrine"},
+    {"id": "AdmissionAgainstInterest", "label": "Admission against interest", "aliases": ["admission"], "category": "EvidenceDoctrine"},
+    {"id": "AttestingWitnesses", "label": "Proof through attesting / marginal witnesses", "aliases": ["attesting witness", "marginal witness"], "category": "EvidenceDoctrine"},
+    {"id": "UnregisteredDocument", "label": "Unregistered documents and their evidentiary value", "aliases": ["unregistered", "registration"], "category": "EvidenceDoctrine"},
+    {"id": "MisreadingOfEvidence", "label": "Interference with concurrent findings for misreading / non-reading of evidence", "aliases": ["misreading", "non-reading", "concurrent findings"], "category": "ProceduralDoctrine"},
+    {"id": "ConcurrentFindings", "label": "Deference to concurrent findings of fact", "aliases": ["concurrent findings"], "category": "ProceduralDoctrine"},
+    {"id": "NonFramingOfIssues", "label": "Effect of non-framing of issues", "aliases": ["framing of issues"], "category": "ProceduralDoctrine"},
+    {"id": "Remand", "label": "Remand of case", "aliases": ["remand"], "category": "ProceduralDoctrine"},
+    {"id": "Laches", "label": "Laches (delay)", "aliases": ["laches", "delay"], "category": "ProceduralDoctrine"},
+    {"id": "ResJudicata", "label": "Res judicata", "aliases": ["res judicata", "already decided", "previously decided", "barred by previous decision"], "category": "ProceduralDoctrine"},
+    {"id": "FraudAndMisrepresentation", "label": "Fraud and misrepresentation", "aliases": ["fraud", "misrepresentation", "fraudulent", "fake"], "category": "EquitableDoctrine"},
+    {"id": "Forgery", "label": "Forgery of documents", "aliases": ["forged", "forgery", "fake deed"], "category": "EquitableDoctrine", "broader": "FraudAndMisrepresentation"},
+    {"id": "ExcessOfAuthority", "label": "Agent acting beyond authority under power of attorney", "aliases": ["no power to sell", "beyond authority"], "category": "AgencyDoctrine"},
+    {"id": "AgentSelfDealing", "label": "Attorney transferring principal's property to self or relatives", "aliases": ["self-dealing", "transferred to his brother", "to himself"], "category": "AgencyDoctrine"},
+    {"id": "Acquiescence", "label": "Acquiescence of the principal", "aliases": ["acquiescence"], "category": "EquitableDoctrine"},
+    {"id": "BonaFidePurchaser", "label": "Protection of bona fide purchaser for value", "aliases": ["bona fide purchaser", "third party purchaser"], "category": "EquitableDoctrine"},
+    {"id": "MutationProcedure", "label": "Mutation procedure under the Land Revenue Act", "aliases": ["mutation", "intiqal", "patwari", "majlis-e-aam", "revenue record"], "category": "RevenueLawDoctrine"},
+    {"id": "LandClassification", "label": "Classification of land (agricultural vs Ghair Mumkin)", "aliases": ["ghair mumkin", "ghair mumkin house", "ghair mumkin abadi", "uncultivable", "classification", "rafah-e-aam", "jamabandi"], "category": "RevenueLawDoctrine"},
+    {"id": "EvacueePropertySettlement", "label": "Settlement of evacuee property / allotment", "aliases": ["evacuee", "allotment", "allottee", "settlement", "displaced persons", "mukhbari"], "category": "RevenueLawDoctrine"},
+    {"id": "VestedRights", "label": "Protection of vested rights", "aliases": ["vested rights"], "category": "EquitableDoctrine"},
+    {"id": "CyPres", "label": "Cy-pres doctrine", "aliases": ["cy-pres", "cy pres", "public park"], "category": "EquitableDoctrine"}
+  ],
+  "precedent_names": {
+    "PLD 1956 SC 309": "Ghulam Hassan v. Sarfaraz Khan"
+  }
+}

@@ -1,0 +1,17 @@
+Source material
+
+All judgments are from the Supreme Court of Pakistan and were read on https://pakistancaselaw.com
+(collected October 2026). The link to each judgment is stored in cases.json (field "url") and in
+the graph as pg:sourceURL.
+
+cases.json     17 judgments typed in by hand from the judgment pages. Iteration 1 uses these 12:
+               Gift (Hiba): 2016 SCMR 662, 2003 SCMR 41, 2020 SCMR 276, 2005 SCMR 911,
+                            1993 SCMR 2018, 2000 SCMR 1021
+               Power of attorney fraud: 2008 SCMR 1199, 2002 SCMR 1801, 2014 SCMR 1469
+               Khasra plot and evacuee land: 1987 SCMR 1618, 2006 SCMR 562, 1994 SCMR 456
+statutes.json  Sections of the Land Settlement Act 1958, Land Revenue Act 1967, CPC 1908,
+               Registration Act 1908, Qanun-e-Shahadat 1984 and Transfer of Property Act 1882,
+               plus the legal principles discussed in the cases.
+
+Section and principle descriptions and case summaries are our own short paraphrases, not the
+official text. Empty (null) values mean the judgment did not say it.

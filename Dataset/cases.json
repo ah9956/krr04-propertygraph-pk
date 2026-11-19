@@ -1,0 +1,557 @@
+{
+  "_meta": {
+    "description": "Structured extraction of 17 Supreme Court of Pakistan property-dispute judgments, manually collected from pakistancaselaw.com (Oct 2026). Each record was read from the judgment page and the facts were transcribed/paraphrased by the team. Fields marked null were not stated in the parts of the judgment we read.",
+    "source_site": "https://pakistancaselaw.com",
+    "collected": "2026-10-27"
+  },
+  "cases": [
+    {
+      "id": "2016-SCMR-662",
+      "citation": "2016 SCMR 662",
+      "alt_citations": ["2016 P.S.C. 381"],
+      "title": "Mst. Saadia v. Mst. Gul Bibi",
+      "appellants": ["Mst. Saadia"],
+      "respondents": ["Mst. Gul Bibi"],
+      "case_no": "Civil Appeal No. 194-P of 2010",
+      "decision_date": "2015-12-15",
+      "bench": ["Anwar Zaheer Jamali", "Amir Hani Muslim", "Iqbal Hameed-ur-Rehman"],
+      "author": "Anwar Zaheer Jamali",
+      "outcome": "AppealAllowed",
+      "outcome_text": "Civil appeal allowed; suit dismissed; concurrent findings of three courts set aside",
+      "dispute_type": "GiftDispute",
+      "url": "https://pakistancaselaw.com/case/159848/mst-saadia-vs-mst-gul-bibi-2016-p-s-c-381",
+      "location": {"village": "Mohallah Shah Faisal, Kochi Bazar", "tehsil": null, "district": "Peshawar", "province": "Khyber Pakhtunkhwa"},
+      "properties": [
+        {"key": "house-923", "class": "ResidentialHouse", "label": "House No. 923, Mohallah Shah Faisal, Kochi Bazar, Chowk Nasir Khan, Peshawar City", "khasra": null, "area": null}
+      ],
+      "transactions": [
+        {"key": "gift-1986", "type": "Hiba", "instrument": "GiftDeed", "date": "1986-07-21", "registered": false, "possession_delivered": false,
+         "from": "Mst. Fehmida Begum", "to": "Mirza Rab Nawaz", "property": "house-923", "status": "NotProved",
+         "note": "Unregistered gift deed Ex.PW-1/1; only one of four attesting witnesses examined; brothers of the donor kept living in the house until her death, so delivery of possession unproved."},
+        {"key": "gift-1995", "type": "Hiba", "instrument": "GiftDeed", "date": "1995-08-02", "registered": false, "possession_delivered": false,
+         "from": "Mirza Rab Nawaz", "to": "Mst. Gul Bibi", "property": "house-923", "status": "NotProved",
+         "note": "Unregistered gift deed Ex.PW-1/2; original never produced; marginal witnesses said donor did not sign in their presence."}
+      ],
+      "provisions": ["CPC-1908/O7R14", "CPC-1908/s96", "RegistrationAct-1908/s17", "RegistrationAct-1908/s49"],
+      "precedents": [],
+      "doctrines": ["EssentialsOfHiba", "DeliveryOfPossession", "UnregisteredDocument", "AttestingWitnesses", "MisreadingOfEvidence"],
+      "principle": "A gift must be proved independently through the three essentials of a valid hiba - offer, acceptance and delivery of possession; unregistered, withheld documents with unexamined attesting witnesses cannot establish title.",
+      "summary": "Respondent claimed a Peshawar house through two unregistered gift deeds (1986 and 1995). Supreme Court found patent misreading/non-reading of evidence by the three lower courts: originals not produced (O.VII R.14 CPC), attesting witnesses not examined, and no witness proved offer, acceptance and delivery of possession. Appeal allowed and suit dismissed."
+    },
+    {
+      "id": "2003-SCMR-41",
+      "citation": "2003 SCMR 41",
+      "alt_citations": [],
+      "title": "Muhammad Yaqoob through Legal Heirs v. Feroze Khan",
+      "appellants": ["Muhammad Yaqoob"],
+      "respondents": ["Feroze Khan"],
+      "case_no": "Civil Petition for Leave to Appeal No. 2473 of 2001",
+      "decision_date": "2002-06-30",
+      "bench": ["Javed Iqbal", "Muhammad Nawaz Abbasi"],
+      "author": "Javed Iqbal",
+      "outcome": "PetitionDismissed",
+      "outcome_text": "Petition dismissed; leave refused; concurrent findings that gift was invalid upheld",
+      "dispute_type": "GiftDispute",
+      "url": "https://pakistancaselaw.com/case/94783/muhammad-yaqoob-through-legal-heirs-vs-feroze-khan-2003-scmr-41",
+      "location": {"village": "Dhudhial", "tehsil": "Chakwal", "district": "Jhelum", "province": "Punjab"},
+      "properties": [
+        {"key": "land-dhudhial", "class": "AgriculturalLand", "label": "Land of Sher Zaman at village Dhudhial, Tehsil Chakwal", "khasra": null, "area": null}
+      ],
+      "transactions": [
+        {"key": "hiba-mutation", "type": "Hiba", "instrument": "GiftMutation", "date": null, "registered": null, "possession_delivered": false,
+         "from": "Sher Zaman", "to": "Muhammad Yaqoob", "property": "land-dhudhial", "status": "Void",
+         "note": "Hiba mutation challenged as forged and fictitious; courts found no delivery of possession; admission against interest regarding lack of possession given weight."}
+      ],
+      "provisions": ["QSO-1984/a31"],
+      "precedents": ["PLD 1964 SC 143"],
+      "doctrines": ["EssentialsOfHiba", "DeliveryOfPossession", "AdmissionAgainstInterest", "MutationProcedure"],
+      "principle": "Delivery of possession is an essential ingredient of a valid gift under Islamic law; without it the hiba (and its mutation) cannot stand.",
+      "summary": "Respondents challenged a hiba mutation in favour of the petitioner as forged. All lower courts held no valid gift or delivery of possession was made by donor Sher Zaman. Supreme Court refused leave, holding the concurrent findings unexceptionable."
+    },
+    {
+      "id": "2018-SCMR-2080",
+      "citation": "2018 SCMR 2080",
+      "alt_citations": ["2019 PLJ SC 34", "2019 P.S.C 747"],
+      "title": "Wali Muhammad Khan v. Mst. Amina",
+      "appellants": ["Wali Muhammad Khan"],
+      "respondents": ["Mst. Amina"],
+      "case_no": "Civil Appeal No. 175-P of 2011",
+      "decision_date": "2018-08-15",
+      "bench": ["Qazi Faez Isa", "Yahya Afridi"],
+      "author": "Qazi Faez Isa",
+      "outcome": "AppealDismissed",
+      "outcome_text": "Appeal dismissed; High Court judgment holding the gift not established upheld",
+      "dispute_type": "GiftDispute",
+      "url": "https://pakistancaselaw.com/case/170546/wali-muhammad-khan-vs-mst-amina-2018-scmr-2080",
+      "location": {"village": null, "tehsil": null, "district": "Mardan", "province": "Khyber Pakhtunkhwa"},
+      "properties": [
+        {"key": "property-mst-pari", "class": "AgriculturalLand", "label": "Entire property of Mst. Pari (Mardan)", "khasra": null, "area": null}
+      ],
+      "transactions": [
+        {"key": "gift-to-sons", "type": "Hiba", "instrument": "GiftMutation", "date": null, "registered": null, "possession_delivered": null,
+         "from": "Mst. Pari", "to": "Wali Muhammad Khan", "property": "property-mst-pari", "status": "NotProved",
+         "note": "Elderly, illiterate, parda-observing mother allegedly gifted all property to sons, excluding daughters; original document not produced and donor identity not verified."}
+      ],
+      "provisions": ["CPC-1908/s115", "QSO-1984/a117", "QSO-1984/a118", "LRA-1967/s42-7"],
+      "precedents": [],
+      "doctrines": ["ProtectionOfPardanashinWomen", "BurdenOfProofOnBeneficiary", "EssentialsOfHiba", "MutationProcedure", "DisinheritanceOfFemaleHeirs"],
+      "principle": "The beneficiary of a gift from an elderly, illiterate, parda-observing woman bears the burden of proving it; courts must be extremely cautious with gifts that deprive female heirs of inheritance.",
+      "summary": "Sons claimed their mother Mst. Pari gifted them her whole property. Supreme Court held the gift not established: burden lay on the sons, original document not produced, identity of donor not verified. High Court rightly used revisional jurisdiction under s.115 CPC."
+    },
+    {
+      "id": "2020-SCMR-276",
+      "citation": "2020 SCMR 276",
+      "alt_citations": ["2020 P SC 704"],
+      "title": "Muhammad Sarwar v. Mumtaz Bibi",
+      "appellants": ["Muhammad Sarwar"],
+      "respondents": ["Mumtaz Bibi"],
+      "case_no": "Civil Petition No. 1950-L of 2018",
+      "decision_date": "2019-10-03",
+      "bench": ["Umar Ata Bandial", "Faisal Arab", "Ijaz ul Ahsan"],
+      "author": "Ijaz ul Ahsan",
+      "outcome": "PetitionDismissed",
+      "outcome_text": "Petition dismissed; leave refused; gift mutation held fraudulent",
+      "dispute_type": "GiftDispute",
+      "url": "https://pakistancaselaw.com/case/176979/muhammad-sarwar-vs-mumtaz-bibi-2020-scmr-276",
+      "location": {"village": "Mandiala", "tehsil": "Pasrur", "district": "Sialkot", "province": "Punjab"},
+      "properties": [
+        {"key": "land-mandiala", "class": "AgriculturalLand", "label": "Father's land at Mouza Mandiala, Tehsil Pasrur (52 Kanals 01 Marla)", "khasra": null, "area": "52 Kanals 01 Marla"}
+      ],
+      "transactions": [
+        {"key": "oral-gift-mutation", "type": "Hiba", "instrument": "GiftMutation", "date": null, "registered": false, "possession_delivered": null,
+         "from": "Father of the parties", "to": "Muhammad Sarwar", "property": "land-mandiala", "status": "Void",
+         "note": "Oral gift; date, time, place and witnesses never specified; mutation not sanctioned in Majlis-e-Aam; death certificate showed donor died months before the mutation was entered."}
+      ],
+      "provisions": ["LRA-1967/s42", "QSO-1984/a129"],
+      "precedents": [],
+      "doctrines": ["BurdenOfProofOnBeneficiary", "MutationProcedure", "ProtectionOfPardanashinWomen", "AdverseInference", "EssentialsOfHiba", "DisinheritanceOfFemaleHeirs"],
+      "principle": "The beneficiary must prove every ingredient of an oral gift with cogent evidence (date, time, place, witnesses); mutations must be sanctioned in Majlis-e-Aam under s.42 Land Revenue Act 1967; withholding material witnesses invites adverse inference under Art.129 QSO.",
+      "summary": "Two pardanashin sisters sued their brother over a gift mutation of their father's land. Supreme Court upheld the High Court: the brother never specified the gift's particulars, the mutation was not sanctioned in a public assembly, and the father had died before the mutation was entered."
+    },
+    {
+      "id": "1991-SCMR-897",
+      "citation": "1991 SCMR 897",
+      "alt_citations": [],
+      "title": "Mst. Mehr Bhari v. Mst. Bhag Bhari",
+      "appellants": ["Mst. Mehr Bhari"],
+      "respondents": ["Mst. Bhag Bhari"],
+      "case_no": "Civil Appeal No. 36 of 1988",
+      "decision_date": "1991-02-13",
+      "bench": ["Shafiur Rahman", "Ali Hussain Qazilbash"],
+      "author": "Shafiur Rahman",
+      "outcome": "AppealDismissed",
+      "outcome_text": "Appeal dismissed; gift upheld as valid Hiba-bil-Iwaz",
+      "dispute_type": "GiftDispute",
+      "url": "https://pakistancaselaw.com/case/49706/mst-mehr-bhari-vs-mst-bhag-bhari-1991-scmr-897",
+      "location": {"village": null, "tehsil": null, "district": null, "province": "Punjab"},
+      "properties": [
+        {"key": "land-amir-khan", "class": "AgriculturalLand", "label": "Agricultural land of Amir Khan (61 Kanals 3 Marlas)", "khasra": null, "area": "61 Kanals 3 Marlas"}
+      ],
+      "transactions": [
+        {"key": "hiba-bil-iwaz", "type": "HibaBilIwaz", "instrument": "GiftDeed", "date": null, "registered": true, "possession_delivered": null,
+         "from": "Amir Khan", "to": "Mst. Bhag Bhari", "property": "land-amir-khan", "status": "Valid", "consideration": "Marriage of the donee to the donor's son",
+         "note": "Registered gift deed in consideration of marriage; recital of delivery of possession in registered deed binding on the donor given the fiduciary relationship."}
+      ],
+      "provisions": ["CPC-1908/s35A"],
+      "precedents": ["PLD 1956 SC 309", "PLD 1968 Lahore 1"],
+      "doctrines": ["HibaBilIwaz", "DeliveryOfPossession", "RevocationOfGift"],
+      "principle": "Marriage is valid consideration (iwaz) for a Hiba-bil-Iwaz; such a gift is complete without the strict delivery of possession required for a simple hiba.",
+      "summary": "A donor gifted land by registered deed to his prospective daughter-in-law in consideration of marriage, then sued to revoke it for want of possession. Supreme Court held it a valid Hiba-bil-Iwaz: marriage was valid iwaz and the deed's possession recital bound the donor."
+    },
+    {
+      "id": "2004-PLD-SC-10",
+      "citation": "PLD 2004 SC 10",
+      "alt_citations": ["2004 PLD Supreme Court 10"],
+      "title": "Ashiq Ali v. Mst. Zamir Fatima",
+      "appellants": ["Ashiq Ali"],
+      "respondents": ["Mst. Zamir Fatima"],
+      "case_no": "Civil Petition No. 2584-L of 2000",
+      "decision_date": "2003-02-28",
+      "bench": ["Javed Iqbal", "Faqir Muhammad Khokhar"],
+      "author": "Javed Iqbal",
+      "outcome": "LeaveRefused",
+      "outcome_text": "Leave refused; gift in lieu of dower upheld against later purchasers",
+      "dispute_type": "GiftDispute",
+      "url": "https://pakistancaselaw.com/case/96466/ashiq-ali-vs-mst-zamir-fatima-2004-pld-supreme-court-10",
+      "location": {"village": null, "tehsil": null, "district": null, "province": "Punjab"},
+      "properties": [
+        {"key": "house-zamir-fatima", "class": "ResidentialHouse", "label": "House gifted to Mst. Zamir Fatima in lieu of dower", "khasra": null, "area": null}
+      ],
+      "transactions": [
+        {"key": "hiba-in-lieu-of-dower", "type": "HibaBilIwaz", "instrument": "Nikahnama", "date": "1986-01-01", "registered": null, "possession_delivered": null,
+         "from": "Husband of Mst. Zamir Fatima", "to": "Mst. Zamir Fatima", "property": "house-zamir-fatima", "status": "Valid", "consideration": "Dower (haq mehr)",
+         "note": "Gift recorded in the Nikahnama in 1986 in lieu of dower (year only reported)."},
+        {"key": "sale-1994", "type": "Sale", "instrument": "SaleDeed", "date": "1994-01-01", "registered": null, "possession_delivered": null,
+         "from": "Husband of Mst. Zamir Fatima", "to": "Ashiq Ali", "property": "house-zamir-fatima", "status": "Void",
+         "note": "Later purported sale of the same house (1994) could not defeat the earlier Hiba-bil-Iwaz."}
+      ],
+      "provisions": [],
+      "precedents": ["PLD 1965 SC 434"],
+      "doctrines": ["HibaBilIwaz", "DeliveryOfPossession", "Remand"],
+      "principle": "Delivery of physical possession is not an essential ingredient to complete a Hiba-bil-Iwaz (gift for consideration such as dower).",
+      "summary": "Husband gifted a house to his wife in lieu of dower (Nikahnama, 1986) and later sold it (1994). Supreme Court held possession unnecessary for Hiba-bil-Iwaz and refused remand sought to cure the petitioners' own default."
+    },
+    {
+      "id": "2000-SCMR-1021",
+      "citation": "2000 SCMR 1021",
+      "alt_citations": ["2000 C.L.R 1601"],
+      "title": "Mst. Hajran Bibi v. Mst. Maryam Bibi",
+      "appellants": ["Mst. Hajran Bibi"],
+      "respondents": ["Mst. Maryam Bibi"],
+      "case_no": "Civil Petitions Nos. 27-L and 28-L of 1999",
+      "decision_date": "1999-11-22",
+      "bench": ["Saiduzzaman Siddiqui", "Sh. Riaz Ahmed", "Ch. Muhammad Arif"],
+      "author": "Ch. Muhammad Arif",
+      "outcome": "PetitionDismissed",
+      "outcome_text": "Petitions dismissed; gift mutations upheld",
+      "dispute_type": "GiftDispute",
+      "url": "https://pakistancaselaw.com/case/81529/mst-hajran-bibi-and-anothers-vs-mst-maryam-bibi-and-anothers-2000-scmr-1021",
+      "location": {"village": null, "tehsil": null, "district": "Khushab", "province": "Punjab"},
+      "properties": [
+        {"key": "land-chhotey-khan", "class": "AgriculturalLand", "label": "Agricultural land of Chhotey Khan, District Khushab (gifts of 40 and 120 Kanals)", "khasra": null, "area": "40 Kanals + 120 Kanals"}
+      ],
+      "transactions": [
+        {"key": "gift-mutations-1984", "type": "Hiba", "instrument": "GiftMutation", "date": "1984-01-01", "registered": null, "possession_delivered": true,
+         "from": "Chhotey Khan", "to": "Wife and brother-in-law of Chhotey Khan", "property": "land-chhotey-khan", "status": "Valid",
+         "note": "Gift mutations sanctioned in 1984 (year only reported); constructive possession accepted; donee's presence at sanction not required."}
+      ],
+      "provisions": ["CPC-1908/s96", "LRA-1967/s42-7"],
+      "precedents": [],
+      "doctrines": ["EssentialsOfHiba", "ConstructivePossession", "MutationProcedure", "OwnersRightToGift"],
+      "principle": "An owner may gift property during lifetime even if heirs are deprived; under s.42(7) Land Revenue Act 1967 the presence of the donor (person whose right is acquired), not the donee, is required when a mutation is sanctioned.",
+      "summary": "Heirs challenged gifts of agricultural land by Chhotey Khan to his wife and brother-in-law. Supreme Court upheld the gifts: owner's absolute right to gift in lifetime, and s.42(7) LRA requires the donor's presence, not the donee's."
+    },
+    {
+      "id": "1993-SCMR-2018",
+      "citation": "1993 SCMR 2018",
+      "alt_citations": [],
+      "title": "Fazal Muhammad Bhatti v. Mst. Saeeda Akhtar",
+      "appellants": ["Fazal Muhammad Bhatti"],
+      "respondents": ["Mst. Saeeda Akhtar"],
+      "case_no": null,
+      "decision_date": "1992-12-02",
+      "bench": ["Shafiur Rahman", "Sajjad Ali Shah"],
+      "author": "Shafiur Rahman",
+      "outcome": "AppealDismissed",
+      "outcome_text": "Appeal dismissed; gift of house upheld",
+      "dispute_type": "GiftDispute",
+      "url": "https://pakistancaselaw.com/case/55469/fazal-muhammad-bhatti-and-anothers-vs-mst-saeeda-akhtar-and-2-1993-scmr-2018",
+      "location": {"village": null, "tehsil": null, "district": null, "province": null},
+      "properties": [
+        {"key": "unoccupied-house", "class": "ResidentialHouse", "label": "Unoccupied house gifted by the plaintiffs' late mother", "khasra": null, "area": null}
+      ],
+      "transactions": [
+        {"key": "gift-deed-mother", "type": "Hiba", "instrument": "GiftDeed", "date": null, "registered": null, "possession_delivered": true,
+         "from": "Late mother of the plaintiffs", "to": "Mst. Saeeda Akhtar", "property": "unoccupied-house", "status": "Valid",
+         "note": "Marz-ul-maut (death-illness) alleged but rejected; for an unoccupied house, acceptance of the gift sufficiently established delivery of possession."}
+      ],
+      "provisions": [],
+      "precedents": ["PLD 1971 SC 82"],
+      "doctrines": ["EssentialsOfHiba", "DeliveryOfPossession", "MarzUlMaut", "NonFramingOfIssues"],
+      "principle": "Non-framing of a specific issue is inconsequential where parties knew the controversy and led evidence; for a gift of an unoccupied house, acceptance can establish delivery of possession.",
+      "summary": "Plaintiffs challenged their mother's gift deed as made in death-illness and without possession. Supreme Court upheld the gift: no marz-ul-maut, and possession of an unoccupied house was established through acceptance."
+    },
+    {
+      "id": "2005-SCMR-911",
+      "citation": "2005 SCMR 911",
+      "alt_citations": ["K.L.R. 2004 S.C. 74"],
+      "title": "Khalil Ahmad v. Abdul Jabbar Khan",
+      "appellants": ["Khalil Ahmad"],
+      "respondents": ["Abdul Jabbar Khan"],
+      "case_no": "Civil Petition for Leave to Appeal No. 691/L of 2000",
+      "decision_date": "2003-04-07",
+      "bench": ["Tanvir Ahmed Khan", "Khalil-ur-Rehman Ramday"],
+      "author": "Khalil-ur-Rehman Ramday",
+      "outcome": "AppealAllowed",
+      "outcome_text": "Appeal allowed; concurrent findings reversed; gift mutation upheld",
+      "dispute_type": "GiftDispute",
+      "url": "https://pakistancaselaw.com/case/104238/khalil-ahmad-vs-abdul-jabbar-khan-2005-scmr-911",
+      "location": {"village": "Tibba", "tehsil": "Mailsi", "district": "Vehari", "province": "Punjab"},
+      "properties": [
+        {"key": "land-tibba", "class": "AgriculturalLand", "label": "Land at Mauza Tibba, Tehsil Mailsi (128 Kanals 12 Marlas)", "khasra": null, "area": "128 Kanals 12 Marlas"}
+      ],
+      "transactions": [
+        {"key": "gift-mutation-grandson", "type": "Hiba", "instrument": "GiftMutation", "date": null, "registered": null, "possession_delivered": true,
+         "from": "Maternal grandfather of Khalil Ahmad", "to": "Khalil Ahmad", "property": "land-tibba", "status": "Valid",
+         "note": "Donor was mentally sound and not in marz-ul-maut; gift made before independent witnesses (a Lambardar and a Councillor)."}
+      ],
+      "provisions": ["LRA-1967/s42", "LRA-1967/s42-7"],
+      "precedents": [],
+      "doctrines": ["MutationProcedure", "MarzUlMaut", "MisreadingOfEvidence", "EssentialsOfHiba"],
+      "principle": "Reporting an acquisition to the Patwari under s.42 Land Revenue Act 1967 is a ministerial act; non-appearance before the Patwari does not invalidate a mutation properly attested before the Revenue Officer.",
+      "summary": "Collaterals had obtained concurrent decrees declaring a grandfather's gift mutation to his maternal grandson void. Supreme Court reversed for gross misreading of evidence: donor sound and gift witnessed by independent persons."
+    },
+    {
+      "id": "2008-SCMR-1199",
+      "citation": "2008 SCMR 1199",
+      "alt_citations": [],
+      "title": "Zeb Ellahi alias Zeba v. Muhammad Ramzan",
+      "appellants": ["Zeb Ellahi alias Zeba"],
+      "respondents": ["Muhammad Ramzan"],
+      "case_no": "Civil Petition No. 3173-L of 2000",
+      "decision_date": "2005-06-01",
+      "bench": ["Falak Sher", "Tassaduq Hussain Jillani"],
+      "author": "Tassaduq Hussain Jillani",
+      "outcome": "PetitionDismissed",
+      "outcome_text": "Petition dismissed; leave refused; power of attorney and sale deed declared fraudulent and void",
+      "dispute_type": "PowerOfAttorneyDispute",
+      "url": "https://pakistancaselaw.com/case/123829/zeb-ellahi-alias-zeba-vs-muhammad-ramzan-2008-scmr-1199",
+      "location": {"village": null, "tehsil": null, "district": null, "province": "Punjab"},
+      "properties": [
+        {"key": "land-ramzan", "class": "AgriculturalLand", "label": "Land of the respondents sold under the disputed power of attorney", "khasra": null, "area": null}
+      ],
+      "transactions": [
+        {"key": "general-poa", "type": "PowerOfAttorney", "instrument": "GeneralPowerOfAttorney", "date": null, "registered": null, "possession_delivered": null,
+         "from": "Muhammad Ramzan", "to": "Attorney (petitioners' side)", "property": "land-ramzan", "status": "Void", "power_to_sell": false,
+         "note": "Thumb impressions obtained on blank papers on the pretext of land redemption; certified copy from Registrar's office contained no power to sell; thumb impressions irregular."},
+        {"key": "sale-to-brother", "type": "Sale", "instrument": "SaleDeed", "date": null, "registered": null, "possession_delivered": null,
+         "from": "Attorney (petitioners' side)", "to": "Real brother of the attorney", "property": "land-ramzan", "status": "Void", "beneficiary_relation": "brother of attorney",
+         "note": "Attorney transferred the property to his own real brother."}
+      ],
+      "provisions": [],
+      "precedents": [],
+      "doctrines": ["FraudAndMisrepresentation", "ExcessOfAuthority", "AgentSelfDealing", "ConcurrentFindings"],
+      "principle": "A sale by an attorney under a power of attorney obtained by fraud and conferring no power to sell - especially a transfer to the attorney's own relative - is void.",
+      "summary": "Respondents' thumb impressions were obtained on blank papers; the resulting general power of attorney had no power to sell, yet the attorney sold the land to his real brother. Concurrent findings of fraud upheld; leave refused."
+    },
+    {
+      "id": "2002-SCMR-1801",
+      "citation": "2002 SCMR 1801",
+      "alt_citations": [],
+      "title": "Ghulam Muhammad v. Farooq Ahmed",
+      "appellants": ["Ghulam Muhammad"],
+      "respondents": ["Farooq Ahmed"],
+      "case_no": "Civil Petition No. 1521 of 1999",
+      "decision_date": "2001-11-28",
+      "bench": ["Munir A. Sheikh", "Rana Bhagwandas", "Abdul Hameed Dogar"],
+      "author": "Munir A. Sheikh",
+      "outcome": "LeaveRefused",
+      "outcome_text": "Leave refused; power of attorney and sale to the lady's brother held fraudulent",
+      "dispute_type": "PowerOfAttorneyDispute",
+      "url": "https://pakistancaselaw.com/case/89262/ghulam-muhammad-vs-farooq-ahmed-2002-scmr-1801",
+      "location": {"village": null, "tehsil": null, "district": null, "province": null},
+      "properties": [
+        {"key": "inherited-land", "class": "AgriculturalLand", "label": "Inherited land of an illiterate pardanashin lady", "khasra": null, "area": null}
+      ],
+      "transactions": [
+        {"key": "poa-pardanashin", "type": "PowerOfAttorney", "instrument": "GeneralPowerOfAttorney", "date": null, "registered": null, "possession_delivered": null,
+         "from": "Illiterate pardanashin lady (predecessor of respondents)", "to": "Ghulam Muhammad", "property": "inherited-land", "status": "Void", "principal_pardanashin": true,
+         "note": "No husband or sons present at execution; beneficiary of the sale was the lady's own brother."},
+        {"key": "sale-to-brother", "type": "Sale", "instrument": "SaleDeed", "date": null, "registered": null, "possession_delivered": null,
+         "from": "Illiterate pardanashin lady (predecessor of respondents)", "to": "Ghulam Muhammad", "property": "inherited-land", "status": "Void", "beneficiary_relation": "brother of principal",
+         "note": "Sale of inherited land to her brother under the impugned power of attorney."}
+      ],
+      "provisions": [],
+      "precedents": [],
+      "doctrines": ["ProtectionOfPardanashinWomen", "FraudAndMisrepresentation", "BurdenOfProofOnBeneficiary", "ConcurrentFindings"],
+      "principle": "Transactions with illiterate pardanashin women demand extreme caution; absence of close male relatives at execution plus a relative as beneficiary strongly supports a presumption of fraud.",
+      "summary": "An illiterate pardanashin lady's land was sold to her brother through a power of attorney. Courts found fraud and misrepresentation; Supreme Court refused leave, stressing extreme caution in such transactions."
+    },
+    {
+      "id": "2014-SCMR-1469",
+      "citation": "2014 SCMR 1469",
+      "alt_citations": ["2014 NLR Civil 445", "2014 PSC 1398"],
+      "title": "Mst. Zaitoon Begum v. Nazar Hussain",
+      "appellants": ["Mst. Zaitoon Begum"],
+      "respondents": ["Nazar Hussain"],
+      "case_no": "Civil Appeals Nos. 1181-1182 of 2007",
+      "decision_date": "2014-05-13",
+      "bench": ["Sarmad Jalal Osmany", "Dost Muhammad Khan"],
+      "author": "Dost Muhammad Khan",
+      "outcome": "AppealDismissed",
+      "outcome_text": "Appeals dismissed; registered power of attorney and sale to bona fide purchaser upheld",
+      "dispute_type": "PowerOfAttorneyDispute",
+      "url": "https://pakistancaselaw.com/case/213956/mst-zaitoon-begum-versus-nazar-hussain-2014-scmr-1469",
+      "location": {"village": null, "tehsil": null, "district": "Sialkot", "province": "Punjab"},
+      "properties": [
+        {"key": "property-zaitoon", "class": "AgriculturalLand", "label": "Property of Mst. Zaitoon Begum sold under registered general power of attorney", "khasra": null, "area": null}
+      ],
+      "transactions": [
+        {"key": "registered-poa", "type": "PowerOfAttorney", "instrument": "GeneralPowerOfAttorney", "date": null, "registered": true, "possession_delivered": null,
+         "from": "Mst. Zaitoon Begum", "to": "Attorney of Mst. Zaitoon Begum", "property": "property-zaitoon", "status": "Valid", "principal_pardanashin": true, "power_to_sell": true,
+         "note": "Execution admitted before the Sub-Registrar; plaintiff took mutually inconsistent stances; fraud not proved."},
+        {"key": "sale-bona-fide", "type": "Sale", "instrument": "SaleDeed", "date": null, "registered": true, "possession_delivered": null,
+         "from": "Attorney of Mst. Zaitoon Begum", "to": "Nazar Hussain", "property": "property-zaitoon", "status": "Valid", "beneficiary_relation": "unrelated bona fide purchaser",
+         "note": "Dispute over internal accounting of sale price between principal and agent cannot prejudice a bona fide third-party purchaser."}
+      ],
+      "provisions": ["CPC-1908/s12-2"],
+      "precedents": ["PLD 1990 SC 642", "2004 SCMR 1370", "2009 SCMR 40", "PLD 1983 SC 53"],
+      "doctrines": ["ProtectionOfPardanashinWomen", "FraudAndMisrepresentation", "BonaFidePurchaser", "ConcurrentFindings"],
+      "principle": "Protection of illiterate/parda-nashin ladies is not a licence for false or conflicting claims; a bona fide purchaser is not prejudiced by a principal-agent dispute over sale proceeds.",
+      "summary": "A parda-nashin lady challenged a registered general power of attorney and the sale made under it. Supreme Court held fraud unproved (execution admitted before Sub-Registrar, inconsistent stances) and protected the bona fide purchaser."
+    },
+    {
+      "id": "2017-SCMR-626",
+      "citation": "2017 SCMR 626",
+      "alt_citations": [],
+      "title": "S.K. Shah through LRs v. Jamaluddin",
+      "appellants": ["S.K. Shah"],
+      "respondents": ["Jamaluddin"],
+      "case_no": "Civil Appeal No. 168-K of 2015",
+      "decision_date": "2017-02-20",
+      "bench": ["Maqbool Baqar", "Faisal Arab"],
+      "author": "Faisal Arab",
+      "outcome": "AppealDismissed",
+      "outcome_text": "Appeal dismissed; sale deed by attorney upheld; forgery not proved",
+      "dispute_type": "PowerOfAttorneyDispute",
+      "url": "https://pakistancaselaw.com/case/165892/s-k-shah-through-lrs-vs-jamaluddin-2017-scmr-626",
+      "location": {"village": null, "tehsil": null, "district": "Karachi", "province": "Sindh"},
+      "properties": [
+        {"key": "karachi-property", "class": "UrbanProperty", "label": "Property in Karachi claimed by S.K. Shah and Jamaluddin", "khasra": null, "area": null}
+      ],
+      "transactions": [
+        {"key": "poa-saleem", "type": "PowerOfAttorney", "instrument": "GeneralPowerOfAttorney", "date": null, "registered": null, "possession_delivered": null,
+         "from": "S.K. Shah", "to": "Muhammad Saleem", "property": "karachi-property", "status": "Valid", "power_to_sell": true,
+         "note": "Alleged forgery not proved; attorney controlled the property, made improvements and collected rent for years without resistance."},
+        {"key": "sale-jamaluddin", "type": "Sale", "instrument": "SaleDeed", "date": null, "registered": true, "possession_delivered": true,
+         "from": "Muhammad Saleem", "to": "Jamaluddin", "property": "karachi-property", "status": "Valid", "beneficiary_relation": "purchaser",
+         "note": "Registered sale deed executed by the attorney in favour of the respondent."}
+      ],
+      "provisions": [],
+      "precedents": [],
+      "doctrines": ["Forgery", "ConcurrentFindings", "Acquiescence"],
+      "principle": "A principal who for years acquiesced in his attorney's control of property cannot later succeed on bare allegations of forgery of the power of attorney.",
+      "summary": "Appellant alleged the power of attorney under which his property in Karachi was sold was forged. Concurrent findings for the purchaser upheld: the attorney had openly managed the property for years without objection."
+    },
+    {
+      "id": "1987-SCMR-1618",
+      "citation": "1987 SCMR 1618",
+      "alt_citations": [],
+      "title": "Hakim Ghulam Rasul v. Karam Hussain Shah",
+      "appellants": ["Hakim Ghulam Rasul"],
+      "respondents": ["Karam Hussain Shah"],
+      "case_no": "Civil Appeal No. 265 of 1977",
+      "decision_date": "1987-06-07",
+      "bench": ["Muhammad Haleem", "Shafiur Rahman", "Zaffar Hussain Mirza", "Ali Hussain Qazilbash"],
+      "author": "Ali Hussain Qazilbash",
+      "outcome": "AppealDismissed",
+      "outcome_text": "Appeal dismissed; High Court order remanding the case to the Chief Settlement Commissioner upheld",
+      "dispute_type": "EvacueeLandDispute",
+      "url": "https://pakistancaselaw.com/case/36156/hakim-ghulam-rasul-vs-karam-hussain-shah-1987-scmr-1618",
+      "location": {"village": "Khokharke", "tehsil": "Gujranwala", "district": "Gujranwala", "province": "Punjab"},
+      "properties": [
+        {"key": "khasra-681-108-1-2", "class": "LandParcel", "label": "Khasra No. 681/108/1/2, village Khokharke", "khasra": "681/108/1/2", "area": "4 Marlas"},
+        {"key": "khasra-736-257", "class": "LandParcel", "label": "Khasra No. 736/257, village Khokharke", "khasra": "736/257", "area": "15 Marlas"},
+        {"key": "khasra-737-257", "class": "LandParcel", "label": "Khasra No. 737/257, village Khokharke", "khasra": "737/257", "area": "15 Marlas", "alleged_classification": "GhairMumkinHouse", "classification_examined": false},
+        {"key": "khasra-856-544-502-3", "class": "LandParcel", "label": "Khasra No. 856/544/502/3, village Khokharke", "khasra": "856/544/502/3", "area": "4.5 Marlas"}
+      ],
+      "transactions": [
+        {"key": "allotment-1959", "type": "Allotment", "instrument": "AllotmentOrder", "date": "1959-02-06", "registered": null, "possession_delivered": null,
+         "from": "Settlement authorities", "to": "Faqiria", "property": ["khasra-681-108-1-2", "khasra-736-257", "khasra-737-257", "khasra-856-544-502-3"], "status": "Valid",
+         "note": "Allotted 6-2-1959, confirmed 7-3-1959; inherited by sole heir Farid."},
+        {"key": "sale-1959", "type": "Sale", "instrument": "SaleMutation", "date": "1959-05-19", "registered": null, "possession_delivered": true,
+         "from": "Farid", "to": "Hakim Ghulam Rasul", "property": ["khasra-681-108-1-2", "khasra-736-257", "khasra-737-257", "khasra-856-544-502-3"], "status": "Unexamined",
+         "note": "Sale mutation attested 19-5-1959; appellant allegedly built a house on the suit land. Transfer of Khasra 737/257 challenged by mukhbari application as Ghair Mumkin house."}
+      ],
+      "prior_proceedings": [
+        {"key": "proceedings-1963", "label": "1963 settlement proceedings: Qazi Ibrahim v. Ghulam Rasul", "year": 1963, "parcels": ["khasra-736-257"], "parties": ["Qazi Ibrahim", "Hakim Ghulam Rasul"],
+         "note": "Appeal against confirmation rejected by Deputy Rehabilitation Commissioner (Land) on 1-4-1963; revision dismissed 1963. Related to Khasra No. 736/257 (15 Marlas) only."}
+      ],
+      "claims": [
+        {"key": "mukhbari-claim", "label": "Mukhbari application of respondents 1 and 2 against Khasra No. 737/257", "parcels": ["khasra-737-257"], "parties": ["Karam Hussain Shah", "Hakim Ghulam Rasul"],
+         "ground": "Khasra No. 737/257 is a Ghair Mumkin house and could not be transferred under the Displaced Persons (Land Settlement) Act 1958",
+         "dismissed_on_prior_decision_by": "Deputy Commissioner exercising powers of the Chief Settlement Commissioner (1969)",
+         "supreme_court_view": "Settlement authorities misdirected themselves: the 1963 proceedings concerned Khasra No. 736/257, not 737/257; the Ghair Mumkin status/transferability of 737/257 was never considered, so remand was justified."}
+      ],
+      "provisions": ["DPLSA-1958/s10", "DPLSA-1958/s11", "CPC-1908/s11"],
+      "precedents": [],
+      "doctrines": ["ResJudicata", "LandClassification", "EvacueePropertySettlement", "Remand"],
+      "principle": "A claim cannot be thrown out on the basis of earlier proceedings whose subject matter was a different plot; where the statutory question of whether land is Ghair Mumkin (and so not transferable under the 1958 Act) was never examined, remand is justified.",
+      "summary": "Land in village Khokharke (Gujranwala) allotted in 1959 was sold to the appellant. Respondents claimed Khasra 737/257 was a Ghair Mumkin house not transferable under the 1958 Act. Settlement authorities dismissed the claim as already decided in 1963 proceedings, but those concerned Khasra 736/257. Supreme Court upheld the High Court's remand; it did not itself decide that 737/257 was Ghair Mumkin."
+    },
+    {
+      "id": "1994-SCMR-456",
+      "citation": "1994 SCMR 456",
+      "alt_citations": [],
+      "title": "Capt. Asmat Hayat Khan v. Yousaf Masih",
+      "appellants": ["Capt. Asmat Hayat Khan"],
+      "respondents": ["Yousaf Masih"],
+      "case_no": "Civil Appeal No. 802 of 1984",
+      "decision_date": "1991-01-22",
+      "bench": ["Abdul Shakurul Salam", "Muhammad Afzal Lone"],
+      "author": null,
+      "outcome": "AppealDismissed",
+      "outcome_text": "Appeal dismissed; allotment of Ghair Mumkin Abadi land set aside",
+      "dispute_type": "EvacueeLandDispute",
+      "url": "https://pakistancaselaw.com/case/58493/capt-asmat-hayat-khan-vs-yousaf-masih-1994-scmr-456",
+      "location": {"village": null, "tehsil": null, "district": "Sargodha", "province": "Punjab"},
+      "properties": [
+        {"key": "khasra-69-67-38", "class": "LandParcel", "label": "Khasra No. 69/67/38 and adjoining land (16 Kanals 10 Marlas) with residential houses, District Sargodha", "khasra": "69/67/38", "area": "16 Kanals 10 Marlas", "recorded_classification": "GhairMumkinAbadi"}
+      ],
+      "transactions": [
+        {"key": "allotment-asmat", "type": "Allotment", "instrument": "AllotmentOrder", "date": null, "registered": null, "possession_delivered": null,
+         "from": "Settlement authorities", "to": "Capt. Asmat Hayat Khan", "property": "khasra-69-67-38", "status": "Void",
+         "note": "Land recorded as Ghair Mumkin Abadi in the Special Jamabandi; residential houses not shown to be subservient to agriculture under s.2(3); allotment void."}
+      ],
+      "provisions": ["DPLSA-1958/s2-3", "DPLSA-1958/s11"],
+      "precedents": [],
+      "doctrines": ["LandClassification", "EvacueePropertySettlement", "Laches"],
+      "principle": "Whether construction is subservient to agriculture is a question of fact; under para 29 of the Rehabilitation Scheme the Special Jamabandi classification governs, so land recorded as Ghair Mumkin Abadi could not be allotted as agricultural land.",
+      "summary": "Appellants were allotted 16 Kanals 10 Marlas on which respondents had built houses. Supreme Court upheld the High Court: land was recorded Ghair Mumkin Abadi and not shown to be subservient to agriculture, so the allotment was void."
+    },
+    {
+      "id": "2006-SCMR-562",
+      "citation": "2006 SCMR 562",
+      "alt_citations": [],
+      "title": "Major (Retd.) Barkat Ali v. Qaim Din",
+      "appellants": ["Major (Retd.) Barkat Ali"],
+      "respondents": ["Qaim Din"],
+      "case_no": "Civil Review Petitions Nos. 88, 106 and 127 of 1998",
+      "decision_date": null,
+      "bench": ["Iftikhar Muhammad Chaudhry", "Rana Bhagwandas", "Mian Shakirullah Jan"],
+      "author": null,
+      "outcome": "OrderAccordingly",
+      "outcome_text": "Auction-purchaser's review petition dismissed; allottees' review petitions allowed",
+      "dispute_type": "EvacueeLandDispute",
+      "url": "https://pakistancaselaw.com/case/109971/major-retd-barkat-ali-vs-qaim-din-2006-scmr-562",
+      "location": {"village": "Kharian", "tehsil": "Kharian", "district": "Gujrat", "province": "Punjab"},
+      "properties": [
+        {"key": "khasra-4551-271", "class": "LandParcel", "label": "Khasra No. 4551/271, Kharian (32 Kanals 16 Marlas)", "khasra": "4551/271", "area": "32 Kanals 16 Marlas", "recorded_classification": "AgriculturalLand"},
+        {"key": "khasra-4550-271", "class": "LandParcel", "label": "Khasra No. 4550/271, Kharian", "khasra": "4550/271", "area": null}
+      ],
+      "transactions": [
+        {"key": "auction-barkat-ali", "type": "Auction", "instrument": "AuctionSale", "date": null, "registered": null, "possession_delivered": null,
+         "from": "Settlement authorities", "to": "Major (Retd.) Barkat Ali", "property": ["khasra-4551-271", "khasra-4550-271"], "status": "Void",
+         "note": "Auction-purchaser clandestinely manipulated records to include land beyond what was legitimately auctioned."},
+        {"key": "allotment-abdul-aziz", "type": "Allotment", "instrument": "AllotmentOrder", "date": null, "registered": null, "possession_delivered": null,
+         "from": "Settlement authorities", "to": "Abdul Aziz", "property": "khasra-4551-271", "status": "Valid",
+         "note": "Khasra No. 4551/271 allotted to Abdul Aziz, predecessor of the allottees; long-vested rights protected."}
+      ],
+      "provisions": ["DPLSA-1958/s10"],
+      "precedents": ["PLD 1964 SC 260", "PLD 2001 SC 415"],
+      "doctrines": ["EvacueePropertySettlement", "LandClassification", "FraudAndMisrepresentation", "VestedRights"],
+      "principle": "Long-vested rights of allottees of agricultural evacuee land under the 1958 Act are protected against an auction-purchaser who manipulated the record to enlarge his auctioned land.",
+      "summary": "Competing claims between an auction-purchaser and agricultural allottees over Khasra Nos. 4550-4551/271 at Kharian. Supreme Court dismissed the auction-purchaser's review and allowed the allottees' reviews."
+    },
+    {
+      "id": "2001-SCMR-585",
+      "citation": "2001 SCMR 585",
+      "alt_citations": [],
+      "title": "Ali Ahmed v. Municipal Committee, Talagang",
+      "appellants": ["Ali Ahmed"],
+      "respondents": ["Municipal Committee, Talagang"],
+      "case_no": "Civil Appeals Nos. 679 and 680 of 1995",
+      "decision_date": "2000-11-23",
+      "bench": ["Muhammad Bashir Jehangiri", "Javed Iqbal"],
+      "author": null,
+      "outcome": "AppealDismissed",
+      "outcome_text": "Appeals dismissed; Rafah-e-Aam land directed to be converted into a public park (cy-pres)",
+      "dispute_type": "EvacueeLandDispute",
+      "url": "https://pakistancaselaw.com/case/83771/ali-ahmed-vs-municipal-committee-talagang-through-administrator-2001-scmr-585",
+      "location": {"village": "Talagang", "tehsil": "Talagang", "district": "Chakwal", "province": "Punjab"},
+      "properties": [
+        {"key": "rafah-e-aam-land", "class": "EvacueeProperty", "label": "Land recorded as Rafah-e-Aam (public welfare), Talagang", "khasra": null, "area": null, "recorded_classification": "RafahEAam"}
+      ],
+      "transactions": [
+        {"key": "sale-from-allottees", "type": "Sale", "instrument": "SaleDeed", "date": null, "registered": null, "possession_delivered": null,
+         "from": "Original allottees of evacuee property", "to": "Ali Ahmed", "property": "rafah-e-aam-land", "status": "Valid",
+         "note": "Proprietary ownership retained but bound by the land's historical Rafah-e-Aam dedication."}
+      ],
+      "provisions": ["DPLSA-1958/s5-2", "DPLSA-1958/s10", "DPLSA-1958/s11", "DPLSA-1958/s16"],
+      "precedents": [],
+      "doctrines": ["EvacueePropertySettlement", "LandClassification", "CyPres"],
+      "principle": "An allottee's ownership of evacuee land under the 1958 Act does not override the land's historical dedication as Rafah-e-Aam; such land cannot be unilaterally turned to private commercial use.",
+      "summary": "Purchasers from allottees wanted to develop land recorded as Rafah-e-Aam; the Municipal Committee resisted. Supreme Court held ownership subject to the public-welfare character and, applying cy-pres, directed a public park."
+    }
+  ]
+}

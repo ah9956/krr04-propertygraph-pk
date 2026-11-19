@@ -1,0 +1,28 @@
+# Secrets and local config (NEVER commit API keys)
+.env
+.env.*
+!.env.example
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Streamlit / editors / OS
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Local helper files (not part of the submission)
+PUSH_GUIDE.md
+contribution_table.md
