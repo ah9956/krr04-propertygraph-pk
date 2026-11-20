@@ -1,0 +1,20 @@
+# RULE: Res Judicata check (run this once, before Q02)
+# If a new claim is about a plot that the earlier decision never decided,
+# the earlier decision cannot stop (bar) the claim.
+# Rule: hasClaim(case, claim) AND hasEarlierDecision(case, earlier)
+#       AND claimAbout(claim, plot) AND NOT decidedParcel(earlier, plot)
+#       => notBarredBy(claim, earlier)
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+INSERT {
+  ?claim pg:notBarredBy ?earlier .
+}
+WHERE {
+  ?case  pg:hasClaim ?claim ;
+         pg:hasEarlierDecision ?earlier .
+  ?claim pg:claimAbout ?plot .
+  FILTER NOT EXISTS { ?earlier pg:decidedParcel ?plot }
+}

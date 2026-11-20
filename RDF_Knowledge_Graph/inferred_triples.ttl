@@ -1,0 +1,332 @@
+@prefix pg: <http://propertygraph.pk/ontology#> .
+
+<http://propertygraph.pk/resource/claim/1987-SCMR-1618/mukhbari-claim> pg:notBarredBy <http://propertygraph.pk/resource/earlier-decision/1987-SCMR-1618/proceedings-1963> .
+
+<http://propertygraph.pk/resource/judge/abdul-hameed-dogar> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2002-SCMR-1801> .
+
+<http://propertygraph.pk/resource/judge/abdul-shakurul-salam> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/1994-SCMR-456> .
+
+<http://propertygraph.pk/resource/judge/ali-hussain-qazilbash> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/1987-SCMR-1618> .
+
+<http://propertygraph.pk/resource/judge/amir-hani-muslim> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2016-SCMR-662> .
+
+<http://propertygraph.pk/resource/judge/anwar-zaheer-jamali> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2016-SCMR-662> .
+
+<http://propertygraph.pk/resource/judge/ch-muhammad-arif> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2000-SCMR-1021> .
+
+<http://propertygraph.pk/resource/judge/dost-muhammad-khan> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2014-SCMR-1469> .
+
+<http://propertygraph.pk/resource/judge/faisal-arab> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2020-SCMR-276> .
+
+<http://propertygraph.pk/resource/judge/falak-sher> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2008-SCMR-1199> .
+
+<http://propertygraph.pk/resource/judge/iftikhar-muhammad-chaudhry> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2006-SCMR-562> .
+
+<http://propertygraph.pk/resource/judge/ijaz-ul-ahsan> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2020-SCMR-276> .
+
+<http://propertygraph.pk/resource/judge/iqbal-hameed-ur-rehman> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2016-SCMR-662> .
+
+<http://propertygraph.pk/resource/judge/javed-iqbal> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2003-SCMR-41> .
+
+<http://propertygraph.pk/resource/judge/khalil-ur-rehman-ramday> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2005-SCMR-911> .
+
+<http://propertygraph.pk/resource/judge/mian-shakirullah-jan> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2006-SCMR-562> .
+
+<http://propertygraph.pk/resource/judge/muhammad-afzal-lone> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/1994-SCMR-456> .
+
+<http://propertygraph.pk/resource/judge/muhammad-haleem> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/1987-SCMR-1618> .
+
+<http://propertygraph.pk/resource/judge/muhammad-nawaz-abbasi> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2003-SCMR-41> .
+
+<http://propertygraph.pk/resource/judge/munir-a-sheikh> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2002-SCMR-1801> .
+
+<http://propertygraph.pk/resource/judge/rana-bhagwandas> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2002-SCMR-1801>,
+        <http://propertygraph.pk/resource/case/2006-SCMR-562> .
+
+<http://propertygraph.pk/resource/judge/saiduzzaman-siddiqui> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2000-SCMR-1021> .
+
+<http://propertygraph.pk/resource/judge/sajjad-ali-shah> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/1993-SCMR-2018> .
+
+<http://propertygraph.pk/resource/judge/sarmad-jalal-osmany> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2014-SCMR-1469> .
+
+<http://propertygraph.pk/resource/judge/sh-riaz-ahmed> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2000-SCMR-1021> .
+
+<http://propertygraph.pk/resource/judge/shafiur-rahman> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/1987-SCMR-1618>,
+        <http://propertygraph.pk/resource/case/1993-SCMR-2018> .
+
+<http://propertygraph.pk/resource/judge/tanvir-ahmed-khan> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2005-SCMR-911> .
+
+<http://propertygraph.pk/resource/judge/tassaduq-hussain-jillani> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2008-SCMR-1199> .
+
+<http://propertygraph.pk/resource/judge/umar-ata-bandial> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/2020-SCMR-276> .
+
+<http://propertygraph.pk/resource/judge/zaffar-hussain-mirza> a pg:Person ;
+    pg:satOn <http://propertygraph.pk/resource/case/1987-SCMR-1618> .
+
+<http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-681-108-1-2> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujranwala>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/gujranwala> .
+
+<http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-736-257> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujranwala>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/gujranwala> .
+
+<http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-737-257> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujranwala>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/gujranwala> .
+
+<http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-856-544-502-3> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujranwala>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/gujranwala> .
+
+<http://propertygraph.pk/resource/property/1993-SCMR-2018/unoccupied-house> a pg:Property .
+
+<http://propertygraph.pk/resource/property/1994-SCMR-456/khasra-69-67-38> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/property/2000-SCMR-1021/land-chhotey-khan> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/property/2002-SCMR-1801/inherited-land> a pg:Property .
+
+<http://propertygraph.pk/resource/property/2003-SCMR-41/land-dhudhial> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/jhelum>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/chakwal> .
+
+<http://propertygraph.pk/resource/property/2005-SCMR-911/land-tibba> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/vehari>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/mailsi> .
+
+<http://propertygraph.pk/resource/property/2006-SCMR-562/khasra-4550-271> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujrat>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/kharian> .
+
+<http://propertygraph.pk/resource/property/2006-SCMR-562/khasra-4551-271> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujrat>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/kharian> .
+
+<http://propertygraph.pk/resource/property/2008-SCMR-1199/land-ramzan> a pg:Property .
+
+<http://propertygraph.pk/resource/property/2014-SCMR-1469/property-zaitoon> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/property/2016-SCMR-662/house-923> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/peshawar>,
+        <http://propertygraph.pk/resource/place/province/khyber-pakhtunkhwa> .
+
+<http://propertygraph.pk/resource/property/2020-SCMR-276/land-mandiala> a pg:Property ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/sialkot>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/pasrur> .
+
+<http://propertygraph.pk/resource/transaction/1987-SCMR-1618/allotment-1959> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/1987-SCMR-1618/sale-1959> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/1993-SCMR-2018/gift-deed-mother> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/1994-SCMR-456/allotment-asmat> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2000-SCMR-1021/gift-mutations-1984> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2002-SCMR-1801/poa-pardanashin> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2002-SCMR-1801/sale-to-brother> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2003-SCMR-41/hiba-mutation> a pg:IncompleteGift,
+        pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2005-SCMR-911/gift-mutation-grandson> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2006-SCMR-562/allotment-abdul-aziz> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2006-SCMR-562/auction-barkat-ali> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2008-SCMR-1199/general-poa> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2008-SCMR-1199/sale-to-brother> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2014-SCMR-1469/registered-poa> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2014-SCMR-1469/sale-bona-fide> a pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2016-SCMR-662/gift-1986> a pg:IncompleteGift,
+        pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2016-SCMR-662/gift-1995> a pg:IncompleteGift,
+        pg:Transaction .
+
+<http://propertygraph.pk/resource/transaction/2020-SCMR-276/oral-gift-mutation> a pg:Transaction .
+
+<http://propertygraph.pk/resource/place/district/khushab> a pg:Place .
+
+<http://propertygraph.pk/resource/place/district/sargodha> a pg:Place .
+
+<http://propertygraph.pk/resource/place/village/dhudhial> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/jhelum>,
+        <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/village/kharian> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujrat>,
+        <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/village/khokharke> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujranwala>,
+        <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/village/mandiala> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/sialkot>,
+        <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/village/mohallah-shah-faisal-kochi-bazar> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/khyber-pakhtunkhwa> .
+
+<http://propertygraph.pk/resource/place/village/tibba> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/vehari>,
+        <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/case/1993-SCMR-2018> a pg:LegalCase ;
+    pg:hasParty <http://propertygraph.pk/resource/person/fazal-muhammad-bhatti>,
+        <http://propertygraph.pk/resource/person/mst-saeeda-akhtar> .
+
+<http://propertygraph.pk/resource/case/1994-SCMR-456> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/district/sargodha>,
+        <http://propertygraph.pk/resource/place/province/punjab> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/capt-asmat-hayat-khan>,
+        <http://propertygraph.pk/resource/person/yousaf-masih> .
+
+<http://propertygraph.pk/resource/case/2003-SCMR-41> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/district/jhelum>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/chakwal>,
+        <http://propertygraph.pk/resource/place/village/dhudhial> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/feroze-khan>,
+        <http://propertygraph.pk/resource/person/muhammad-yaqoob> .
+
+<http://propertygraph.pk/resource/case/2005-SCMR-911> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/district/vehari>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/mailsi>,
+        <http://propertygraph.pk/resource/place/village/tibba> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/abdul-jabbar-khan>,
+        <http://propertygraph.pk/resource/person/khalil-ahmad> .
+
+<http://propertygraph.pk/resource/case/2008-SCMR-1199> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/province/punjab> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/muhammad-ramzan>,
+        <http://propertygraph.pk/resource/person/zeb-ellahi-alias-zeba> .
+
+<http://propertygraph.pk/resource/case/2014-SCMR-1469> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/district/sialkot>,
+        <http://propertygraph.pk/resource/place/province/punjab> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/mst-zaitoon-begum>,
+        <http://propertygraph.pk/resource/person/nazar-hussain> .
+
+<http://propertygraph.pk/resource/place/district/peshawar> a pg:Place .
+
+<http://propertygraph.pk/resource/place/tehsil/chakwal> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/tehsil/mailsi> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/tehsil/pasrur> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/case/2000-SCMR-1021> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/district/khushab>,
+        <http://propertygraph.pk/resource/place/province/punjab> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/mst-hajran-bibi>,
+        <http://propertygraph.pk/resource/person/mst-maryam-bibi> .
+
+<http://propertygraph.pk/resource/case/2002-SCMR-1801> a pg:LegalCase ;
+    pg:hasParty <http://propertygraph.pk/resource/person/farooq-ahmed>,
+        <http://propertygraph.pk/resource/person/ghulam-muhammad> .
+
+<http://propertygraph.pk/resource/case/2006-SCMR-562> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/district/gujrat>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/kharian>,
+        <http://propertygraph.pk/resource/place/village/kharian> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/major-retd-barkat-ali>,
+        <http://propertygraph.pk/resource/person/qaim-din> .
+
+<http://propertygraph.pk/resource/case/2016-SCMR-662> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/district/peshawar>,
+        <http://propertygraph.pk/resource/place/province/khyber-pakhtunkhwa>,
+        <http://propertygraph.pk/resource/place/village/mohallah-shah-faisal-kochi-bazar> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/mst-gul-bibi>,
+        <http://propertygraph.pk/resource/person/mst-saadia> .
+
+<http://propertygraph.pk/resource/case/2020-SCMR-276> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/district/sialkot>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/pasrur>,
+        <http://propertygraph.pk/resource/place/village/mandiala> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/muhammad-sarwar>,
+        <http://propertygraph.pk/resource/person/mumtaz-bibi> .
+
+<http://propertygraph.pk/resource/place/district/jhelum> a pg:Place .
+
+<http://propertygraph.pk/resource/place/district/vehari> a pg:Place .
+
+<http://propertygraph.pk/resource/place/province/khyber-pakhtunkhwa> a pg:Place .
+
+<http://propertygraph.pk/resource/place/tehsil/kharian> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/case/1987-SCMR-1618> a pg:LegalCase ;
+    pg:caseLocatedIn <http://propertygraph.pk/resource/place/district/gujranwala>,
+        <http://propertygraph.pk/resource/place/province/punjab>,
+        <http://propertygraph.pk/resource/place/tehsil/gujranwala>,
+        <http://propertygraph.pk/resource/place/village/khokharke> ;
+    pg:hasParty <http://propertygraph.pk/resource/person/hakim-ghulam-rasul>,
+        <http://propertygraph.pk/resource/person/karam-hussain-shah> .
+
+<http://propertygraph.pk/resource/place/district/gujrat> a pg:Place .
+
+<http://propertygraph.pk/resource/place/district/sialkot> a pg:Place .
+
+<http://propertygraph.pk/resource/place/tehsil/gujranwala> a pg:Place ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/district/gujranwala> a pg:Place .
+
+<http://propertygraph.pk/resource/place/province/punjab> a pg:Place .
+
