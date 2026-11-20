@@ -1,0 +1,19 @@
+# Q05 (CQ5) Which judges sat on more than one case in our collection?
+# Shows: aggregation with HAVING, inference (pg:satOn is the inverse of pg:hasJudge
+# and is never stored).
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?judge (COUNT(DISTINCT ?case) AS ?numberOfCases)
+       (GROUP_CONCAT(DISTINCT ?citation; separator=", ") AS ?cases)
+WHERE {
+  ?j a pg:Judge ;
+     rdfs:label ?judge ;
+     pg:satOn ?case .
+  ?case pg:citation ?citation .
+}
+GROUP BY ?judge
+HAVING (COUNT(DISTINCT ?case) > 1)
+ORDER BY DESC(?numberOfCases) ?judge

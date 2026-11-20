@@ -1,0 +1,20 @@
+# Q08 (CQ8) Which sections of the West Pakistan Land Revenue Act 1967 were applied
+# in gift cases, and what was the result?
+# Shows: multi-hop (case -> section -> statute), FILTER with CONTAINS.
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?citation ?section ?whatTheSectionSays ?outcome
+WHERE {
+  ?case pg:hasDisputeType pg:GiftDispute ;
+        pg:citation ?citation ;
+        pg:outcome ?outcome ;
+        pg:appliesSection ?sec .
+  ?sec rdfs:label ?section ;
+       pg:about ?whatTheSectionSays ;
+       pg:partOf/rdfs:label ?statute .
+  FILTER (CONTAINS(?statute, "Land Revenue Act"))
+}
+ORDER BY ?citation ?section

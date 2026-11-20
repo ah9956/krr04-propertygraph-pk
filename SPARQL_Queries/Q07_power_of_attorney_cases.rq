@@ -1,0 +1,24 @@
+# Q07 (CQ7) In each power of attorney case, was the sale cancelled? Was the owner a
+# pardanashin woman, could the attorney sell, and how was the buyer related?
+# Shows: multi-hop, several OPTIONAL patterns.
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?citation ?owner ?ownerIsPardanashin ?attorneyCouldSell ?buyer ?buyerRelation ?saleStatus
+WHERE {
+  ?case pg:hasDisputeType pg:PowerOfAttorneyDispute ;
+        pg:citation ?citation ;
+        pg:hasTransaction ?poa , ?sale .
+  ?poa a pg:PowerOfAttorney ;
+       pg:fromPerson ?o .
+  ?o rdfs:label ?owner .
+  ?sale a pg:Sale ;
+        pg:toPerson/rdfs:label ?buyer ;
+        pg:hasStatus/rdfs:label ?saleStatus .
+  OPTIONAL { ?o pg:isPardanashin ?ownerIsPardanashin }
+  OPTIONAL { ?poa pg:canSell ?attorneyCouldSell }
+  OPTIONAL { ?sale pg:receiverRelation ?buyerRelation }
+}
+ORDER BY ?citation

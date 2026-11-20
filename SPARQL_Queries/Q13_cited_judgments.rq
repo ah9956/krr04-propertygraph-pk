@@ -1,0 +1,19 @@
+# Q13 (CQ13) Which older judgments do our cases cite, and which legal principles
+# does the citing case discuss?
+# Shows: multi-hop, aggregation (GROUP_CONCAT).
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?citation ?citedJudgment
+       (GROUP_CONCAT(DISTINCT ?principle; separator="; ") AS ?principlesDiscussed)
+WHERE {
+  ?case a pg:SupremeCourtCase ;
+        pg:citation ?citation ;
+        pg:citesCase ?old ;
+        pg:discussesPrinciple/rdfs:label ?principle .
+  ?old rdfs:label ?citedJudgment .
+}
+GROUP BY ?citation ?citedJudgment
+ORDER BY ?citation ?citedJudgment

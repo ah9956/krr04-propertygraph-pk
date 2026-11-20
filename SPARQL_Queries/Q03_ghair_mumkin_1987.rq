@@ -1,0 +1,23 @@
+# Q03 (CQ3) In 1987 SCMR 1618, why was Khasra No. 737/257 said to be not transferable
+# under Section 10 of the Land Settlement Act 1958, and what did the Court decide?
+# Shows: multi-hop (case -> claim -> plot -> land type, case -> section -> land type), OPTIONAL.
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?plot ?claimedLandType ?wasItChecked ?section ?sectionOnlyCovers ?claimGround ?courtView ?outcome
+WHERE {
+  ?case pg:citation "1987 SCMR 1618" ;
+        pg:outcome ?outcome ;
+        pg:hasClaim ?claim ;
+        pg:appliesSection ?sec .
+  ?claim pg:claimAbout ?p ;
+         pg:claimGround ?claimGround ;
+         pg:courtNote ?courtView .
+  ?p pg:khasraNumber ?plot ;
+     pg:claimedLandType/rdfs:label ?claimedLandType .
+  OPTIONAL { ?p pg:landTypeChecked ?wasItChecked }
+  ?sec rdfs:label ?section ;
+       pg:coversLandType/rdfs:label ?sectionOnlyCovers .
+}

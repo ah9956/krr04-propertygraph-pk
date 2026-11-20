@@ -1,0 +1,32 @@
+# Q14 (CQ14) Who received property in a way that shows a fraud warning sign: either
+# from a pardanashin woman, or from an attorney who had no power to sell?
+# Shows: UNION, multi-hop.
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?citation ?document ?receiver ?warningSign ?status
+WHERE {
+  ?case pg:citation ?citation ;
+        pg:hasTransaction ?tx .
+  ?tx pg:documentType ?document ;
+      pg:toPerson/rdfs:label ?receiver ;
+      pg:hasStatus/rdfs:label ?status .
+  {
+    ?tx pg:fromPerson ?owner .
+    ?owner pg:isPardanashin true .
+    BIND ("Property came from a pardanashin woman" AS ?warningSign)
+  }
+  UNION
+  {
+    ?case pg:hasTransaction ?poa .
+    ?poa a pg:PowerOfAttorney ;
+         pg:canSell false ;
+         pg:toPerson ?attorney .
+    ?tx a pg:Sale ;
+        pg:fromPerson ?attorney .
+    BIND ("Attorney sold the land without power to sell" AS ?warningSign)
+  }
+}
+ORDER BY ?citation ?document

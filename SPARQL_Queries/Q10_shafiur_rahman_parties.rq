@@ -1,0 +1,16 @@
+# Q10 (CQ10) Who were the parties in the cases where Justice Shafiur Rahman was on the bench?
+# Shows: inference twice (pg:satOn from owl:inverseOf, pg:hasParty from rdfs:subPropertyOf).
+# Neither satOn nor hasParty is stored in the data file.
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?citation ?party
+WHERE {
+  ?judge rdfs:label "Justice Shafiur Rahman" ;
+         pg:satOn ?case .
+  ?case pg:citation ?citation ;
+        pg:hasParty/rdfs:label ?party .
+}
+ORDER BY ?citation ?party

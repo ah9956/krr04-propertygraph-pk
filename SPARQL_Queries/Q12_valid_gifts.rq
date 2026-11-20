@@ -1,0 +1,19 @@
+# Q12 (CQ12) Which gifts did the Court uphold as valid, and was possession given?
+# Shows: basic graph pattern, OPTIONAL, FILTER.
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?citation ?giver ?receiver ?document ?possessionGiven
+WHERE {
+  ?case pg:citation ?citation ;
+        pg:hasTransaction ?gift .
+  ?gift a pg:Gift ;
+        pg:hasStatus pg:Valid ;
+        pg:fromPerson/rdfs:label ?giver ;
+        pg:toPerson/rdfs:label ?receiver ;
+        pg:documentType ?document .
+  OPTIONAL { ?gift pg:possessionGiven ?possessionGiven }
+}
+ORDER BY ?citation

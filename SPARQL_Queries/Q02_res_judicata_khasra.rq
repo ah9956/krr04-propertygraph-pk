@@ -1,0 +1,20 @@
+# Q02 (CQ2) An earlier decision was about Khasra No. 736/257. Can a new claim
+# about Khasra No. 737/257 be dismissed under Res Judicata?
+# Shows: multi-hop, BIND, inference (uses pg:notBarredBy made by RULE_res_judicata.rq).
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?citation ?claimPlot ?earlierPlot ?earlierYear ?answer
+WHERE {
+  ?case pg:citation ?citation ;
+        pg:hasClaim ?claim ;
+        pg:hasEarlierDecision ?earlier .
+  ?claim pg:claimAbout/pg:khasraNumber ?claimPlot .
+  ?earlier pg:decidedParcel/pg:khasraNumber ?earlierPlot ;
+           pg:decisionYear ?earlierYear .
+  BIND (IF(EXISTS { ?claim pg:notBarredBy ?earlier },
+           "No. The earlier decision was about a different plot, so Res Judicata does not apply",
+           "Not shown as different plots by the rule") AS ?answer)
+}

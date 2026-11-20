@@ -1,0 +1,20 @@
+# Q04 (CQ4) How many cases are there of each dispute type, and how many
+# transactions in each type did the Court find void or not proved?
+# Shows: aggregation (COUNT, GROUP BY), OPTIONAL, FILTER.
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?disputeType (COUNT(DISTINCT ?case) AS ?numberOfCases)
+       (COUNT(DISTINCT ?badTransaction) AS ?voidOrNotProved)
+WHERE {
+  ?case pg:hasDisputeType/rdfs:label ?disputeType .
+  OPTIONAL {
+    ?case pg:hasTransaction ?badTransaction .
+    ?badTransaction pg:hasStatus ?s .
+    FILTER (?s IN (pg:Void, pg:NotProved))
+  }
+}
+GROUP BY ?disputeType
+ORDER BY DESC(?numberOfCases)

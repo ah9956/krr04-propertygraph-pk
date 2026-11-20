@@ -1,0 +1,19 @@
+# Q09 (CQ9) Which cases were reported after 2010, and what was the outcome?
+# Shows: FILTER on a number, OPTIONAL.
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?citation ?caseName ?disputeType ?decisionDate ?outcome
+WHERE {
+  ?case a pg:SupremeCourtCase ;
+        pg:citation ?citation ;
+        rdfs:label ?caseName ;
+        pg:reportYear ?year ;
+        pg:outcome ?outcome ;
+        pg:hasDisputeType/rdfs:label ?disputeType .
+  OPTIONAL { ?case pg:decisionDate ?decisionDate }
+  FILTER (?year > 2010)
+}
+ORDER BY ?year

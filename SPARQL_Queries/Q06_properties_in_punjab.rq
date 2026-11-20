@@ -1,0 +1,17 @@
+# Q06 (CQ6) Which disputed properties are in Punjab, and in which district and village?
+# Shows: property path (pg:locatedIn+), OPTIONAL, inference (pg:Property type comes
+# from rdfs:subClassOf).
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?property ?village ?district
+WHERE {
+  ?p a pg:Property ;
+     rdfs:label ?property ;
+     pg:locatedIn+ <http://propertygraph.pk/resource/place/province/punjab> .
+  OPTIONAL { ?p pg:locatedIn+ ?d . ?d a pg:District ; rdfs:label ?district }
+  OPTIONAL { ?p pg:locatedIn ?v . ?v a pg:Village ; rdfs:label ?village }
+}
+ORDER BY ?district ?property

@@ -1,0 +1,23 @@
+# Q01 (CQ1) Gift (Hiba) cases where the gift was found void or not proved
+# and physical possession was never given.
+# Shows: basic graph pattern, multi-hop, sequence property paths, FILTER,
+# inference (pg:IncompleteGift is never stored, the reasoner works it out).
+PREFIX pg:   <http://propertygraph.pk/ontology#>
+PREFIX res:  <http://propertygraph.pk/resource/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?citation ?caseName ?giver ?receiver ?property ?status
+WHERE {
+  ?case pg:citation ?citation ;
+        rdfs:label ?caseName ;
+        pg:hasTransaction ?gift .
+  ?gift a pg:IncompleteGift ;
+        pg:fromPerson/rdfs:label ?giver ;
+        pg:toPerson/rdfs:label ?receiver ;
+        pg:transactionOf/rdfs:label ?property ;
+        pg:hasStatus ?s .
+  ?s rdfs:label ?status .
+  FILTER (?s IN (pg:Void, pg:NotProved))
+}
+ORDER BY ?citation
