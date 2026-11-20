@@ -1,0 +1,462 @@
+# PropertyGraph-PK ontology (T-Box)
+# Team krr-04, AI-3001 Knowledge Representation and Reasoning, Fall 2026
+#
+# This file only holds the schema: classes, properties, restrictions and a few
+# fixed values (statuses, land types, dispute types). The real cases, people and
+# plots are in RDF_Knowledge_Graph/propertygraph_data.ttl.
+
+@prefix pg:   <http://propertygraph.pk/ontology#> .
+@prefix res:  <http://propertygraph.pk/resource/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<http://propertygraph.pk/ontology> a owl:Ontology ;
+    rdfs:label "PropertyGraph-PK ontology" ;
+    rdfs:comment "A small ontology for Pakistani land and property dispute cases decided by the Supreme Court of Pakistan." .
+
+#################################################################
+# Classes
+#################################################################
+
+# Cases and courts
+pg:LegalCase a owl:Class ;
+    rdfs:label "Legal case" ;
+    rdfs:comment "Any court judgment. Older cases that our cases cite are also kept as LegalCase." .
+
+pg:SupremeCourtCase a owl:Class ;
+    rdfs:subClassOf pg:LegalCase ;
+    rdfs:label "Supreme Court case" ;
+    rdfs:comment "A judgment of the Supreme Court of Pakistan that is part of our collection." ;
+    # every Supreme Court case must be decided by some court
+    rdfs:subClassOf [ a owl:Restriction ;
+                      owl:onProperty pg:decidedBy ;
+                      owl:someValuesFrom pg:Court ] .
+
+pg:Court a owl:Class ;
+    rdfs:label "Court" .
+
+# People
+pg:Person a owl:Class ;
+    rdfs:label "Person" ;
+    rdfs:comment "Anyone who appears in a case: a party, a giver or receiver of property, an attorney or a judge." .
+
+pg:Judge a owl:Class ;
+    rdfs:subClassOf pg:Person ;
+    rdfs:label "Judge" .
+
+# Property
+pg:Property a owl:Class ;
+    rdfs:label "Property" ;
+    rdfs:comment "Land or a building that is the subject of a dispute." .
+
+pg:LandParcel a owl:Class ;
+    rdfs:subClassOf pg:Property ;
+    rdfs:label "Land parcel (Khasra)" ;
+    rdfs:comment "A piece of land identified in revenue records by its Khasra number (official plot number)." .
+
+pg:AgriculturalLand a owl:Class ;
+    rdfs:subClassOf pg:Property ;
+    rdfs:label "Agricultural land" .
+
+pg:House a owl:Class ;
+    rdfs:subClassOf pg:Property ;
+    rdfs:label "House" .
+
+# Places
+pg:Place a owl:Class ;
+    rdfs:label "Place" .
+
+pg:Village a owl:Class ;
+    rdfs:subClassOf pg:Place ;
+    rdfs:label "Village or town area" .
+
+pg:Tehsil a owl:Class ;
+    rdfs:subClassOf pg:Place ;
+    rdfs:label "Tehsil" .
+
+pg:District a owl:Class ;
+    rdfs:subClassOf pg:Place ;
+    rdfs:label "District" .
+
+pg:Province a owl:Class ;
+    rdfs:subClassOf pg:Place ;
+    rdfs:label "Province" .
+
+# Transactions
+pg:Transaction a owl:Class ;
+    rdfs:label "Transaction" ;
+    rdfs:comment "Any transfer of rights over property that the Court looked at." .
+
+pg:Gift a owl:Class ;
+    rdfs:subClassOf pg:Transaction ;
+    rdfs:label "Gift (Hiba)" ;
+    rdfs:comment "A gift of property under Muslim law. It needs offer, acceptance and delivery of possession." ;
+    # a gift always has a giver
+    rdfs:subClassOf [ a owl:Restriction ;
+                      owl:onProperty pg:fromPerson ;
+                      owl:someValuesFrom pg:Person ] .
+
+pg:Sale a owl:Class ;
+    rdfs:subClassOf pg:Transaction ;
+    rdfs:label "Sale" .
+
+pg:PowerOfAttorney a owl:Class ;
+    rdfs:subClassOf pg:Transaction ;
+    rdfs:label "Power of attorney" ;
+    rdfs:comment "Authority given by an owner (principal) to an attorney to deal with the property." .
+
+pg:Allotment a owl:Class ;
+    rdfs:subClassOf pg:Transaction ;
+    rdfs:label "Allotment" ;
+    rdfs:comment "Land given by the settlement authorities, mostly evacuee land after 1947." .
+
+pg:Auction a owl:Class ;
+    rdfs:subClassOf pg:Transaction ;
+    rdfs:label "Auction sale" .
+
+# A gift, a sale and a power of attorney are different kinds of things
+[] a owl:AllDisjointClasses ;
+   owl:members ( pg:Gift pg:Sale pg:PowerOfAttorney pg:Allotment pg:Auction ) .
+
+# Defined class: this is where the reasoner does real work.
+# Any gift where possession was not given is an incomplete gift.
+pg:IncompleteGift a owl:Class ;
+    rdfs:label "Incomplete gift" ;
+    rdfs:comment "A gift where physical possession was never handed over. Under Muslim law such a gift is not complete." ;
+    owl:equivalentClass [ a owl:Class ;
+                          owl:intersectionOf ( pg:Gift
+                                               [ a owl:Restriction ;
+                                                 owl:onProperty pg:possessionGiven ;
+                                                 owl:hasValue false ] ) ] .
+
+# Law
+pg:Statute a owl:Class ;
+    rdfs:label "Statute (Act)" .
+
+pg:Section a owl:Class ;
+    rdfs:label "Section of a statute" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+                      owl:onProperty pg:partOf ;
+                      owl:someValuesFrom pg:Statute ] .
+
+pg:LegalPrinciple a owl:Class ;
+    rdfs:label "Legal principle" ;
+    rdfs:comment "A rule or idea the Court discussed, for example Res Judicata or delivery of possession." .
+
+# Res Judicata support
+pg:EarlierDecision a owl:Class ;
+    rdfs:label "Earlier decision" ;
+    rdfs:comment "Proceedings decided before the case, which a party may say already settled the matter." .
+
+pg:Claim a owl:Class ;
+    rdfs:label "Claim" ;
+    rdfs:comment "A new claim raised in a case about a specific plot." .
+
+# Fixed value lists
+pg:Status a owl:Class ;
+    rdfs:label "Transaction status" ;
+    owl:oneOf ( pg:Valid pg:Void pg:NotProved pg:NotDecided ) .
+
+pg:LandType a owl:Class ;
+    rdfs:label "Land type" .
+
+pg:DisputeType a owl:Class ;
+    rdfs:label "Dispute type" .
+
+#################################################################
+# Object properties
+#################################################################
+
+pg:decidedBy a owl:ObjectProperty ;
+    rdfs:label "decided by" ;
+    rdfs:domain pg:LegalCase ;
+    rdfs:range pg:Court .
+
+pg:hasJudge a owl:ObjectProperty ;
+    rdfs:label "has judge" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range pg:Judge ;
+    owl:inverseOf pg:satOn .
+
+pg:satOn a owl:ObjectProperty ;
+    rdfs:label "sat on" ;
+    rdfs:comment "Filled in by the reasoner as the inverse of hasJudge." .
+
+pg:writtenBy a owl:ObjectProperty ;
+    rdfs:subPropertyOf pg:hasJudge ;
+    rdfs:label "written by" ;
+    rdfs:comment "The judge who wrote the judgment. The author is always also on the bench." .
+
+pg:hasParty a owl:ObjectProperty ;
+    rdfs:label "has party" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range pg:Person .
+
+pg:hasAppellant a owl:ObjectProperty ;
+    rdfs:subPropertyOf pg:hasParty ;
+    rdfs:label "has appellant" .
+
+pg:hasRespondent a owl:ObjectProperty ;
+    rdfs:subPropertyOf pg:hasParty ;
+    rdfs:label "has respondent" .
+
+pg:hasDisputeType a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "has dispute type" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range pg:DisputeType .
+
+pg:aboutProperty a owl:ObjectProperty ;
+    rdfs:label "about property" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range pg:Property .
+
+pg:hasTransaction a owl:ObjectProperty ;
+    rdfs:label "has transaction" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range pg:Transaction .
+
+pg:transactionOf a owl:ObjectProperty ;
+    rdfs:label "transaction of" ;
+    rdfs:comment "The property that was gifted, sold, allotted or handed to an attorney." ;
+    rdfs:domain pg:Transaction ;
+    rdfs:range pg:Property .
+
+pg:fromPerson a owl:ObjectProperty ;
+    rdfs:label "from person" ;
+    rdfs:comment "The giver, seller or owner who gave the power of attorney." ;
+    rdfs:domain pg:Transaction ;
+    rdfs:range pg:Person .
+
+pg:toPerson a owl:ObjectProperty ;
+    rdfs:label "to person" ;
+    rdfs:comment "The receiver, buyer, allottee or attorney." ;
+    rdfs:domain pg:Transaction ;
+    rdfs:range pg:Person .
+
+pg:hasStatus a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "has status" ;
+    rdfs:comment "What the Court finally held about the transaction." ;
+    rdfs:domain pg:Transaction ;
+    rdfs:range pg:Status .
+
+pg:locatedIn a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "located in" ;
+    rdfs:comment "Transitive: a plot in a village is also in that village's district and province." ;
+    rdfs:range pg:Place .
+
+pg:caseLocatedIn a owl:ObjectProperty ;
+    rdfs:label "case located in" ;
+    rdfs:comment "A case is located wherever its property is located." ;
+    owl:propertyChainAxiom ( pg:aboutProperty pg:locatedIn ) .
+
+pg:appliesSection a owl:ObjectProperty ;
+    rdfs:label "applies section" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range pg:Section .
+
+pg:partOf a owl:ObjectProperty ;
+    rdfs:label "part of" ;
+    rdfs:domain pg:Section ;
+    rdfs:range pg:Statute .
+
+pg:discussesPrinciple a owl:ObjectProperty ;
+    rdfs:label "discusses principle" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range pg:LegalPrinciple .
+
+pg:citesCase a owl:ObjectProperty ;
+    rdfs:label "cites case" ;
+    rdfs:domain pg:LegalCase ;
+    rdfs:range pg:LegalCase .
+
+pg:recordedLandType a owl:ObjectProperty ;
+    rdfs:label "recorded land type" ;
+    rdfs:comment "Land type written in the revenue record." ;
+    rdfs:domain pg:LandParcel ;
+    rdfs:range pg:LandType .
+
+pg:claimedLandType a owl:ObjectProperty ;
+    rdfs:label "claimed land type" ;
+    rdfs:comment "Land type that one side claimed but the authorities never checked." ;
+    rdfs:domain pg:LandParcel ;
+    rdfs:range pg:LandType .
+
+pg:coversLandType a owl:ObjectProperty ;
+    rdfs:label "covers land type" ;
+    rdfs:comment "The land type a section of the law applies to." ;
+    rdfs:domain pg:Section ;
+    rdfs:range pg:LandType .
+
+pg:hasEarlierDecision a owl:ObjectProperty ;
+    rdfs:label "has earlier decision" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range pg:EarlierDecision .
+
+pg:decidedParcel a owl:ObjectProperty ;
+    rdfs:label "decided parcel" ;
+    rdfs:domain pg:EarlierDecision ;
+    rdfs:range pg:LandParcel .
+
+pg:hasClaim a owl:ObjectProperty ;
+    rdfs:label "has claim" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range pg:Claim .
+
+pg:claimAbout a owl:ObjectProperty ;
+    rdfs:label "claim about" ;
+    rdfs:domain pg:Claim ;
+    rdfs:range pg:LandParcel .
+
+# Filled in by our Res Judicata rule (see SPARQL_Queries/RULE_res_judicata.rq)
+pg:notBarredBy a owl:ObjectProperty ;
+    rdfs:label "not barred by" ;
+    rdfs:comment "The claim is not stopped by this earlier decision because it is about a different plot." ;
+    rdfs:domain pg:Claim ;
+    rdfs:range pg:EarlierDecision .
+
+#################################################################
+# Datatype properties
+#################################################################
+
+pg:citation a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "citation" ;
+    rdfs:comment "Law report citation, for example 2016 SCMR 662." ;
+    rdfs:domain pg:LegalCase ;
+    rdfs:range xsd:string .
+
+pg:caseNumber a owl:DatatypeProperty ;
+    rdfs:label "case number" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range xsd:string .
+
+pg:decisionDate a owl:DatatypeProperty ;
+    rdfs:label "decision date" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range xsd:dateTime .
+
+pg:reportYear a owl:DatatypeProperty ;
+    rdfs:label "report year" ;
+    rdfs:comment "Year in the citation, for example 2016 for 2016 SCMR 662." ;
+    rdfs:domain pg:LegalCase ;
+    rdfs:range xsd:integer .
+
+pg:outcome a owl:DatatypeProperty ;
+    rdfs:label "outcome" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range xsd:string .
+
+pg:mainPoint a owl:DatatypeProperty ;
+    rdfs:label "main point" ;
+    rdfs:comment "The main legal point decided, in our own words." ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range xsd:string .
+
+pg:sourceURL a owl:DatatypeProperty ;
+    rdfs:label "source URL" ;
+    rdfs:domain pg:SupremeCourtCase ;
+    rdfs:range xsd:anyURI .
+
+pg:khasraNumber a owl:DatatypeProperty ;
+    rdfs:label "Khasra number" ;
+    rdfs:comment "Official plot number in the revenue record." ;
+    rdfs:domain pg:LandParcel ;
+    rdfs:range xsd:string .
+
+pg:area a owl:DatatypeProperty ;
+    rdfs:label "area" ;
+    rdfs:comment "Area as written in the judgment (Kanals and Marlas)." ;
+    rdfs:domain pg:Property ;
+    rdfs:range xsd:string .
+
+pg:landTypeChecked a owl:DatatypeProperty ;
+    rdfs:label "land type checked" ;
+    rdfs:comment "False when nobody ever examined whether the claimed land type is correct." ;
+    rdfs:domain pg:LandParcel ;
+    rdfs:range xsd:boolean .
+
+pg:possessionGiven a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "possession given" ;
+    rdfs:comment "Was physical possession handed over to the receiver?" ;
+    rdfs:domain pg:Transaction ;
+    rdfs:range xsd:boolean .
+
+pg:isRegistered a owl:DatatypeProperty ;
+    rdfs:label "is registered" ;
+    rdfs:domain pg:Transaction ;
+    rdfs:range xsd:boolean .
+
+pg:documentType a owl:DatatypeProperty ;
+    rdfs:label "document type" ;
+    rdfs:comment "Gift deed, mutation, sale deed and so on." ;
+    rdfs:domain pg:Transaction ;
+    rdfs:range xsd:string .
+
+pg:transactionDate a owl:DatatypeProperty ;
+    rdfs:label "transaction date" ;
+    rdfs:domain pg:Transaction ;
+    rdfs:range xsd:dateTime .
+
+pg:canSell a owl:DatatypeProperty ;
+    rdfs:label "can sell" ;
+    rdfs:comment "Did the power of attorney allow the attorney to sell the land?" ;
+    rdfs:domain pg:PowerOfAttorney ;
+    rdfs:range xsd:boolean .
+
+pg:receiverRelation a owl:DatatypeProperty ;
+    rdfs:label "receiver relation" ;
+    rdfs:comment "How the buyer is related to the attorney or owner, for example brother of attorney." ;
+    rdfs:domain pg:Transaction ;
+    rdfs:range xsd:string .
+
+pg:courtNote a owl:DatatypeProperty ;
+    rdfs:label "court note" ;
+    rdfs:comment "Short note on what the Court found about this transaction or claim." ;
+    rdfs:range xsd:string .
+
+pg:isPardanashin a owl:DatatypeProperty ;
+    rdfs:label "is pardanashin" ;
+    rdfs:comment "True for a woman who lives in seclusion (purdah). Courts give such women extra protection." ;
+    rdfs:domain pg:Person ;
+    rdfs:range xsd:boolean .
+
+pg:claimGround a owl:DatatypeProperty ;
+    rdfs:label "claim ground" ;
+    rdfs:domain pg:Claim ;
+    rdfs:range xsd:string .
+
+pg:decisionYear a owl:DatatypeProperty ;
+    rdfs:label "decision year" ;
+    rdfs:domain pg:EarlierDecision ;
+    rdfs:range xsd:integer .
+
+pg:about a owl:DatatypeProperty ;
+    rdfs:label "about" ;
+    rdfs:comment "Plain English description of a section or principle." ;
+    rdfs:range xsd:string .
+
+#################################################################
+# Fixed individuals
+#################################################################
+
+pg:Valid a pg:Status ; rdfs:label "Valid" .
+pg:Void a pg:Status ; rdfs:label "Void" .
+pg:NotProved a pg:Status ; rdfs:label "Not proved" .
+pg:NotDecided a pg:Status ; rdfs:label "Not decided by the Court" .
+
+pg:AgriculturalLandType a pg:LandType ;
+    rdfs:label "Agricultural land" .
+pg:GhairMumkinHouse a pg:LandType ;
+    rdfs:label "Ghair Mumkin house" ;
+    rdfs:comment "Uncultivable land with a house built on it." .
+pg:GhairMumkinAbadi a pg:LandType ;
+    rdfs:label "Ghair Mumkin abadi" ;
+    rdfs:comment "Uncultivable land used for a residential settlement." .
+
+pg:GiftDispute a pg:DisputeType ;
+    rdfs:label "Gift (Hiba) dispute" .
+pg:PowerOfAttorneyDispute a pg:DisputeType ;
+    rdfs:label "Power of attorney fraud dispute" .
+pg:KhasraDispute a pg:DisputeType ;
+    rdfs:label "Khasra (plot number) and evacuee land dispute" .

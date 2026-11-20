@@ -1,0 +1,1167 @@
+@prefix pg: <http://propertygraph.pk/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://propertygraph.pk/resource/case/1987-SCMR-1618> a pg:SupremeCourtCase ;
+    rdfs:label "Hakim Ghulam Rasul v. Karam Hussain Shah (1987 SCMR 1618)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-681-108-1-2>,
+        <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-736-257>,
+        <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-737-257>,
+        <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-856-544-502-3> ;
+    pg:appliesSection <http://propertygraph.pk/resource/section/CPC-1908/s11>,
+        <http://propertygraph.pk/resource/section/DPLSA-1958/s10>,
+        <http://propertygraph.pk/resource/section/DPLSA-1958/s11> ;
+    pg:caseNumber "Civil Appeal No. 265 of 1977" ;
+    pg:citation "1987 SCMR 1618" ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "1987-06-07T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/EvacueePropertySettlement>,
+        <http://propertygraph.pk/resource/principle/LandClassification>,
+        <http://propertygraph.pk/resource/principle/Remand>,
+        <http://propertygraph.pk/resource/principle/ResJudicata> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/hakim-ghulam-rasul> ;
+    pg:hasClaim <http://propertygraph.pk/resource/claim/1987-SCMR-1618/mukhbari-claim> ;
+    pg:hasDisputeType pg:KhasraDispute ;
+    pg:hasEarlierDecision <http://propertygraph.pk/resource/earlier-decision/1987-SCMR-1618/proceedings-1963> ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/ali-hussain-qazilbash>,
+        <http://propertygraph.pk/resource/judge/muhammad-haleem>,
+        <http://propertygraph.pk/resource/judge/shafiur-rahman>,
+        <http://propertygraph.pk/resource/judge/zaffar-hussain-mirza> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/karam-hussain-shah> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/1987-SCMR-1618/allotment-1959>,
+        <http://propertygraph.pk/resource/transaction/1987-SCMR-1618/sale-1959> ;
+    pg:mainPoint "A claim cannot be thrown out on the basis of earlier proceedings whose subject matter was a different plot; where the statutory question of whether land is Ghair Mumkin (and so not transferable under the 1958 Act) was never examined, remand is justified." ;
+    pg:outcome "Appeal dismissed; High Court order remanding the case to the Chief Settlement Commissioner upheld" ;
+    pg:reportYear 1987 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/36156/hakim-ghulam-rasul-vs-karam-hussain-shah-1987-scmr-1618"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/ali-hussain-qazilbash> ;
+    rdfs:comment "Land in village Khokharke (Gujranwala) allotted in 1959 was sold to the appellant. Respondents claimed Khasra 737/257 was a Ghair Mumkin house not transferable under the 1958 Act. Settlement authorities dismissed the claim as already decided in 1963 proceedings, but those concerned Khasra 736/257. Supreme Court upheld the High Court's remand; it did not itself decide that 737/257 was Ghair Mumkin." .
+
+<http://propertygraph.pk/resource/case/1993-SCMR-2018> a pg:SupremeCourtCase ;
+    rdfs:label "Fazal Muhammad Bhatti v. Mst. Saeeda Akhtar (1993 SCMR 2018)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/1993-SCMR-2018/unoccupied-house> ;
+    pg:caseNumber "None" ;
+    pg:citation "1993 SCMR 2018" ;
+    pg:citesCase <http://propertygraph.pk/resource/case/PLD-1971-SC-82> ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "1992-12-02T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/DeliveryOfPossession>,
+        <http://propertygraph.pk/resource/principle/EssentialsOfHiba>,
+        <http://propertygraph.pk/resource/principle/MarzUlMaut>,
+        <http://propertygraph.pk/resource/principle/NonFramingOfIssues> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/fazal-muhammad-bhatti> ;
+    pg:hasDisputeType pg:GiftDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/sajjad-ali-shah>,
+        <http://propertygraph.pk/resource/judge/shafiur-rahman> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/mst-saeeda-akhtar> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/1993-SCMR-2018/gift-deed-mother> ;
+    pg:mainPoint "Non-framing of a specific issue is inconsequential where parties knew the controversy and led evidence; for a gift of an unoccupied house, acceptance can establish delivery of possession." ;
+    pg:outcome "Appeal dismissed; gift of house upheld" ;
+    pg:reportYear 1993 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/55469/fazal-muhammad-bhatti-and-anothers-vs-mst-saeeda-akhtar-and-2-1993-scmr-2018"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/shafiur-rahman> ;
+    rdfs:comment "Plaintiffs challenged their mother's gift deed as made in death-illness and without possession. Supreme Court upheld the gift: no marz-ul-maut, and possession of an unoccupied house was established through acceptance." .
+
+<http://propertygraph.pk/resource/case/1994-SCMR-456> a pg:SupremeCourtCase ;
+    rdfs:label "Capt. Asmat Hayat Khan v. Yousaf Masih (1994 SCMR 456)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/1994-SCMR-456/khasra-69-67-38> ;
+    pg:appliesSection <http://propertygraph.pk/resource/section/DPLSA-1958/s11>,
+        <http://propertygraph.pk/resource/section/DPLSA-1958/s2-3> ;
+    pg:caseNumber "Civil Appeal No. 802 of 1984" ;
+    pg:citation "1994 SCMR 456" ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "1991-01-22T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/EvacueePropertySettlement>,
+        <http://propertygraph.pk/resource/principle/Laches>,
+        <http://propertygraph.pk/resource/principle/LandClassification> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/capt-asmat-hayat-khan> ;
+    pg:hasDisputeType pg:KhasraDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/abdul-shakurul-salam>,
+        <http://propertygraph.pk/resource/judge/muhammad-afzal-lone> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/yousaf-masih> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/1994-SCMR-456/allotment-asmat> ;
+    pg:mainPoint "Whether construction is subservient to agriculture is a question of fact; under para 29 of the Rehabilitation Scheme the Special Jamabandi classification governs, so land recorded as Ghair Mumkin Abadi could not be allotted as agricultural land." ;
+    pg:outcome "Appeal dismissed; allotment of Ghair Mumkin Abadi land set aside" ;
+    pg:reportYear 1994 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/58493/capt-asmat-hayat-khan-vs-yousaf-masih-1994-scmr-456"^^xsd:anyURI ;
+    rdfs:comment "Appellants were allotted 16 Kanals 10 Marlas on which respondents had built houses. Supreme Court upheld the High Court: land was recorded Ghair Mumkin Abadi and not shown to be subservient to agriculture, so the allotment was void." .
+
+<http://propertygraph.pk/resource/case/2000-SCMR-1021> a pg:SupremeCourtCase ;
+    rdfs:label "Mst. Hajran Bibi v. Mst. Maryam Bibi (2000 SCMR 1021)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/2000-SCMR-1021/land-chhotey-khan> ;
+    pg:appliesSection <http://propertygraph.pk/resource/section/CPC-1908/s96>,
+        <http://propertygraph.pk/resource/section/LRA-1967/s42-7> ;
+    pg:caseNumber "Civil Petitions Nos. 27-L and 28-L of 1999" ;
+    pg:citation "2000 SCMR 1021" ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "1999-11-22T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/ConstructivePossession>,
+        <http://propertygraph.pk/resource/principle/EssentialsOfHiba>,
+        <http://propertygraph.pk/resource/principle/MutationProcedure>,
+        <http://propertygraph.pk/resource/principle/OwnersRightToGift> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/mst-hajran-bibi> ;
+    pg:hasDisputeType pg:GiftDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/ch-muhammad-arif>,
+        <http://propertygraph.pk/resource/judge/saiduzzaman-siddiqui>,
+        <http://propertygraph.pk/resource/judge/sh-riaz-ahmed> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/mst-maryam-bibi> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/2000-SCMR-1021/gift-mutations-1984> ;
+    pg:mainPoint "An owner may gift property during lifetime even if heirs are deprived; under s.42(7) Land Revenue Act 1967 the presence of the donor (person whose right is acquired), not the donee, is required when a mutation is sanctioned." ;
+    pg:outcome "Petitions dismissed; gift mutations upheld" ;
+    pg:reportYear 2000 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/81529/mst-hajran-bibi-and-anothers-vs-mst-maryam-bibi-and-anothers-2000-scmr-1021"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/ch-muhammad-arif> ;
+    rdfs:comment "Heirs challenged gifts of agricultural land by Chhotey Khan to his wife and brother-in-law. Supreme Court upheld the gifts: owner's absolute right to gift in lifetime, and s.42(7) LRA requires the donor's presence, not the donee's." .
+
+<http://propertygraph.pk/resource/case/2002-SCMR-1801> a pg:SupremeCourtCase ;
+    rdfs:label "Ghulam Muhammad v. Farooq Ahmed (2002 SCMR 1801)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/2002-SCMR-1801/inherited-land> ;
+    pg:caseNumber "Civil Petition No. 1521 of 1999" ;
+    pg:citation "2002 SCMR 1801" ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "2001-11-28T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/BurdenOfProofOnBeneficiary>,
+        <http://propertygraph.pk/resource/principle/ConcurrentFindings>,
+        <http://propertygraph.pk/resource/principle/FraudAndMisrepresentation>,
+        <http://propertygraph.pk/resource/principle/ProtectionOfPardanashinWomen> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/ghulam-muhammad> ;
+    pg:hasDisputeType pg:PowerOfAttorneyDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/abdul-hameed-dogar>,
+        <http://propertygraph.pk/resource/judge/munir-a-sheikh>,
+        <http://propertygraph.pk/resource/judge/rana-bhagwandas> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/farooq-ahmed> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/2002-SCMR-1801/poa-pardanashin>,
+        <http://propertygraph.pk/resource/transaction/2002-SCMR-1801/sale-to-brother> ;
+    pg:mainPoint "Transactions with illiterate pardanashin women demand extreme caution; absence of close male relatives at execution plus a relative as beneficiary strongly supports a presumption of fraud." ;
+    pg:outcome "Leave refused; power of attorney and sale to the lady's brother held fraudulent" ;
+    pg:reportYear 2002 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/89262/ghulam-muhammad-vs-farooq-ahmed-2002-scmr-1801"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/munir-a-sheikh> ;
+    rdfs:comment "An illiterate pardanashin lady's land was sold to her brother through a power of attorney. Courts found fraud and misrepresentation; Supreme Court refused leave, stressing extreme caution in such transactions." .
+
+<http://propertygraph.pk/resource/case/2003-SCMR-41> a pg:SupremeCourtCase ;
+    rdfs:label "Muhammad Yaqoob through Legal Heirs v. Feroze Khan (2003 SCMR 41)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/2003-SCMR-41/land-dhudhial> ;
+    pg:appliesSection <http://propertygraph.pk/resource/section/QSO-1984/a31> ;
+    pg:caseNumber "Civil Petition for Leave to Appeal No. 2473 of 2001" ;
+    pg:citation "2003 SCMR 41" ;
+    pg:citesCase <http://propertygraph.pk/resource/case/PLD-1964-SC-143> ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "2002-06-30T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/AdmissionAgainstInterest>,
+        <http://propertygraph.pk/resource/principle/DeliveryOfPossession>,
+        <http://propertygraph.pk/resource/principle/EssentialsOfHiba>,
+        <http://propertygraph.pk/resource/principle/MutationProcedure> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/muhammad-yaqoob> ;
+    pg:hasDisputeType pg:GiftDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/javed-iqbal>,
+        <http://propertygraph.pk/resource/judge/muhammad-nawaz-abbasi> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/feroze-khan> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/2003-SCMR-41/hiba-mutation> ;
+    pg:mainPoint "Delivery of possession is an essential ingredient of a valid gift under Islamic law; without it the hiba (and its mutation) cannot stand." ;
+    pg:outcome "Petition dismissed; leave refused; concurrent findings that gift was invalid upheld" ;
+    pg:reportYear 2003 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/94783/muhammad-yaqoob-through-legal-heirs-vs-feroze-khan-2003-scmr-41"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/javed-iqbal> ;
+    rdfs:comment "Respondents challenged a hiba mutation in favour of the petitioner as forged. All lower courts held no valid gift or delivery of possession was made by donor Sher Zaman. Supreme Court refused leave, holding the concurrent findings unexceptionable." .
+
+<http://propertygraph.pk/resource/case/2005-SCMR-911> a pg:SupremeCourtCase ;
+    rdfs:label "Khalil Ahmad v. Abdul Jabbar Khan (2005 SCMR 911)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/2005-SCMR-911/land-tibba> ;
+    pg:appliesSection <http://propertygraph.pk/resource/section/LRA-1967/s42>,
+        <http://propertygraph.pk/resource/section/LRA-1967/s42-7> ;
+    pg:caseNumber "Civil Petition for Leave to Appeal No. 691/L of 2000" ;
+    pg:citation "2005 SCMR 911" ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "2003-04-07T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/EssentialsOfHiba>,
+        <http://propertygraph.pk/resource/principle/MarzUlMaut>,
+        <http://propertygraph.pk/resource/principle/MisreadingOfEvidence>,
+        <http://propertygraph.pk/resource/principle/MutationProcedure> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/khalil-ahmad> ;
+    pg:hasDisputeType pg:GiftDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/khalil-ur-rehman-ramday>,
+        <http://propertygraph.pk/resource/judge/tanvir-ahmed-khan> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/abdul-jabbar-khan> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/2005-SCMR-911/gift-mutation-grandson> ;
+    pg:mainPoint "Reporting an acquisition to the Patwari under s.42 Land Revenue Act 1967 is a ministerial act; non-appearance before the Patwari does not invalidate a mutation properly attested before the Revenue Officer." ;
+    pg:outcome "Appeal allowed; concurrent findings reversed; gift mutation upheld" ;
+    pg:reportYear 2005 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/104238/khalil-ahmad-vs-abdul-jabbar-khan-2005-scmr-911"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/khalil-ur-rehman-ramday> ;
+    rdfs:comment "Collaterals had obtained concurrent decrees declaring a grandfather's gift mutation to his maternal grandson void. Supreme Court reversed for gross misreading of evidence: donor sound and gift witnessed by independent persons." .
+
+<http://propertygraph.pk/resource/case/2006-SCMR-562> a pg:SupremeCourtCase ;
+    rdfs:label "Major (Retd.) Barkat Ali v. Qaim Din (2006 SCMR 562)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/2006-SCMR-562/khasra-4550-271>,
+        <http://propertygraph.pk/resource/property/2006-SCMR-562/khasra-4551-271> ;
+    pg:appliesSection <http://propertygraph.pk/resource/section/DPLSA-1958/s10> ;
+    pg:caseNumber "Civil Review Petitions Nos. 88, 106 and 127 of 1998" ;
+    pg:citation "2006 SCMR 562" ;
+    pg:citesCase <http://propertygraph.pk/resource/case/PLD-1964-SC-260>,
+        <http://propertygraph.pk/resource/case/PLD-2001-SC-415> ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/EvacueePropertySettlement>,
+        <http://propertygraph.pk/resource/principle/FraudAndMisrepresentation>,
+        <http://propertygraph.pk/resource/principle/LandClassification>,
+        <http://propertygraph.pk/resource/principle/VestedRights> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/major-retd-barkat-ali> ;
+    pg:hasDisputeType pg:KhasraDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/iftikhar-muhammad-chaudhry>,
+        <http://propertygraph.pk/resource/judge/mian-shakirullah-jan>,
+        <http://propertygraph.pk/resource/judge/rana-bhagwandas> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/qaim-din> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/2006-SCMR-562/allotment-abdul-aziz>,
+        <http://propertygraph.pk/resource/transaction/2006-SCMR-562/auction-barkat-ali> ;
+    pg:mainPoint "Long-vested rights of allottees of agricultural evacuee land under the 1958 Act are protected against an auction-purchaser who manipulated the record to enlarge his auctioned land." ;
+    pg:outcome "Auction-purchaser's review petition dismissed; allottees' review petitions allowed" ;
+    pg:reportYear 2006 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/109971/major-retd-barkat-ali-vs-qaim-din-2006-scmr-562"^^xsd:anyURI ;
+    rdfs:comment "Competing claims between an auction-purchaser and agricultural allottees over Khasra Nos. 4550-4551/271 at Kharian. Supreme Court dismissed the auction-purchaser's review and allowed the allottees' reviews." .
+
+<http://propertygraph.pk/resource/case/2008-SCMR-1199> a pg:SupremeCourtCase ;
+    rdfs:label "Zeb Ellahi alias Zeba v. Muhammad Ramzan (2008 SCMR 1199)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/2008-SCMR-1199/land-ramzan> ;
+    pg:caseNumber "Civil Petition No. 3173-L of 2000" ;
+    pg:citation "2008 SCMR 1199" ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "2005-06-01T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/AgentSelfDealing>,
+        <http://propertygraph.pk/resource/principle/ConcurrentFindings>,
+        <http://propertygraph.pk/resource/principle/ExcessOfAuthority>,
+        <http://propertygraph.pk/resource/principle/FraudAndMisrepresentation> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/zeb-ellahi-alias-zeba> ;
+    pg:hasDisputeType pg:PowerOfAttorneyDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/falak-sher>,
+        <http://propertygraph.pk/resource/judge/tassaduq-hussain-jillani> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/muhammad-ramzan> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/2008-SCMR-1199/general-poa>,
+        <http://propertygraph.pk/resource/transaction/2008-SCMR-1199/sale-to-brother> ;
+    pg:mainPoint "A sale by an attorney under a power of attorney obtained by fraud and conferring no power to sell - especially a transfer to the attorney's own relative - is void." ;
+    pg:outcome "Petition dismissed; leave refused; power of attorney and sale deed declared fraudulent and void" ;
+    pg:reportYear 2008 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/123829/zeb-ellahi-alias-zeba-vs-muhammad-ramzan-2008-scmr-1199"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/tassaduq-hussain-jillani> ;
+    rdfs:comment "Respondents' thumb impressions were obtained on blank papers; the resulting general power of attorney had no power to sell, yet the attorney sold the land to his real brother. Concurrent findings of fraud upheld; leave refused." .
+
+<http://propertygraph.pk/resource/case/2014-SCMR-1469> a pg:SupremeCourtCase ;
+    rdfs:label "Mst. Zaitoon Begum v. Nazar Hussain (2014 SCMR 1469)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/2014-SCMR-1469/property-zaitoon> ;
+    pg:appliesSection <http://propertygraph.pk/resource/section/CPC-1908/s12-2> ;
+    pg:caseNumber "Civil Appeals Nos. 1181-1182 of 2007" ;
+    pg:citation "2014 SCMR 1469" ;
+    pg:citesCase <http://propertygraph.pk/resource/case/2004-SCMR-1370>,
+        <http://propertygraph.pk/resource/case/2009-SCMR-40>,
+        <http://propertygraph.pk/resource/case/PLD-1983-SC-53>,
+        <http://propertygraph.pk/resource/case/PLD-1990-SC-642> ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "2014-05-13T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/BonaFidePurchaser>,
+        <http://propertygraph.pk/resource/principle/ConcurrentFindings>,
+        <http://propertygraph.pk/resource/principle/FraudAndMisrepresentation>,
+        <http://propertygraph.pk/resource/principle/ProtectionOfPardanashinWomen> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/mst-zaitoon-begum> ;
+    pg:hasDisputeType pg:PowerOfAttorneyDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/dost-muhammad-khan>,
+        <http://propertygraph.pk/resource/judge/sarmad-jalal-osmany> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/nazar-hussain> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/2014-SCMR-1469/registered-poa>,
+        <http://propertygraph.pk/resource/transaction/2014-SCMR-1469/sale-bona-fide> ;
+    pg:mainPoint "Protection of illiterate/parda-nashin ladies is not a licence for false or conflicting claims; a bona fide purchaser is not prejudiced by a principal-agent dispute over sale proceeds." ;
+    pg:outcome "Appeals dismissed; registered power of attorney and sale to bona fide purchaser upheld" ;
+    pg:reportYear 2014 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/213956/mst-zaitoon-begum-versus-nazar-hussain-2014-scmr-1469"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/dost-muhammad-khan> ;
+    rdfs:comment "A parda-nashin lady challenged a registered general power of attorney and the sale made under it. Supreme Court held fraud unproved (execution admitted before Sub-Registrar, inconsistent stances) and protected the bona fide purchaser." .
+
+<http://propertygraph.pk/resource/case/2016-SCMR-662> a pg:SupremeCourtCase ;
+    rdfs:label "Mst. Saadia v. Mst. Gul Bibi (2016 SCMR 662)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/2016-SCMR-662/house-923> ;
+    pg:appliesSection <http://propertygraph.pk/resource/section/CPC-1908/O7R14>,
+        <http://propertygraph.pk/resource/section/CPC-1908/s96>,
+        <http://propertygraph.pk/resource/section/RegistrationAct-1908/s17>,
+        <http://propertygraph.pk/resource/section/RegistrationAct-1908/s49> ;
+    pg:caseNumber "Civil Appeal No. 194-P of 2010" ;
+    pg:citation "2016 SCMR 662" ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "2015-12-15T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/AttestingWitnesses>,
+        <http://propertygraph.pk/resource/principle/DeliveryOfPossession>,
+        <http://propertygraph.pk/resource/principle/EssentialsOfHiba>,
+        <http://propertygraph.pk/resource/principle/MisreadingOfEvidence>,
+        <http://propertygraph.pk/resource/principle/UnregisteredDocument> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/mst-saadia> ;
+    pg:hasDisputeType pg:GiftDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/amir-hani-muslim>,
+        <http://propertygraph.pk/resource/judge/anwar-zaheer-jamali>,
+        <http://propertygraph.pk/resource/judge/iqbal-hameed-ur-rehman> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/mst-gul-bibi> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/2016-SCMR-662/gift-1986>,
+        <http://propertygraph.pk/resource/transaction/2016-SCMR-662/gift-1995> ;
+    pg:mainPoint "A gift must be proved independently through the three essentials of a valid hiba - offer, acceptance and delivery of possession; unregistered, withheld documents with unexamined attesting witnesses cannot establish title." ;
+    pg:outcome "Civil appeal allowed; suit dismissed; concurrent findings of three courts set aside" ;
+    pg:reportYear 2016 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/159848/mst-saadia-vs-mst-gul-bibi-2016-p-s-c-381"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/anwar-zaheer-jamali> ;
+    rdfs:comment "Respondent claimed a Peshawar house through two unregistered gift deeds (1986 and 1995). Supreme Court found patent misreading/non-reading of evidence by the three lower courts: originals not produced (O.VII R.14 CPC), attesting witnesses not examined, and no witness proved offer, acceptance and delivery of possession. Appeal allowed and suit dismissed." .
+
+<http://propertygraph.pk/resource/case/2020-SCMR-276> a pg:SupremeCourtCase ;
+    rdfs:label "Muhammad Sarwar v. Mumtaz Bibi (2020 SCMR 276)" ;
+    pg:aboutProperty <http://propertygraph.pk/resource/property/2020-SCMR-276/land-mandiala> ;
+    pg:appliesSection <http://propertygraph.pk/resource/section/LRA-1967/s42>,
+        <http://propertygraph.pk/resource/section/QSO-1984/a129> ;
+    pg:caseNumber "Civil Petition No. 1950-L of 2018" ;
+    pg:citation "2020 SCMR 276" ;
+    pg:decidedBy <http://propertygraph.pk/resource/court/supreme-court-of-pakistan> ;
+    pg:decisionDate "2019-10-03T00:00:00"^^xsd:dateTime ;
+    pg:discussesPrinciple <http://propertygraph.pk/resource/principle/AdverseInference>,
+        <http://propertygraph.pk/resource/principle/BurdenOfProofOnBeneficiary>,
+        <http://propertygraph.pk/resource/principle/DisinheritanceOfFemaleHeirs>,
+        <http://propertygraph.pk/resource/principle/EssentialsOfHiba>,
+        <http://propertygraph.pk/resource/principle/MutationProcedure>,
+        <http://propertygraph.pk/resource/principle/ProtectionOfPardanashinWomen> ;
+    pg:hasAppellant <http://propertygraph.pk/resource/person/muhammad-sarwar> ;
+    pg:hasDisputeType pg:GiftDispute ;
+    pg:hasJudge <http://propertygraph.pk/resource/judge/faisal-arab>,
+        <http://propertygraph.pk/resource/judge/ijaz-ul-ahsan>,
+        <http://propertygraph.pk/resource/judge/umar-ata-bandial> ;
+    pg:hasRespondent <http://propertygraph.pk/resource/person/mumtaz-bibi> ;
+    pg:hasTransaction <http://propertygraph.pk/resource/transaction/2020-SCMR-276/oral-gift-mutation> ;
+    pg:mainPoint "The beneficiary must prove every ingredient of an oral gift with cogent evidence (date, time, place, witnesses); mutations must be sanctioned in Majlis-e-Aam under s.42 Land Revenue Act 1967; withholding material witnesses invites adverse inference under Art.129 QSO." ;
+    pg:outcome "Petition dismissed; leave refused; gift mutation held fraudulent" ;
+    pg:reportYear 2020 ;
+    pg:sourceURL "https://pakistancaselaw.com/case/176979/muhammad-sarwar-vs-mumtaz-bibi-2020-scmr-276"^^xsd:anyURI ;
+    pg:writtenBy <http://propertygraph.pk/resource/judge/ijaz-ul-ahsan> ;
+    rdfs:comment "Two pardanashin sisters sued their brother over a gift mutation of their father's land. Supreme Court upheld the High Court: the brother never specified the gift's particulars, the mutation was not sanctioned in a public assembly, and the father had died before the mutation was entered." .
+
+<http://propertygraph.pk/resource/section/CPC-1908/s115> a pg:Section ;
+    rdfs:label "Section 115, CPC" ;
+    pg:about "Revisional jurisdiction of the High Court over subordinate courts." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/CPC-1908> .
+
+<http://propertygraph.pk/resource/section/CPC-1908/s35A> a pg:Section ;
+    rdfs:label "Section 35-A, CPC" ;
+    pg:about "Compensatory costs in respect of false or vexatious claims or defences." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/CPC-1908> .
+
+<http://propertygraph.pk/resource/section/DPLSA-1958/s16> a pg:Section ;
+    rdfs:label "Section 16, Land Settlement Act 1958" ;
+    pg:about "Provision on rights of transferees of evacuee land (as cited in 2001 SCMR 585)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/DPLSA-1958> .
+
+<http://propertygraph.pk/resource/section/DPLSA-1958/s5-2> a pg:Section ;
+    rdfs:label "Section 5(2), Land Settlement Act 1958" ;
+    pg:about "Provision on the evacuee land placed in the compensation pool for settlement (as cited in 2001 SCMR 585)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/DPLSA-1958> .
+
+<http://propertygraph.pk/resource/section/LRA-1967/s52> a pg:Section ;
+    rdfs:label "Section 52, Land Revenue Act 1967" ;
+    pg:about "Presumption of truth attaching to entries in the record of rights (rebuttable)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/LRA-1967> .
+
+<http://propertygraph.pk/resource/section/QSO-1984/a117> a pg:Section ;
+    rdfs:label "Article 117, Qanun-e-Shahadat" ;
+    pg:about "Burden of proof lies on the person who asserts a fact." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/QSO-1984> .
+
+<http://propertygraph.pk/resource/section/QSO-1984/a118> a pg:Section ;
+    rdfs:label "Article 118, Qanun-e-Shahadat" ;
+    pg:about "On whom the burden of proof lies (the party who would fail if no evidence were given)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/QSO-1984> .
+
+<http://propertygraph.pk/resource/section/QSO-1984/a79> a pg:Section ;
+    rdfs:label "Article 79, Qanun-e-Shahadat" ;
+    pg:about "Proof of execution of a document required by law to be attested (calling attesting witnesses)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/QSO-1984> .
+
+<http://propertygraph.pk/resource/section/TPA-1882/s123> a pg:Section ;
+    rdfs:label "Section 123, Transfer of Property Act" ;
+    pg:about "Mode of making a gift of immovable property (registered instrument)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/TPA-1882> .
+
+<http://propertygraph.pk/resource/section/TPA-1882/s129> a pg:Section ;
+    rdfs:label "Section 129, Transfer of Property Act" ;
+    pg:about "Saving: the gift provisions do not affect rules of Muhammadan law, so a hiba is governed by Muslim personal law (offer, acceptance, possession)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/TPA-1882> .
+
+<http://propertygraph.pk/resource/case/2004-SCMR-1370> a pg:LegalCase ;
+    rdfs:label "2004 SCMR 1370" ;
+    pg:citation "2004 SCMR 1370" ;
+    pg:reportYear 2004 .
+
+<http://propertygraph.pk/resource/case/2009-SCMR-40> a pg:LegalCase ;
+    rdfs:label "2009 SCMR 40" ;
+    pg:citation "2009 SCMR 40" ;
+    pg:reportYear 2009 .
+
+<http://propertygraph.pk/resource/case/PLD-1964-SC-143> a pg:LegalCase ;
+    rdfs:label "PLD 1964 SC 143" ;
+    pg:citation "PLD 1964 SC 143" ;
+    pg:reportYear 1964 .
+
+<http://propertygraph.pk/resource/case/PLD-1964-SC-260> a pg:LegalCase ;
+    rdfs:label "PLD 1964 SC 260" ;
+    pg:citation "PLD 1964 SC 260" ;
+    pg:reportYear 1964 .
+
+<http://propertygraph.pk/resource/case/PLD-1971-SC-82> a pg:LegalCase ;
+    rdfs:label "PLD 1971 SC 82" ;
+    pg:citation "PLD 1971 SC 82" ;
+    pg:reportYear 1971 .
+
+<http://propertygraph.pk/resource/case/PLD-1983-SC-53> a pg:LegalCase ;
+    rdfs:label "PLD 1983 SC 53" ;
+    pg:citation "PLD 1983 SC 53" ;
+    pg:reportYear 1983 .
+
+<http://propertygraph.pk/resource/case/PLD-1990-SC-642> a pg:LegalCase ;
+    rdfs:label "PLD 1990 SC 642" ;
+    pg:citation "PLD 1990 SC 642" ;
+    pg:reportYear 1990 .
+
+<http://propertygraph.pk/resource/case/PLD-2001-SC-415> a pg:LegalCase ;
+    rdfs:label "PLD 2001 SC 415" ;
+    pg:citation "PLD 2001 SC 415" ;
+    pg:reportYear 2001 .
+
+<http://propertygraph.pk/resource/claim/1987-SCMR-1618/mukhbari-claim> a pg:Claim ;
+    rdfs:label "Mukhbari application of respondents 1 and 2 against Khasra No. 737/257" ;
+    pg:claimAbout <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-737-257> ;
+    pg:claimGround "Khasra No. 737/257 is a Ghair Mumkin house and could not be transferred under the Displaced Persons (Land Settlement) Act 1958" ;
+    pg:courtNote "Settlement authorities misdirected themselves: the 1963 proceedings concerned Khasra No. 736/257, not 737/257; the Ghair Mumkin status/transferability of 737/257 was never considered, so remand was justified." .
+
+<http://propertygraph.pk/resource/earlier-decision/1987-SCMR-1618/proceedings-1963> a pg:EarlierDecision ;
+    rdfs:label "1963 settlement proceedings: Qazi Ibrahim v. Ghulam Rasul" ;
+    pg:courtNote "Appeal against confirmation rejected by Deputy Rehabilitation Commissioner (Land) on 1-4-1963; revision dismissed 1963. Related to Khasra No. 736/257 (15 Marlas) only." ;
+    pg:decidedParcel <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-736-257> ;
+    pg:decisionYear 1963 .
+
+<http://propertygraph.pk/resource/judge/abdul-hameed-dogar> a pg:Judge ;
+    rdfs:label "Justice Abdul Hameed Dogar" .
+
+<http://propertygraph.pk/resource/judge/abdul-shakurul-salam> a pg:Judge ;
+    rdfs:label "Justice Abdul Shakurul Salam" .
+
+<http://propertygraph.pk/resource/judge/amir-hani-muslim> a pg:Judge ;
+    rdfs:label "Justice Amir Hani Muslim" .
+
+<http://propertygraph.pk/resource/judge/faisal-arab> a pg:Judge ;
+    rdfs:label "Justice Faisal Arab" .
+
+<http://propertygraph.pk/resource/judge/falak-sher> a pg:Judge ;
+    rdfs:label "Justice Falak Sher" .
+
+<http://propertygraph.pk/resource/judge/iftikhar-muhammad-chaudhry> a pg:Judge ;
+    rdfs:label "Justice Iftikhar Muhammad Chaudhry" .
+
+<http://propertygraph.pk/resource/judge/iqbal-hameed-ur-rehman> a pg:Judge ;
+    rdfs:label "Justice Iqbal Hameed-ur-Rehman" .
+
+<http://propertygraph.pk/resource/judge/mian-shakirullah-jan> a pg:Judge ;
+    rdfs:label "Justice Mian Shakirullah Jan" .
+
+<http://propertygraph.pk/resource/judge/muhammad-afzal-lone> a pg:Judge ;
+    rdfs:label "Justice Muhammad Afzal Lone" .
+
+<http://propertygraph.pk/resource/judge/muhammad-haleem> a pg:Judge ;
+    rdfs:label "Justice Muhammad Haleem" .
+
+<http://propertygraph.pk/resource/judge/muhammad-nawaz-abbasi> a pg:Judge ;
+    rdfs:label "Justice Muhammad Nawaz Abbasi" .
+
+<http://propertygraph.pk/resource/judge/saiduzzaman-siddiqui> a pg:Judge ;
+    rdfs:label "Justice Saiduzzaman Siddiqui" .
+
+<http://propertygraph.pk/resource/judge/sajjad-ali-shah> a pg:Judge ;
+    rdfs:label "Justice Sajjad Ali Shah" .
+
+<http://propertygraph.pk/resource/judge/sarmad-jalal-osmany> a pg:Judge ;
+    rdfs:label "Justice Sarmad Jalal Osmany" .
+
+<http://propertygraph.pk/resource/judge/sh-riaz-ahmed> a pg:Judge ;
+    rdfs:label "Justice Sh. Riaz Ahmed" .
+
+<http://propertygraph.pk/resource/judge/tanvir-ahmed-khan> a pg:Judge ;
+    rdfs:label "Justice Tanvir Ahmed Khan" .
+
+<http://propertygraph.pk/resource/judge/umar-ata-bandial> a pg:Judge ;
+    rdfs:label "Justice Umar Ata Bandial" .
+
+<http://propertygraph.pk/resource/judge/zaffar-hussain-mirza> a pg:Judge ;
+    rdfs:label "Justice Zaffar Hussain Mirza" .
+
+<http://propertygraph.pk/resource/person/abdul-aziz> a pg:Person ;
+    rdfs:label "Abdul Aziz" .
+
+<http://propertygraph.pk/resource/person/abdul-jabbar-khan> a pg:Person ;
+    rdfs:label "Abdul Jabbar Khan" .
+
+<http://propertygraph.pk/resource/person/chhotey-khan> a pg:Person ;
+    rdfs:label "Chhotey Khan" .
+
+<http://propertygraph.pk/resource/person/faqiria> a pg:Person ;
+    rdfs:label "Faqiria" .
+
+<http://propertygraph.pk/resource/person/farid> a pg:Person ;
+    rdfs:label "Farid" .
+
+<http://propertygraph.pk/resource/person/farooq-ahmed> a pg:Person ;
+    rdfs:label "Farooq Ahmed" .
+
+<http://propertygraph.pk/resource/person/father-of-the-parties> a pg:Person ;
+    rdfs:label "Father of the parties" .
+
+<http://propertygraph.pk/resource/person/fazal-muhammad-bhatti> a pg:Person ;
+    rdfs:label "Fazal Muhammad Bhatti" .
+
+<http://propertygraph.pk/resource/person/feroze-khan> a pg:Person ;
+    rdfs:label "Feroze Khan" .
+
+<http://propertygraph.pk/resource/person/karam-hussain-shah> a pg:Person ;
+    rdfs:label "Karam Hussain Shah" .
+
+<http://propertygraph.pk/resource/person/late-mother-of-the-plaintiffs> a pg:Person ;
+    rdfs:label "Late mother of the plaintiffs" .
+
+<http://propertygraph.pk/resource/person/maternal-grandfather-of-khalil-ahmad> a pg:Person ;
+    rdfs:label "Maternal grandfather of Khalil Ahmad" .
+
+<http://propertygraph.pk/resource/person/mst-fehmida-begum> a pg:Person ;
+    rdfs:label "Mst. Fehmida Begum" .
+
+<http://propertygraph.pk/resource/person/mst-hajran-bibi> a pg:Person ;
+    rdfs:label "Mst. Hajran Bibi" .
+
+<http://propertygraph.pk/resource/person/mst-maryam-bibi> a pg:Person ;
+    rdfs:label "Mst. Maryam Bibi" .
+
+<http://propertygraph.pk/resource/person/mst-saadia> a pg:Person ;
+    rdfs:label "Mst. Saadia" .
+
+<http://propertygraph.pk/resource/person/mumtaz-bibi> a pg:Person ;
+    rdfs:label "Mumtaz Bibi" .
+
+<http://propertygraph.pk/resource/person/qaim-din> a pg:Person ;
+    rdfs:label "Qaim Din" .
+
+<http://propertygraph.pk/resource/person/real-brother-of-the-attorney> a pg:Person ;
+    rdfs:label "Real brother of the attorney" .
+
+<http://propertygraph.pk/resource/person/sher-zaman> a pg:Person ;
+    rdfs:label "Sher Zaman" .
+
+<http://propertygraph.pk/resource/person/wife-and-brother-in-law-of-chhotey-khan> a pg:Person ;
+    rdfs:label "Wife and brother-in-law of Chhotey Khan" .
+
+<http://propertygraph.pk/resource/person/yousaf-masih> a pg:Person ;
+    rdfs:label "Yousaf Masih" .
+
+<http://propertygraph.pk/resource/person/zeb-ellahi-alias-zeba> a pg:Person ;
+    rdfs:label "Zeb Ellahi alias Zeba" .
+
+<http://propertygraph.pk/resource/place/district/gujranwala> a pg:District ;
+    rdfs:label "Gujranwala" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/district/gujrat> a pg:District ;
+    rdfs:label "Gujrat" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/district/jhelum> a pg:District ;
+    rdfs:label "Jhelum" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/district/khushab> a pg:District ;
+    rdfs:label "Khushab" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/district/peshawar> a pg:District ;
+    rdfs:label "Peshawar" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/khyber-pakhtunkhwa> .
+
+<http://propertygraph.pk/resource/place/district/sargodha> a pg:District ;
+    rdfs:label "Sargodha" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/district/vehari> a pg:District ;
+    rdfs:label "Vehari" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/province/khyber-pakhtunkhwa> a pg:Province ;
+    rdfs:label "Khyber Pakhtunkhwa" .
+
+<http://propertygraph.pk/resource/place/tehsil/chakwal> a pg:Tehsil ;
+    rdfs:label "Chakwal" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/jhelum> .
+
+<http://propertygraph.pk/resource/place/tehsil/gujranwala> a pg:Tehsil ;
+    rdfs:label "Gujranwala" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujranwala> .
+
+<http://propertygraph.pk/resource/place/tehsil/kharian> a pg:Tehsil ;
+    rdfs:label "Kharian" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/gujrat> .
+
+<http://propertygraph.pk/resource/place/tehsil/mailsi> a pg:Tehsil ;
+    rdfs:label "Mailsi" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/vehari> .
+
+<http://propertygraph.pk/resource/place/tehsil/pasrur> a pg:Tehsil ;
+    rdfs:label "Pasrur" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/sialkot> .
+
+<http://propertygraph.pk/resource/place/village/dhudhial> a pg:Village ;
+    rdfs:label "Dhudhial" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/tehsil/chakwal> .
+
+<http://propertygraph.pk/resource/place/village/mandiala> a pg:Village ;
+    rdfs:label "Mandiala" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/tehsil/pasrur> .
+
+<http://propertygraph.pk/resource/place/village/mohallah-shah-faisal-kochi-bazar> a pg:Village ;
+    rdfs:label "Mohallah Shah Faisal, Kochi Bazar" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/peshawar> .
+
+<http://propertygraph.pk/resource/place/village/tibba> a pg:Village ;
+    rdfs:label "Tibba" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/tehsil/mailsi> .
+
+<http://propertygraph.pk/resource/principle/AdmissionAgainstInterest> a pg:LegalPrinciple ;
+    rdfs:label "Admission against interest" .
+
+<http://propertygraph.pk/resource/principle/AdverseInference> a pg:LegalPrinciple ;
+    rdfs:label "Adverse inference from withheld evidence" .
+
+<http://propertygraph.pk/resource/principle/AgentSelfDealing> a pg:LegalPrinciple ;
+    rdfs:label "Attorney transferring principal's property to self or relatives" .
+
+<http://propertygraph.pk/resource/principle/AttestingWitnesses> a pg:LegalPrinciple ;
+    rdfs:label "Proof through attesting / marginal witnesses" .
+
+<http://propertygraph.pk/resource/principle/BonaFidePurchaser> a pg:LegalPrinciple ;
+    rdfs:label "Protection of bona fide purchaser for value" .
+
+<http://propertygraph.pk/resource/principle/ConstructivePossession> a pg:LegalPrinciple ;
+    rdfs:label "Constructive possession" .
+
+<http://propertygraph.pk/resource/principle/DisinheritanceOfFemaleHeirs> a pg:LegalPrinciple ;
+    rdfs:label "Gifts depriving female heirs of inheritance" .
+
+<http://propertygraph.pk/resource/principle/ExcessOfAuthority> a pg:LegalPrinciple ;
+    rdfs:label "Agent acting beyond authority under power of attorney" .
+
+<http://propertygraph.pk/resource/principle/Laches> a pg:LegalPrinciple ;
+    rdfs:label "Laches (delay)" .
+
+<http://propertygraph.pk/resource/principle/NonFramingOfIssues> a pg:LegalPrinciple ;
+    rdfs:label "Effect of non-framing of issues" .
+
+<http://propertygraph.pk/resource/principle/OwnersRightToGift> a pg:LegalPrinciple ;
+    rdfs:label "Owner's right to gift property during lifetime" .
+
+<http://propertygraph.pk/resource/principle/Remand> a pg:LegalPrinciple ;
+    rdfs:label "Remand of case" .
+
+<http://propertygraph.pk/resource/principle/ResJudicata> a pg:LegalPrinciple ;
+    rdfs:label "Res judicata" .
+
+<http://propertygraph.pk/resource/principle/UnregisteredDocument> a pg:LegalPrinciple ;
+    rdfs:label "Unregistered documents and their evidentiary value" .
+
+<http://propertygraph.pk/resource/principle/VestedRights> a pg:LegalPrinciple ;
+    rdfs:label "Protection of vested rights" .
+
+<http://propertygraph.pk/resource/section/CPC-1908/O7R14> a pg:Section ;
+    rdfs:label "Order VII Rule 14, CPC" ;
+    pg:about "Production with the plaint of documents on which the plaintiff sues." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/CPC-1908> .
+
+<http://propertygraph.pk/resource/section/CPC-1908/s11> a pg:Section ;
+    rdfs:label "Section 11, CPC" ;
+    pg:about "Res judicata: no court shall try a matter directly and substantially in issue in a former suit between the same parties (or those claiming under them), heard and finally decided by a competent court." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/CPC-1908> .
+
+<http://propertygraph.pk/resource/section/CPC-1908/s12-2> a pg:Section ;
+    rdfs:label "Section 12(2), CPC" ;
+    pg:about "Challenge to a judgment/decree on the plea of fraud, misrepresentation or want of jurisdiction." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/CPC-1908> .
+
+<http://propertygraph.pk/resource/section/DPLSA-1958/s2-3> a pg:Section ;
+    rdfs:label "Section 2(3), Land Settlement Act 1958" ;
+    pg:about "Definition of agricultural land, including land and structures subservient to agriculture." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/DPLSA-1958> .
+
+<http://propertygraph.pk/resource/section/QSO-1984/a129> a pg:Section ;
+    rdfs:label "Article 129, Qanun-e-Shahadat" ;
+    pg:about "Court may presume facts, including that evidence withheld would be unfavourable to the party withholding it (adverse inference)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/QSO-1984> .
+
+<http://propertygraph.pk/resource/section/QSO-1984/a31> a pg:Section ;
+    rdfs:label "Article 31, Qanun-e-Shahadat" ;
+    pg:about "Admissions: effect of admissions against interest as evidence (as applied in 2003 SCMR 41)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/QSO-1984> .
+
+<http://propertygraph.pk/resource/section/RegistrationAct-1908/s17> a pg:Section ;
+    rdfs:label "Section 17, Registration Act" ;
+    pg:about "Documents of which registration is compulsory (incl. non-testamentary instruments transferring immovable property of value Rs.100 and upwards)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/RegistrationAct-1908> .
+
+<http://propertygraph.pk/resource/section/RegistrationAct-1908/s49> a pg:Section ;
+    rdfs:label "Section 49, Registration Act" ;
+    pg:about "Effect of non-registration of documents required to be registered." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/RegistrationAct-1908> .
+
+<http://propertygraph.pk/resource/transaction/1987-SCMR-1618/allotment-1959> a pg:Allotment ;
+    rdfs:label "Allotment from Settlement authorities to Faqiria" ;
+    pg:courtNote "Allotted 6-2-1959, confirmed 7-3-1959; inherited by sole heir Farid." ;
+    pg:documentType "Allotment order" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/settlement-authorities> ;
+    pg:hasStatus pg:Valid ;
+    pg:toPerson <http://propertygraph.pk/resource/person/faqiria> ;
+    pg:transactionDate "1959-02-06T00:00:00"^^xsd:dateTime ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-681-108-1-2>,
+        <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-736-257>,
+        <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-737-257>,
+        <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-856-544-502-3> .
+
+<http://propertygraph.pk/resource/transaction/1987-SCMR-1618/sale-1959> a pg:Sale ;
+    rdfs:label "Sale from Farid to Hakim Ghulam Rasul" ;
+    pg:courtNote "Sale mutation attested 19-5-1959; appellant allegedly built a house on the suit land. Transfer of Khasra 737/257 challenged by mukhbari application as Ghair Mumkin house." ;
+    pg:documentType "Sale mutation" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/farid> ;
+    pg:hasStatus pg:NotDecided ;
+    pg:possessionGiven true ;
+    pg:toPerson <http://propertygraph.pk/resource/person/hakim-ghulam-rasul> ;
+    pg:transactionDate "1959-05-19T00:00:00"^^xsd:dateTime ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-681-108-1-2>,
+        <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-736-257>,
+        <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-737-257>,
+        <http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-856-544-502-3> .
+
+<http://propertygraph.pk/resource/transaction/1993-SCMR-2018/gift-deed-mother> a pg:Gift ;
+    rdfs:label "Gift from Late mother of the plaintiffs to Mst. Saeeda Akhtar" ;
+    pg:courtNote "Marz-ul-maut (death-illness) alleged but rejected; for an unoccupied house, acceptance of the gift sufficiently established delivery of possession." ;
+    pg:documentType "Gift deed" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/late-mother-of-the-plaintiffs> ;
+    pg:hasStatus pg:Valid ;
+    pg:possessionGiven true ;
+    pg:toPerson <http://propertygraph.pk/resource/person/mst-saeeda-akhtar> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/1993-SCMR-2018/unoccupied-house> .
+
+<http://propertygraph.pk/resource/transaction/1994-SCMR-456/allotment-asmat> a pg:Allotment ;
+    rdfs:label "Allotment from Settlement authorities to Capt. Asmat Hayat Khan" ;
+    pg:courtNote "Land recorded as Ghair Mumkin Abadi in the Special Jamabandi; residential houses not shown to be subservient to agriculture under s.2(3); allotment void." ;
+    pg:documentType "Allotment order" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/settlement-authorities> ;
+    pg:hasStatus pg:Void ;
+    pg:toPerson <http://propertygraph.pk/resource/person/capt-asmat-hayat-khan> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/1994-SCMR-456/khasra-69-67-38> .
+
+<http://propertygraph.pk/resource/transaction/2000-SCMR-1021/gift-mutations-1984> a pg:Gift ;
+    rdfs:label "Gift from Chhotey Khan to Wife and brother-in-law of Chhotey Khan" ;
+    pg:courtNote "Gift mutations sanctioned in 1984 (year only reported); constructive possession accepted; donee's presence at sanction not required." ;
+    pg:documentType "Gift mutation" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/chhotey-khan> ;
+    pg:hasStatus pg:Valid ;
+    pg:possessionGiven true ;
+    pg:toPerson <http://propertygraph.pk/resource/person/wife-and-brother-in-law-of-chhotey-khan> ;
+    pg:transactionDate "1984-01-01T00:00:00"^^xsd:dateTime ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2000-SCMR-1021/land-chhotey-khan> .
+
+<http://propertygraph.pk/resource/transaction/2002-SCMR-1801/poa-pardanashin> a pg:PowerOfAttorney ;
+    rdfs:label "Power Of Attorney from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad" ;
+    pg:courtNote "No husband or sons present at execution; beneficiary of the sale was the lady's own brother." ;
+    pg:documentType "General power of attorney" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/illiterate-pardanashin-lady-predecessor-of-respondents> ;
+    pg:hasStatus pg:Void ;
+    pg:toPerson <http://propertygraph.pk/resource/person/ghulam-muhammad> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2002-SCMR-1801/inherited-land> .
+
+<http://propertygraph.pk/resource/transaction/2002-SCMR-1801/sale-to-brother> a pg:Sale ;
+    rdfs:label "Sale from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad" ;
+    pg:courtNote "Sale of inherited land to her brother under the impugned power of attorney." ;
+    pg:documentType "Sale deed" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/illiterate-pardanashin-lady-predecessor-of-respondents> ;
+    pg:hasStatus pg:Void ;
+    pg:receiverRelation "brother of principal" ;
+    pg:toPerson <http://propertygraph.pk/resource/person/ghulam-muhammad> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2002-SCMR-1801/inherited-land> .
+
+<http://propertygraph.pk/resource/transaction/2003-SCMR-41/hiba-mutation> a pg:Gift ;
+    rdfs:label "Gift from Sher Zaman to Muhammad Yaqoob" ;
+    pg:courtNote "Hiba mutation challenged as forged and fictitious; courts found no delivery of possession; admission against interest regarding lack of possession given weight." ;
+    pg:documentType "Gift mutation" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/sher-zaman> ;
+    pg:hasStatus pg:Void ;
+    pg:possessionGiven false ;
+    pg:toPerson <http://propertygraph.pk/resource/person/muhammad-yaqoob> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2003-SCMR-41/land-dhudhial> .
+
+<http://propertygraph.pk/resource/transaction/2005-SCMR-911/gift-mutation-grandson> a pg:Gift ;
+    rdfs:label "Gift from Maternal grandfather of Khalil Ahmad to Khalil Ahmad" ;
+    pg:courtNote "Donor was mentally sound and not in marz-ul-maut; gift made before independent witnesses (a Lambardar and a Councillor)." ;
+    pg:documentType "Gift mutation" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/maternal-grandfather-of-khalil-ahmad> ;
+    pg:hasStatus pg:Valid ;
+    pg:possessionGiven true ;
+    pg:toPerson <http://propertygraph.pk/resource/person/khalil-ahmad> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2005-SCMR-911/land-tibba> .
+
+<http://propertygraph.pk/resource/transaction/2006-SCMR-562/allotment-abdul-aziz> a pg:Allotment ;
+    rdfs:label "Allotment from Settlement authorities to Abdul Aziz" ;
+    pg:courtNote "Khasra No. 4551/271 allotted to Abdul Aziz, predecessor of the allottees; long-vested rights protected." ;
+    pg:documentType "Allotment order" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/settlement-authorities> ;
+    pg:hasStatus pg:Valid ;
+    pg:toPerson <http://propertygraph.pk/resource/person/abdul-aziz> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2006-SCMR-562/khasra-4551-271> .
+
+<http://propertygraph.pk/resource/transaction/2006-SCMR-562/auction-barkat-ali> a pg:Auction ;
+    rdfs:label "Auction from Settlement authorities to Major (Retd.) Barkat Ali" ;
+    pg:courtNote "Auction-purchaser clandestinely manipulated records to include land beyond what was legitimately auctioned." ;
+    pg:documentType "Auction sale" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/settlement-authorities> ;
+    pg:hasStatus pg:Void ;
+    pg:toPerson <http://propertygraph.pk/resource/person/major-retd-barkat-ali> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2006-SCMR-562/khasra-4550-271>,
+        <http://propertygraph.pk/resource/property/2006-SCMR-562/khasra-4551-271> .
+
+<http://propertygraph.pk/resource/transaction/2008-SCMR-1199/general-poa> a pg:PowerOfAttorney ;
+    rdfs:label "Power Of Attorney from Muhammad Ramzan to Attorney (petitioners' side)" ;
+    pg:canSell false ;
+    pg:courtNote "Thumb impressions obtained on blank papers on the pretext of land redemption; certified copy from Registrar's office contained no power to sell; thumb impressions irregular." ;
+    pg:documentType "General power of attorney" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/muhammad-ramzan> ;
+    pg:hasStatus pg:Void ;
+    pg:toPerson <http://propertygraph.pk/resource/person/attorney-petitioners-side> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2008-SCMR-1199/land-ramzan> .
+
+<http://propertygraph.pk/resource/transaction/2008-SCMR-1199/sale-to-brother> a pg:Sale ;
+    rdfs:label "Sale from Attorney (petitioners' side) to Real brother of the attorney" ;
+    pg:courtNote "Attorney transferred the property to his own real brother." ;
+    pg:documentType "Sale deed" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/attorney-petitioners-side> ;
+    pg:hasStatus pg:Void ;
+    pg:receiverRelation "brother of attorney" ;
+    pg:toPerson <http://propertygraph.pk/resource/person/real-brother-of-the-attorney> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2008-SCMR-1199/land-ramzan> .
+
+<http://propertygraph.pk/resource/transaction/2014-SCMR-1469/registered-poa> a pg:PowerOfAttorney ;
+    rdfs:label "Power Of Attorney from Mst. Zaitoon Begum to Attorney of Mst. Zaitoon Begum" ;
+    pg:canSell true ;
+    pg:courtNote "Execution admitted before the Sub-Registrar; plaintiff took mutually inconsistent stances; fraud not proved." ;
+    pg:documentType "General power of attorney" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/mst-zaitoon-begum> ;
+    pg:hasStatus pg:Valid ;
+    pg:isRegistered true ;
+    pg:toPerson <http://propertygraph.pk/resource/person/attorney-of-mst-zaitoon-begum> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2014-SCMR-1469/property-zaitoon> .
+
+<http://propertygraph.pk/resource/transaction/2014-SCMR-1469/sale-bona-fide> a pg:Sale ;
+    rdfs:label "Sale from Attorney of Mst. Zaitoon Begum to Nazar Hussain" ;
+    pg:courtNote "Dispute over internal accounting of sale price between principal and agent cannot prejudice a bona fide third-party purchaser." ;
+    pg:documentType "Sale deed" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/attorney-of-mst-zaitoon-begum> ;
+    pg:hasStatus pg:Valid ;
+    pg:isRegistered true ;
+    pg:receiverRelation "unrelated bona fide purchaser" ;
+    pg:toPerson <http://propertygraph.pk/resource/person/nazar-hussain> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2014-SCMR-1469/property-zaitoon> .
+
+<http://propertygraph.pk/resource/transaction/2016-SCMR-662/gift-1986> a pg:Gift ;
+    rdfs:label "Gift from Mst. Fehmida Begum to Mirza Rab Nawaz" ;
+    pg:courtNote "Unregistered gift deed Ex.PW-1/1; only one of four attesting witnesses examined; brothers of the donor kept living in the house until her death, so delivery of possession unproved." ;
+    pg:documentType "Gift deed" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/mst-fehmida-begum> ;
+    pg:hasStatus pg:NotProved ;
+    pg:isRegistered false ;
+    pg:possessionGiven false ;
+    pg:toPerson <http://propertygraph.pk/resource/person/mirza-rab-nawaz> ;
+    pg:transactionDate "1986-07-21T00:00:00"^^xsd:dateTime ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2016-SCMR-662/house-923> .
+
+<http://propertygraph.pk/resource/transaction/2016-SCMR-662/gift-1995> a pg:Gift ;
+    rdfs:label "Gift from Mirza Rab Nawaz to Mst. Gul Bibi" ;
+    pg:courtNote "Unregistered gift deed Ex.PW-1/2; original never produced; marginal witnesses said donor did not sign in their presence." ;
+    pg:documentType "Gift deed" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/mirza-rab-nawaz> ;
+    pg:hasStatus pg:NotProved ;
+    pg:isRegistered false ;
+    pg:possessionGiven false ;
+    pg:toPerson <http://propertygraph.pk/resource/person/mst-gul-bibi> ;
+    pg:transactionDate "1995-08-02T00:00:00"^^xsd:dateTime ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2016-SCMR-662/house-923> .
+
+<http://propertygraph.pk/resource/transaction/2020-SCMR-276/oral-gift-mutation> a pg:Gift ;
+    rdfs:label "Gift from Father of the parties to Muhammad Sarwar" ;
+    pg:courtNote "Oral gift; date, time, place and witnesses never specified; mutation not sanctioned in Majlis-e-Aam; death certificate showed donor died months before the mutation was entered." ;
+    pg:documentType "Gift mutation" ;
+    pg:fromPerson <http://propertygraph.pk/resource/person/father-of-the-parties> ;
+    pg:hasStatus pg:Void ;
+    pg:isRegistered false ;
+    pg:toPerson <http://propertygraph.pk/resource/person/muhammad-sarwar> ;
+    pg:transactionOf <http://propertygraph.pk/resource/property/2020-SCMR-276/land-mandiala> .
+
+<http://propertygraph.pk/resource/judge/ali-hussain-qazilbash> a pg:Judge ;
+    rdfs:label "Justice Ali Hussain Qazilbash" .
+
+<http://propertygraph.pk/resource/judge/anwar-zaheer-jamali> a pg:Judge ;
+    rdfs:label "Justice Anwar Zaheer Jamali" .
+
+<http://propertygraph.pk/resource/judge/ch-muhammad-arif> a pg:Judge ;
+    rdfs:label "Justice Ch. Muhammad Arif" .
+
+<http://propertygraph.pk/resource/judge/dost-muhammad-khan> a pg:Judge ;
+    rdfs:label "Justice Dost Muhammad Khan" .
+
+<http://propertygraph.pk/resource/judge/ijaz-ul-ahsan> a pg:Judge ;
+    rdfs:label "Justice Ijaz ul Ahsan" .
+
+<http://propertygraph.pk/resource/judge/javed-iqbal> a pg:Judge ;
+    rdfs:label "Justice Javed Iqbal" .
+
+<http://propertygraph.pk/resource/judge/khalil-ur-rehman-ramday> a pg:Judge ;
+    rdfs:label "Justice Khalil-ur-Rehman Ramday" .
+
+<http://propertygraph.pk/resource/judge/munir-a-sheikh> a pg:Judge ;
+    rdfs:label "Justice Munir A. Sheikh" .
+
+<http://propertygraph.pk/resource/judge/rana-bhagwandas> a pg:Judge ;
+    rdfs:label "Justice Rana Bhagwandas" .
+
+<http://propertygraph.pk/resource/judge/tassaduq-hussain-jillani> a pg:Judge ;
+    rdfs:label "Justice Tassaduq Hussain Jillani" .
+
+<http://propertygraph.pk/resource/person/attorney-of-mst-zaitoon-begum> a pg:Person ;
+    rdfs:label "Attorney of Mst. Zaitoon Begum" .
+
+<http://propertygraph.pk/resource/person/attorney-petitioners-side> a pg:Person ;
+    rdfs:label "Attorney (petitioners' side)" .
+
+<http://propertygraph.pk/resource/person/capt-asmat-hayat-khan> a pg:Person ;
+    rdfs:label "Capt. Asmat Hayat Khan" .
+
+<http://propertygraph.pk/resource/person/hakim-ghulam-rasul> a pg:Person ;
+    rdfs:label "Hakim Ghulam Rasul" .
+
+<http://propertygraph.pk/resource/person/illiterate-pardanashin-lady-predecessor-of-respondents> a pg:Person ;
+    rdfs:label "Illiterate pardanashin lady (predecessor of respondents)" ;
+    pg:isPardanashin true .
+
+<http://propertygraph.pk/resource/person/khalil-ahmad> a pg:Person ;
+    rdfs:label "Khalil Ahmad" .
+
+<http://propertygraph.pk/resource/person/major-retd-barkat-ali> a pg:Person ;
+    rdfs:label "Major (Retd.) Barkat Ali" .
+
+<http://propertygraph.pk/resource/person/mirza-rab-nawaz> a pg:Person ;
+    rdfs:label "Mirza Rab Nawaz" .
+
+<http://propertygraph.pk/resource/person/mst-gul-bibi> a pg:Person ;
+    rdfs:label "Mst. Gul Bibi" .
+
+<http://propertygraph.pk/resource/person/mst-saeeda-akhtar> a pg:Person ;
+    rdfs:label "Mst. Saeeda Akhtar" .
+
+<http://propertygraph.pk/resource/person/mst-zaitoon-begum> a pg:Person ;
+    rdfs:label "Mst. Zaitoon Begum" ;
+    pg:isPardanashin true .
+
+<http://propertygraph.pk/resource/person/muhammad-ramzan> a pg:Person ;
+    rdfs:label "Muhammad Ramzan" .
+
+<http://propertygraph.pk/resource/person/muhammad-sarwar> a pg:Person ;
+    rdfs:label "Muhammad Sarwar" .
+
+<http://propertygraph.pk/resource/person/muhammad-yaqoob> a pg:Person ;
+    rdfs:label "Muhammad Yaqoob" .
+
+<http://propertygraph.pk/resource/person/nazar-hussain> a pg:Person ;
+    rdfs:label "Nazar Hussain" .
+
+<http://propertygraph.pk/resource/place/district/sialkot> a pg:District ;
+    rdfs:label "Sialkot" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/place/village/kharian> a pg:Village ;
+    rdfs:label "Kharian" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/tehsil/kharian> .
+
+<http://propertygraph.pk/resource/principle/BurdenOfProofOnBeneficiary> a pg:LegalPrinciple ;
+    rdfs:label "Burden of proof on the beneficiary of a transaction" .
+
+<http://propertygraph.pk/resource/principle/MarzUlMaut> a pg:LegalPrinciple ;
+    rdfs:label "Marz-ul-Maut (death-illness gift)" .
+
+<http://propertygraph.pk/resource/principle/MisreadingOfEvidence> a pg:LegalPrinciple ;
+    rdfs:label "Interference with concurrent findings for misreading / non-reading of evidence" .
+
+<http://propertygraph.pk/resource/property/1993-SCMR-2018/unoccupied-house> a pg:House ;
+    rdfs:label "Unoccupied house gifted by the plaintiffs' late mother" .
+
+<http://propertygraph.pk/resource/property/1994-SCMR-456/khasra-69-67-38> a pg:LandParcel ;
+    rdfs:label "Khasra No. 69/67/38 and adjoining land (16 Kanals 10 Marlas) with residential houses, District Sargodha" ;
+    pg:area "16 Kanals 10 Marlas" ;
+    pg:khasraNumber "69/67/38" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/sargodha> ;
+    pg:recordedLandType pg:GhairMumkinAbadi .
+
+<http://propertygraph.pk/resource/property/2000-SCMR-1021/land-chhotey-khan> a pg:AgriculturalLand ;
+    rdfs:label "Agricultural land of Chhotey Khan, District Khushab (gifts of 40 and 120 Kanals)" ;
+    pg:area "40 Kanals + 120 Kanals" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/khushab> .
+
+<http://propertygraph.pk/resource/property/2003-SCMR-41/land-dhudhial> a pg:AgriculturalLand ;
+    rdfs:label "Land of Sher Zaman at village Dhudhial, Tehsil Chakwal" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/dhudhial> .
+
+<http://propertygraph.pk/resource/property/2005-SCMR-911/land-tibba> a pg:AgriculturalLand ;
+    rdfs:label "Land at Mauza Tibba, Tehsil Mailsi (128 Kanals 12 Marlas)" ;
+    pg:area "128 Kanals 12 Marlas" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/tibba> .
+
+<http://propertygraph.pk/resource/property/2006-SCMR-562/khasra-4550-271> a pg:LandParcel ;
+    rdfs:label "Khasra No. 4550/271, Kharian" ;
+    pg:khasraNumber "4550/271" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/kharian> .
+
+<http://propertygraph.pk/resource/property/2020-SCMR-276/land-mandiala> a pg:AgriculturalLand ;
+    rdfs:label "Father's land at Mouza Mandiala, Tehsil Pasrur (52 Kanals 01 Marla)" ;
+    pg:area "52 Kanals 01 Marla" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/mandiala> .
+
+<http://propertygraph.pk/resource/section/CPC-1908/s96> a pg:Section ;
+    rdfs:label "Section 96, CPC" ;
+    pg:about "Appeal from original decree." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/CPC-1908> .
+
+<http://propertygraph.pk/resource/section/DPLSA-1958/s10> a pg:Section ;
+    rdfs:label "Section 10, Land Settlement Act 1958" ;
+    pg:about "Transfer/settlement of evacuee agricultural land to displaced persons holding allotments; the scheme applies to agricultural land, so land of a non-agricultural character (e.g. Ghair Mumkin house/abadi) falls outside it." ;
+    pg:coversLandType pg:AgriculturalLandType ;
+    pg:partOf <http://propertygraph.pk/resource/statute/DPLSA-1958> .
+
+<http://propertygraph.pk/resource/section/DPLSA-1958/s11> a pg:Section ;
+    rdfs:label "Section 11, Land Settlement Act 1958" ;
+    pg:about "Powers of the Chief Settlement Commissioner to call for and revise/cancel orders of settlement officers (basis of mukhbari/review proceedings)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/DPLSA-1958> .
+
+<http://propertygraph.pk/resource/section/LRA-1967/s42> a pg:Section ;
+    rdfs:label "Section 42, Land Revenue Act 1967" ;
+    pg:about "Making of entries in the register of mutations: acquisitions of rights are reported to the Patwari, entered, and attested by a Revenue Officer in a public assembly (Majlis-e-Aam)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/LRA-1967> .
+
+<http://propertygraph.pk/resource/section/LRA-1967/s42-7> a pg:Section ;
+    rdfs:label "Section 42(7), Land Revenue Act 1967" ;
+    pg:about "Conditions for sanctioning a mutation, including identification/presence of the person whose right is being acquired from (the transferor/donor)." ;
+    pg:partOf <http://propertygraph.pk/resource/statute/LRA-1967> .
+
+<http://propertygraph.pk/resource/statute/RegistrationAct-1908> a pg:Statute ;
+    rdfs:label "Registration Act, 1908" .
+
+<http://propertygraph.pk/resource/statute/TPA-1882> a pg:Statute ;
+    rdfs:label "Transfer of Property Act, 1882" .
+
+<http://propertygraph.pk/resource/judge/shafiur-rahman> a pg:Judge ;
+    rdfs:label "Justice Shafiur Rahman" .
+
+<http://propertygraph.pk/resource/person/ghulam-muhammad> a pg:Person ;
+    rdfs:label "Ghulam Muhammad" .
+
+<http://propertygraph.pk/resource/principle/ConcurrentFindings> a pg:LegalPrinciple ;
+    rdfs:label "Deference to concurrent findings of fact" .
+
+<http://propertygraph.pk/resource/principle/DeliveryOfPossession> a pg:LegalPrinciple ;
+    rdfs:label "Delivery of possession (qabza) in gifts" .
+
+<http://propertygraph.pk/resource/principle/EvacueePropertySettlement> a pg:LegalPrinciple ;
+    rdfs:label "Settlement of evacuee property / allotment" .
+
+<http://propertygraph.pk/resource/principle/LandClassification> a pg:LegalPrinciple ;
+    rdfs:label "Classification of land (agricultural vs Ghair Mumkin)" .
+
+<http://propertygraph.pk/resource/principle/ProtectionOfPardanashinWomen> a pg:LegalPrinciple ;
+    rdfs:label "Protection of illiterate / pardanashin women" .
+
+<http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-681-108-1-2> a pg:LandParcel ;
+    rdfs:label "Khasra No. 681/108/1/2, village Khokharke" ;
+    pg:area "4 Marlas" ;
+    pg:khasraNumber "681/108/1/2" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/khokharke> .
+
+<http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-856-544-502-3> a pg:LandParcel ;
+    rdfs:label "Khasra No. 856/544/502/3, village Khokharke" ;
+    pg:area "4.5 Marlas" ;
+    pg:khasraNumber "856/544/502/3" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/khokharke> .
+
+<http://propertygraph.pk/resource/property/2002-SCMR-1801/inherited-land> a pg:AgriculturalLand ;
+    rdfs:label "Inherited land of an illiterate pardanashin lady" .
+
+<http://propertygraph.pk/resource/property/2006-SCMR-562/khasra-4551-271> a pg:LandParcel ;
+    rdfs:label "Khasra No. 4551/271, Kharian (32 Kanals 16 Marlas)" ;
+    pg:area "32 Kanals 16 Marlas" ;
+    pg:khasraNumber "4551/271" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/kharian> ;
+    pg:recordedLandType pg:AgriculturalLandType .
+
+<http://propertygraph.pk/resource/property/2008-SCMR-1199/land-ramzan> a pg:AgriculturalLand ;
+    rdfs:label "Land of the respondents sold under the disputed power of attorney" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/province/punjab> .
+
+<http://propertygraph.pk/resource/property/2014-SCMR-1469/property-zaitoon> a pg:AgriculturalLand ;
+    rdfs:label "Property of Mst. Zaitoon Begum sold under registered general power of attorney" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/district/sialkot> .
+
+<http://propertygraph.pk/resource/property/2016-SCMR-662/house-923> a pg:House ;
+    rdfs:label "House No. 923, Mohallah Shah Faisal, Kochi Bazar, Chowk Nasir Khan, Peshawar City" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/mohallah-shah-faisal-kochi-bazar> .
+
+<http://propertygraph.pk/resource/statute/LRA-1967> a pg:Statute ;
+    rdfs:label "West Pakistan Land Revenue Act, 1967" .
+
+<http://propertygraph.pk/resource/person/settlement-authorities> a pg:Person ;
+    rdfs:label "Settlement authorities" .
+
+<http://propertygraph.pk/resource/place/village/khokharke> a pg:Village ;
+    rdfs:label "Khokharke" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/tehsil/gujranwala> .
+
+<http://propertygraph.pk/resource/principle/FraudAndMisrepresentation> a pg:LegalPrinciple ;
+    rdfs:label "Fraud and misrepresentation" .
+
+<http://propertygraph.pk/resource/principle/MutationProcedure> a pg:LegalPrinciple ;
+    rdfs:label "Mutation procedure under the Land Revenue Act" .
+
+<http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-736-257> a pg:LandParcel ;
+    rdfs:label "Khasra No. 736/257, village Khokharke" ;
+    pg:area "15 Marlas" ;
+    pg:khasraNumber "736/257" ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/khokharke> .
+
+<http://propertygraph.pk/resource/property/1987-SCMR-1618/khasra-737-257> a pg:LandParcel ;
+    rdfs:label "Khasra No. 737/257, village Khokharke" ;
+    pg:area "15 Marlas" ;
+    pg:claimedLandType pg:GhairMumkinHouse ;
+    pg:khasraNumber "737/257" ;
+    pg:landTypeChecked false ;
+    pg:locatedIn <http://propertygraph.pk/resource/place/village/khokharke> .
+
+<http://propertygraph.pk/resource/statute/DPLSA-1958> a pg:Statute ;
+    rdfs:label "Displaced Persons (Land Settlement) Act, 1958" .
+
+<http://propertygraph.pk/resource/statute/QSO-1984> a pg:Statute ;
+    rdfs:label "Qanun-e-Shahadat Order, 1984" .
+
+<http://propertygraph.pk/resource/principle/EssentialsOfHiba> a pg:LegalPrinciple ;
+    rdfs:label "Essentials of a valid Hiba (offer, acceptance, delivery of possession)" .
+
+<http://propertygraph.pk/resource/statute/CPC-1908> a pg:Statute ;
+    rdfs:label "Code of Civil Procedure, 1908" .
+
+<http://propertygraph.pk/resource/place/province/punjab> a pg:Province ;
+    rdfs:label "Punjab" .
+
+<http://propertygraph.pk/resource/court/supreme-court-of-pakistan> a pg:Court ;
+    rdfs:label "Supreme Court of Pakistan" .
+
