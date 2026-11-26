@@ -1,0 +1,1354 @@
+{
+  "CQ1": {
+    "question": "Which Supreme Court gift (Hiba) cases decided that the gift was void or not proved because physical possession was never given?",
+    "answer": "Based on the provided facts, the Supreme Court cases that decided a gift (Hiba) was void or not proved because physical possession was never given are:\n\n* **Muhammad Yaqoob through Legal Heirs v. Feroze Khan (2003 SCMR 41)**, where the gift mutation from Sher Zaman to Muhammad Yaqoob was found void because the courts determined no delivery of possession took place [F61, F66, F67, F68, F73, F74].\n* **Mst. Saadia v. Mst. Gul Bibi (2016 SCMR 662)**, where the gifts to Mst. Gul Bibi and Mirza Rab Nawaz were held not proved because delivery of possession was unproved, as the donor's brothers continued living in the house until her death and the gift deeds were unregistered [F129, F134, F135, F136, F145, F146, F147, F155].",
+    "cases": [
+      "1993 SCMR 2018",
+      "2000 SCMR 1021",
+      "2003 SCMR 41",
+      "2005 SCMR 911",
+      "2016 SCMR 662",
+      "2020 SCMR 276"
+    ],
+    "used": [
+      {
+        "id": "F61",
+        "subject": "2003 SCMR 41",
+        "predicate": "label",
+        "object": "Muhammad Yaqoob through Legal Heirs v. Feroze Khan (2003 SCMR 41)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F66",
+        "subject": "2003 SCMR 41",
+        "predicate": "has transaction",
+        "object": "Gift from Sher Zaman to Muhammad Yaqoob",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F67",
+        "subject": "Gift from Sher Zaman to Muhammad Yaqoob",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F68",
+        "subject": "Gift from Sher Zaman to Muhammad Yaqoob",
+        "predicate": "possession given",
+        "object": "false",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F73",
+        "subject": "Gift from Sher Zaman to Muhammad Yaqoob",
+        "predicate": "document type",
+        "object": "Gift mutation",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F74",
+        "subject": "Gift from Sher Zaman to Muhammad Yaqoob",
+        "predicate": "court note",
+        "object": "Hiba mutation challenged as forged and fictitious; courts found no delivery of possession; admission against interest regarding lack of possession given weight.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F129",
+        "subject": "2016 SCMR 662",
+        "predicate": "label",
+        "object": "Mst. Saadia v. Mst. Gul Bibi (2016 SCMR 662)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F134",
+        "subject": "2016 SCMR 662",
+        "predicate": "has transaction",
+        "object": "Gift from Mirza Rab Nawaz to Mst. Gul Bibi",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F135",
+        "subject": "Gift from Mirza Rab Nawaz to Mst. Gul Bibi",
+        "predicate": "has status",
+        "object": "Not proved",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F136",
+        "subject": "Gift from Mirza Rab Nawaz to Mst. Gul Bibi",
+        "predicate": "possession given",
+        "object": "false",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F145",
+        "subject": "2016 SCMR 662",
+        "predicate": "has transaction",
+        "object": "Gift from Mst. Fehmida Begum to Mirza Rab Nawaz",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F146",
+        "subject": "Gift from Mst. Fehmida Begum to Mirza Rab Nawaz",
+        "predicate": "has status",
+        "object": "Not proved",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F147",
+        "subject": "Gift from Mst. Fehmida Begum to Mirza Rab Nawaz",
+        "predicate": "possession given",
+        "object": "false",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F155",
+        "subject": "Gift from Mst. Fehmida Begum to Mirza Rab Nawaz",
+        "predicate": "court note",
+        "object": "Unregistered gift deed Ex.PW-1/1; only one of four attesting witnesses examined; brothers of the donor kept living in the house until her death, so delivery of possession unproved.",
+        "kind": "explicit",
+        "why": ""
+      }
+    ]
+  },
+  "CQ2": {
+    "question": "An earlier decision covered Khasra No. 736/257. Can a new claim about Khasra No. 737/257 be dismissed under Res Judicata?",
+    "answer": "A new claim about Khasra No. 737/257 cannot be thrown out or dismissed on the basis of earlier proceedings because the subject matter of the earlier 1963 proceedings was a different plot (Khasra No. 736/257) [F4, F82, F84]. \n\nFurthermore, the statutory question of whether Khasra No. 737/257 is Ghair Mumkin\u2014and therefore not transferable under the 1958 Act\u2014was never examined in those earlier proceedings [F4, F79]. Therefore, the claim is not barred by the earlier settlement proceedings [F80].",
+    "cases": [
+      "1987 SCMR 1618"
+    ],
+    "used": [
+      {
+        "id": "F4",
+        "subject": "1987 SCMR 1618",
+        "predicate": "main point",
+        "object": "A claim cannot be thrown out on the basis of earlier proceedings whose subject matter was a different plot; where the statutory question of whether land is Ghair Mumkin (and so not transferable under the 1958 Act) was never examined, remand is justified.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F79",
+        "subject": "Mukhbari application of respondents 1 and 2 against Khasra No. 737/257",
+        "predicate": "court note",
+        "object": "Settlement authorities misdirected themselves: the 1963 proceedings concerned Khasra No. 736/257, not 737/257; the Ghair Mumkin status/transferability of 737/257 was never considered, so remand was justified.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F80",
+        "subject": "Mukhbari application of respondents 1 and 2 against Khasra No. 737/257",
+        "predicate": "not barred by",
+        "object": "1963 settlement proceedings: Qazi Ibrahim v. Ghulam Rasul",
+        "kind": "inferred",
+        "why": "Res Judicata rule (SPARQL rule)"
+      },
+      {
+        "id": "F82",
+        "subject": "1963 settlement proceedings: Qazi Ibrahim v. Ghulam Rasul",
+        "predicate": "decided parcel",
+        "object": "Khasra No. 736/257, village Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F84",
+        "subject": "1963 settlement proceedings: Qazi Ibrahim v. Ghulam Rasul",
+        "predicate": "court note",
+        "object": "Appeal against confirmation rejected by Deputy Rehabilitation Commissioner (Land) on 1-4-1963; revision dismissed 1963. Related to Khasra No. 736/257 (15 Marlas) only.",
+        "kind": "explicit",
+        "why": ""
+      }
+    ]
+  },
+  "CQ3": {
+    "question": "In 1987 SCMR 1618, why was Khasra No. 737/257 said to be not transferable under Section 10 of the Land Settlement Act 1958, and what did the Court actually decide?",
+    "answer": "Khasra No. 737/257 was challenged because it was claimed to be a \"Ghair Mumkin house,\" and under Section 10 of the Land Settlement Act 1958, the transfer of land is restricted to agricultural land, meaning non-agricultural land like a Ghair Mumkin house falls outside its scope [F43, F78, F87]. \n\nThe Court decided to dismiss the appeal and upheld the High Court's order remanding the case to the Chief Settlement Commissioner [F3]. The Court found that the statutory question of whether the land was Ghair Mumkin had never been examined, and a claim cannot be dismissed based on earlier proceedings whose subject matter involved a different plot (Khasra No. 736/257 instead of 737/257) [F4, F79].",
+    "cases": [
+      "1987 SCMR 1618"
+    ],
+    "used": [
+      {
+        "id": "F3",
+        "subject": "1987 SCMR 1618",
+        "predicate": "outcome",
+        "object": "Appeal dismissed; High Court order remanding the case to the Chief Settlement Commissioner upheld",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F4",
+        "subject": "1987 SCMR 1618",
+        "predicate": "main point",
+        "object": "A claim cannot be thrown out on the basis of earlier proceedings whose subject matter was a different plot; where the statutory question of whether land is Ghair Mumkin (and so not transferable under the 1958 Act) was never examined, remand is justified.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F43",
+        "subject": "Khasra No. 737/257, village Khokharke",
+        "predicate": "claimed land type",
+        "object": "Ghair Mumkin house",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F78",
+        "subject": "Mukhbari application of respondents 1 and 2 against Khasra No. 737/257",
+        "predicate": "claim ground",
+        "object": "Khasra No. 737/257 is a Ghair Mumkin house and could not be transferred under the Displaced Persons (Land Settlement) Act 1958",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F79",
+        "subject": "Mukhbari application of respondents 1 and 2 against Khasra No. 737/257",
+        "predicate": "court note",
+        "object": "Settlement authorities misdirected themselves: the 1963 proceedings concerned Khasra No. 736/257, not 737/257; the Ghair Mumkin status/transferability of 737/257 was never considered, so remand was justified.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F87",
+        "subject": "Section 10, Land Settlement Act 1958",
+        "predicate": "about",
+        "object": "Transfer/settlement of evacuee agricultural land to displaced persons holding allotments; the scheme applies to agricultural land, so land of a non-agricultural character (e.g. Ghair Mumkin house/abadi) falls outside it.",
+        "kind": "explicit",
+        "why": ""
+      }
+    ]
+  },
+  "CQ4": {
+    "question": "How many of our cases are there of each dispute type, and how many transactions in each type were found void or not proved?",
+    "answer": "Based on the provided facts, here is the breakdown of the cases by dispute type, along with the number of transactions found void or not proved in each category:\n\n* **Gift (Hiba) dispute:** There are 6 cases [F9, F21, F35, F41, F71, F79]. Within these cases, there are 2 transactions found void [F40, F83] and 2 transactions found not proved [F76, F78].\n* **Khasra (plot number) and evacuee land dispute:** There are 3 cases [F2, F16, F48]. Within these cases, there are 2 transactions found void [F20, F54].\n* **Power of attorney fraud dispute:** There are 3 cases [F28, F56, F64]. Within these cases, there are 4 transactions found void [F32, F34, F60, F62].\n\nNo transactions were found \"not proved\" in the Khasra and evacuee land disputes or the Power of attorney fraud disputes.",
+    "cases": [],
+    "used": [
+      {
+        "id": "F2",
+        "subject": "1987 SCMR 1618",
+        "predicate": "has dispute type",
+        "object": "Khasra (plot number) and evacuee land dispute",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F9",
+        "subject": "1993 SCMR 2018",
+        "predicate": "label",
+        "object": "Fazal Muhammad Bhatti v. Mst. Saeeda Akhtar (1993 SCMR 2018)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F16",
+        "subject": "1994 SCMR 456",
+        "predicate": "has dispute type",
+        "object": "Khasra (plot number) and evacuee land dispute",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F20",
+        "subject": "Allotment from Settlement authorities to Capt. Asmat Hayat Khan",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F21",
+        "subject": "2000 SCMR 1021",
+        "predicate": "label",
+        "object": "Mst. Hajran Bibi v. Mst. Maryam Bibi (2000 SCMR 1021)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F28",
+        "subject": "2002 SCMR 1801",
+        "predicate": "has dispute type",
+        "object": "Power of attorney fraud dispute",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F32",
+        "subject": "Power Of Attorney from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F34",
+        "subject": "Sale from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F35",
+        "subject": "2003 SCMR 41",
+        "predicate": "label",
+        "object": "Muhammad Yaqoob through Legal Heirs v. Feroze Khan (2003 SCMR 41)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F40",
+        "subject": "Gift from Sher Zaman to Muhammad Yaqoob",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F41",
+        "subject": "2005 SCMR 911",
+        "predicate": "label",
+        "object": "Khalil Ahmad v. Abdul Jabbar Khan (2005 SCMR 911)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F48",
+        "subject": "2006 SCMR 562",
+        "predicate": "has dispute type",
+        "object": "Khasra (plot number) and evacuee land dispute",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F54",
+        "subject": "Auction from Settlement authorities to Major (Retd.) Barkat Ali",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F56",
+        "subject": "2008 SCMR 1199",
+        "predicate": "has dispute type",
+        "object": "Power of attorney fraud dispute",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F60",
+        "subject": "Sale from Attorney (petitioners' side) to Real brother of the attorney",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F62",
+        "subject": "Power Of Attorney from Muhammad Ramzan to Attorney (petitioners' side)",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F64",
+        "subject": "2014 SCMR 1469",
+        "predicate": "has dispute type",
+        "object": "Power of attorney fraud dispute",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F71",
+        "subject": "2016 SCMR 662",
+        "predicate": "label",
+        "object": "Mst. Saadia v. Mst. Gul Bibi (2016 SCMR 662)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F76",
+        "subject": "Gift from Mirza Rab Nawaz to Mst. Gul Bibi",
+        "predicate": "has status",
+        "object": "Not proved",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F78",
+        "subject": "Gift from Mst. Fehmida Begum to Mirza Rab Nawaz",
+        "predicate": "has status",
+        "object": "Not proved",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F79",
+        "subject": "2020 SCMR 276",
+        "predicate": "label",
+        "object": "Muhammad Sarwar v. Mumtaz Bibi (2020 SCMR 276)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F83",
+        "subject": "2020 SCMR 276",
+        "predicate": "has transaction",
+        "object": "Gift from Father of the parties to Muhammad Sarwar",
+        "kind": "explicit",
+        "why": ""
+      }
+    ]
+  },
+  "CQ5": {
+    "question": "Which judges sat on more than one case in the collection?",
+    "answer": "Based on the provided facts, **Justice Shafiur Rahman** and **Justice Rana Bhagwandas** are the judges who sat on more than one case in the collection:\n\n* **Justice Shafiur Rahman** sat on *Hakim Ghulam Rasul v. Karam Hussain Shah* (1987 SCMR 1618) [F1, F86] and *Fazal Muhammad Bhatti v. Mst. Saeeda Akhtar* (1993 SCMR 2018) [F9, F90].\n* **Justice Rana Bhagwandas** sat on *Ghulam Muhammad v. Farooq Ahmed* (2002 SCMR 1801) [F27, F97] and *Major (Retd.) Barkat Ali v. Qaim Din* (2006 SCMR 562) [F47, F103].",
+    "cases": [],
+    "used": [
+      {
+        "id": "F1",
+        "subject": "1987 SCMR 1618",
+        "predicate": "label",
+        "object": "Hakim Ghulam Rasul v. Karam Hussain Shah (1987 SCMR 1618)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F9",
+        "subject": "1993 SCMR 2018",
+        "predicate": "label",
+        "object": "Fazal Muhammad Bhatti v. Mst. Saeeda Akhtar (1993 SCMR 2018)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F27",
+        "subject": "2002 SCMR 1801",
+        "predicate": "label",
+        "object": "Ghulam Muhammad v. Farooq Ahmed (2002 SCMR 1801)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F47",
+        "subject": "2006 SCMR 562",
+        "predicate": "label",
+        "object": "Major (Retd.) Barkat Ali v. Qaim Din (2006 SCMR 562)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F86",
+        "subject": "1987 SCMR 1618",
+        "predicate": "has judge",
+        "object": "Justice Shafiur Rahman",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F90",
+        "subject": "1993 SCMR 2018",
+        "predicate": "has judge",
+        "object": "Justice Shafiur Rahman",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F97",
+        "subject": "2002 SCMR 1801",
+        "predicate": "has judge",
+        "object": "Justice Rana Bhagwandas",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F103",
+        "subject": "2006 SCMR 562",
+        "predicate": "has judge",
+        "object": "Justice Rana Bhagwandas",
+        "kind": "explicit",
+        "why": ""
+      }
+    ]
+  },
+  "CQ6": {
+    "question": "Which disputed properties are in Punjab, and in which district and village?",
+    "answer": "Based on the facts provided, the disputed properties located in Punjab, along with their districts and villages, are:\n\n* **Khasra Nos. 736/257, 737/257, 856/544/502/3, and 681/108/1/2:** Located in village Khokharke, Gujranwala district [F11, F12, F14, F15, F16, F17, F18, F19, F21, F22, F23, F25, F26, F27, F28, F30].\n* **Khasra No. 69/67/38 and adjoining land (16 Kanals 10 Marlas):** Located in Sargodha district [F38, F39, F40]. (The village is missing from the facts).\n* **Agricultural land of Chhotey Khan (gifts of 40 and 120 Kanals):** Located in Khushab district [F49, F50, F51]. (The village is missing from the facts).\n* **Land of Sher Zaman:** Located in village Dhudhial, Jhelum district [F61, F62, F63, F65].\n* **Land at Mauza Tibba (128 Kanals 12 Marlas):** Located in village/Mauza Tibba, Vehari district [F74, F75, F76, F78].\n* **Khasra Nos. 4550/271 and 4551/271 (32 Kanals 16 Marlas):** Located in Kharian, Gujrat district [F88, F89, F91, F92, F93, F94, F95, F97].\n* **Land sold under the disputed power of attorney:** Located in Punjab [F107, F108]. (The district and village are missing from the facts).\n* **Property of Mst. Zaitoon Begum:** Located in Sialkot district [F118, F119, F120]. (The village is missing from the facts).\n* **Father's land (52 Kanals 01 Marla):** Located in village Mandiala, Sialkot district [F128, F129, F130, F131].",
+    "cases": [
+      "1987 SCMR 1618",
+      "1994 SCMR 456",
+      "2000 SCMR 1021",
+      "2003 SCMR 41",
+      "2005 SCMR 911",
+      "2006 SCMR 562",
+      "2008 SCMR 1199",
+      "2014 SCMR 1469",
+      "2020 SCMR 276"
+    ],
+    "used": [
+      {
+        "id": "F11",
+        "subject": "1987 SCMR 1618",
+        "predicate": "about property",
+        "object": "Khasra No. 736/257, village Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F12",
+        "subject": "Khasra No. 736/257, village Khokharke",
+        "predicate": "located in",
+        "object": "Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F14",
+        "subject": "Khasra No. 736/257, village Khokharke",
+        "predicate": "located in",
+        "object": "Gujranwala district",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F15",
+        "subject": "Khasra No. 736/257, village Khokharke",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F16",
+        "subject": "1987 SCMR 1618",
+        "predicate": "about property",
+        "object": "Khasra No. 737/257, village Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F17",
+        "subject": "Khasra No. 737/257, village Khokharke",
+        "predicate": "located in",
+        "object": "Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F18",
+        "subject": "Khasra No. 737/257, village Khokharke",
+        "predicate": "located in",
+        "object": "Gujranwala district",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F19",
+        "subject": "Khasra No. 737/257, village Khokharke",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F21",
+        "subject": "1987 SCMR 1618",
+        "predicate": "about property",
+        "object": "Khasra No. 856/544/502/3, village Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F22",
+        "subject": "Khasra No. 856/544/502/3, village Khokharke",
+        "predicate": "located in",
+        "object": "Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F23",
+        "subject": "Khasra No. 856/544/502/3, village Khokharke",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F25",
+        "subject": "Khasra No. 856/544/502/3, village Khokharke",
+        "predicate": "located in",
+        "object": "Gujranwala district",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F26",
+        "subject": "1987 SCMR 1618",
+        "predicate": "about property",
+        "object": "Khasra No. 681/108/1/2, village Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F27",
+        "subject": "Khasra No. 681/108/1/2, village Khokharke",
+        "predicate": "located in",
+        "object": "Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F28",
+        "subject": "Khasra No. 681/108/1/2, village Khokharke",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F30",
+        "subject": "Khasra No. 681/108/1/2, village Khokharke",
+        "predicate": "located in",
+        "object": "Gujranwala district",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F38",
+        "subject": "1994 SCMR 456",
+        "predicate": "about property",
+        "object": "Khasra No. 69/67/38 and adjoining land (16 Kanals 10 Marlas) with residential houses, District Sargodha",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F39",
+        "subject": "Khasra No. 69/67/38 and adjoining land (16 Kanals 10 Marlas) with residential houses, District Sargodha",
+        "predicate": "located in",
+        "object": "Sargodha district",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F40",
+        "subject": "Khasra No. 69/67/38 and adjoining land (16 Kanals 10 Marlas) with residential houses, District Sargodha",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F49",
+        "subject": "2000 SCMR 1021",
+        "predicate": "about property",
+        "object": "Agricultural land of Chhotey Khan, District Khushab (gifts of 40 and 120 Kanals)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F50",
+        "subject": "Agricultural land of Chhotey Khan, District Khushab (gifts of 40 and 120 Kanals)",
+        "predicate": "located in",
+        "object": "Khushab district",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F51",
+        "subject": "Agricultural land of Chhotey Khan, District Khushab (gifts of 40 and 120 Kanals)",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F61",
+        "subject": "2003 SCMR 41",
+        "predicate": "about property",
+        "object": "Land of Sher Zaman at village Dhudhial, Tehsil Chakwal",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F62",
+        "subject": "Land of Sher Zaman at village Dhudhial, Tehsil Chakwal",
+        "predicate": "located in",
+        "object": "Dhudhial",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F63",
+        "subject": "Land of Sher Zaman at village Dhudhial, Tehsil Chakwal",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F65",
+        "subject": "Land of Sher Zaman at village Dhudhial, Tehsil Chakwal",
+        "predicate": "located in",
+        "object": "Jhelum district",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F74",
+        "subject": "2005 SCMR 911",
+        "predicate": "about property",
+        "object": "Land at Mauza Tibba, Tehsil Mailsi (128 Kanals 12 Marlas)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F75",
+        "subject": "Land at Mauza Tibba, Tehsil Mailsi (128 Kanals 12 Marlas)",
+        "predicate": "located in",
+        "object": "Tibba",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F76",
+        "subject": "Land at Mauza Tibba, Tehsil Mailsi (128 Kanals 12 Marlas)",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F78",
+        "subject": "Land at Mauza Tibba, Tehsil Mailsi (128 Kanals 12 Marlas)",
+        "predicate": "located in",
+        "object": "Vehari district",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F88",
+        "subject": "2006 SCMR 562",
+        "predicate": "about property",
+        "object": "Khasra No. 4550/271, Kharian",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F89",
+        "subject": "Khasra No. 4550/271, Kharian",
+        "predicate": "located in",
+        "object": "Kharian",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F91",
+        "subject": "Khasra No. 4550/271, Kharian",
+        "predicate": "located in",
+        "object": "Gujrat district",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F92",
+        "subject": "Khasra No. 4550/271, Kharian",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F93",
+        "subject": "2006 SCMR 562",
+        "predicate": "about property",
+        "object": "Khasra No. 4551/271, Kharian (32 Kanals 16 Marlas)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F94",
+        "subject": "Khasra No. 4551/271, Kharian (32 Kanals 16 Marlas)",
+        "predicate": "located in",
+        "object": "Kharian",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F95",
+        "subject": "Khasra No. 4551/271, Kharian (32 Kanals 16 Marlas)",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F97",
+        "subject": "Khasra No. 4551/271, Kharian (32 Kanals 16 Marlas)",
+        "predicate": "located in",
+        "object": "Gujrat district",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F107",
+        "subject": "2008 SCMR 1199",
+        "predicate": "about property",
+        "object": "Land of the respondents sold under the disputed power of attorney",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F108",
+        "subject": "Land of the respondents sold under the disputed power of attorney",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F118",
+        "subject": "2014 SCMR 1469",
+        "predicate": "about property",
+        "object": "Property of Mst. Zaitoon Begum sold under registered general power of attorney",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F119",
+        "subject": "Property of Mst. Zaitoon Begum sold under registered general power of attorney",
+        "predicate": "located in",
+        "object": "Sialkot district",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F120",
+        "subject": "Property of Mst. Zaitoon Begum sold under registered general power of attorney",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F128",
+        "subject": "2020 SCMR 276",
+        "predicate": "about property",
+        "object": "Father's land at Mouza Mandiala, Tehsil Pasrur (52 Kanals 01 Marla)",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F129",
+        "subject": "Father's land at Mouza Mandiala, Tehsil Pasrur (52 Kanals 01 Marla)",
+        "predicate": "located in",
+        "object": "Mandiala",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F130",
+        "subject": "Father's land at Mouza Mandiala, Tehsil Pasrur (52 Kanals 01 Marla)",
+        "predicate": "located in",
+        "object": "Sialkot district",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      },
+      {
+        "id": "F131",
+        "subject": "Father's land at Mouza Mandiala, Tehsil Pasrur (52 Kanals 01 Marla)",
+        "predicate": "located in",
+        "object": "Punjab",
+        "kind": "inferred",
+        "why": "locatedIn is transitive"
+      }
+    ]
+  },
+  "CQ7": {
+    "question": "In each power of attorney case, was the sale cancelled, and what fraud warning signs were there?",
+    "answer": "Based on the provided facts, the power of attorney and sale outcomes and fraud warning signs are as follows:\n\n* **2002 SCMR 1801:** The sale (and power of attorney) was declared void and fraudulent [F30, F32, F34]. Warning signs included the transaction involving an illiterate pardanashin lady, the absence of close male relatives (husband or sons) during execution, and the beneficiary of the sale being the lady's own brother [F85, F87, F91].\n* **2008 SCMR 1199:** The sale deed and power of attorney were declared fraudulent and void [F58]. Warning signs included thumb impressions being taken on blank papers under the pretext of land redemption, irregular thumb impressions, a certified copy from the Registrar's office containing no power to sell, and the attorney transferring the property to his own real brother [F60, F62, F116, F122]. \n* **2014 SCMR 1469:** The registered power of attorney and sale were upheld as valid [F66, F68, F70]. The court found that fraud was not proved, the execution was admitted before the Sub-Registrar, the plaintiff took mutually inconsistent stances, and the purchaser was an unrelated bona fide buyer [F144, F150].",
+    "cases": [
+      "2002 SCMR 1801",
+      "2008 SCMR 1199",
+      "2014 SCMR 1469"
+    ],
+    "used": [
+      {
+        "id": "F30",
+        "subject": "2002 SCMR 1801",
+        "predicate": "outcome",
+        "object": "Leave refused; power of attorney and sale to the lady's brother held fraudulent",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F32",
+        "subject": "Power Of Attorney from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F34",
+        "subject": "Sale from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F58",
+        "subject": "2008 SCMR 1199",
+        "predicate": "outcome",
+        "object": "Petition dismissed; leave refused; power of attorney and sale deed declared fraudulent and void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F60",
+        "subject": "Sale from Attorney (petitioners' side) to Real brother of the attorney",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F62",
+        "subject": "Power Of Attorney from Muhammad Ramzan to Attorney (petitioners' side)",
+        "predicate": "has status",
+        "object": "Void",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F66",
+        "subject": "2014 SCMR 1469",
+        "predicate": "outcome",
+        "object": "Appeals dismissed; registered power of attorney and sale to bona fide purchaser upheld",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F68",
+        "subject": "Power Of Attorney from Mst. Zaitoon Begum to Attorney of Mst. Zaitoon Begum",
+        "predicate": "has status",
+        "object": "Valid",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F70",
+        "subject": "Sale from Attorney of Mst. Zaitoon Begum to Nazar Hussain",
+        "predicate": "has status",
+        "object": "Valid",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F85",
+        "subject": "2002 SCMR 1801",
+        "predicate": "main point",
+        "object": "Transactions with illiterate pardanashin women demand extreme caution; absence of close male relatives at execution plus a relative as beneficiary strongly supports a presumption of fraud.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F87",
+        "subject": "Illiterate pardanashin lady (predecessor of respondents)",
+        "predicate": "is pardanashin",
+        "object": "true",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F91",
+        "subject": "Power Of Attorney from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad",
+        "predicate": "court note",
+        "object": "No husband or sons present at execution; beneficiary of the sale was the lady's own brother.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F116",
+        "subject": "Sale from Attorney (petitioners' side) to Real brother of the attorney",
+        "predicate": "court note",
+        "object": "Attorney transferred the property to his own real brother.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F122",
+        "subject": "Power Of Attorney from Muhammad Ramzan to Attorney (petitioners' side)",
+        "predicate": "court note",
+        "object": "Thumb impressions obtained on blank papers on the pretext of land redemption; certified copy from Registrar's office contained no power to sell; thumb impressions irregular.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F144",
+        "subject": "Power Of Attorney from Mst. Zaitoon Begum to Attorney of Mst. Zaitoon Begum",
+        "predicate": "court note",
+        "object": "Execution admitted before the Sub-Registrar; plaintiff took mutually inconsistent stances; fraud not proved.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F150",
+        "subject": "Sale from Attorney of Mst. Zaitoon Begum to Nazar Hussain",
+        "predicate": "receiver relation",
+        "object": "unrelated bona fide purchaser",
+        "kind": "explicit",
+        "why": ""
+      }
+    ]
+  },
+  "CQ10": {
+    "question": "Who were the parties in the cases where Justice Shafiur Rahman was on the bench?",
+    "answer": "In the cases where Justice Shafiur Rahman was on the bench, the parties were:\n\n1. In the case reported as 1987 SCMR 1618, the parties were Hakim Ghulam Rasul (appellant) and Karam Hussain Shah (respondent) [F1, F2, F3, F63, F64, F66]. \n2. In the case reported as 1993 SCMR 2018, the parties were Fazal Muhammad Bhatti (appellant) and Mst. Saeeda Akhtar (respondent) [F92, F93, F94, F110, F111, F113].",
+    "cases": [
+      "1987 SCMR 1618",
+      "1993 SCMR 2018"
+    ],
+    "used": [
+      {
+        "id": "F1",
+        "subject": "Justice Shafiur Rahman",
+        "predicate": "sat on",
+        "object": "1987 SCMR 1618",
+        "kind": "inferred",
+        "why": "inverse of hasJudge"
+      },
+      {
+        "id": "F2",
+        "subject": "1987 SCMR 1618",
+        "predicate": "has party",
+        "object": "Hakim Ghulam Rasul",
+        "kind": "inferred",
+        "why": "hasAppellant / hasRespondent are sub-properties of hasParty"
+      },
+      {
+        "id": "F3",
+        "subject": "1987 SCMR 1618",
+        "predicate": "has party",
+        "object": "Karam Hussain Shah",
+        "kind": "inferred",
+        "why": "hasAppellant / hasRespondent are sub-properties of hasParty"
+      },
+      {
+        "id": "F63",
+        "subject": "1987 SCMR 1618",
+        "predicate": "has appellant",
+        "object": "Hakim Ghulam Rasul",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F64",
+        "subject": "1987 SCMR 1618",
+        "predicate": "has respondent",
+        "object": "Karam Hussain Shah",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F66",
+        "subject": "1987 SCMR 1618",
+        "predicate": "has judge",
+        "object": "Justice Shafiur Rahman",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F92",
+        "subject": "Justice Shafiur Rahman",
+        "predicate": "sat on",
+        "object": "1993 SCMR 2018",
+        "kind": "inferred",
+        "why": "inverse of hasJudge"
+      },
+      {
+        "id": "F93",
+        "subject": "1993 SCMR 2018",
+        "predicate": "has party",
+        "object": "Mst. Saeeda Akhtar",
+        "kind": "inferred",
+        "why": "hasAppellant / hasRespondent are sub-properties of hasParty"
+      },
+      {
+        "id": "F94",
+        "subject": "1993 SCMR 2018",
+        "predicate": "has party",
+        "object": "Fazal Muhammad Bhatti",
+        "kind": "inferred",
+        "why": "hasAppellant / hasRespondent are sub-properties of hasParty"
+      },
+      {
+        "id": "F110",
+        "subject": "1993 SCMR 2018",
+        "predicate": "has appellant",
+        "object": "Fazal Muhammad Bhatti",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F111",
+        "subject": "1993 SCMR 2018",
+        "predicate": "has respondent",
+        "object": "Mst. Saeeda Akhtar",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F113",
+        "subject": "1993 SCMR 2018",
+        "predicate": "has judge",
+        "object": "Justice Shafiur Rahman",
+        "kind": "explicit",
+        "why": ""
+      }
+    ]
+  },
+  "CQ11": {
+    "question": "Which Khasra numbers were allotted to Faqiria, how big was each plot, and who bought them later?",
+    "answer": "Faqiria was allotted the following Khasra numbers in village Khokharke:\n* **Khasra No. 681/108/1/2**, measuring 4 Marlas [F98, F133, F134].\n* **Khasra No. 736/257**, measuring 15 Marlas [F99, F110, F111].\n* **Khasra No. 737/257**, measuring 15 Marlas [F100, F117, F118].\n* **Khasra No. 856/544/502/3**, measuring 4.5 Marlas [F101, F126, F127].\n\nThese plots were later bought by Hakim Ghulam Rasul from Farid (who had inherited them as Faqiria's sole heir) via a sale mutation attested on May 19, 1959 [F5, F87, F93, F94, F104].",
+    "cases": [
+      "1987 SCMR 1618"
+    ],
+    "used": [
+      {
+        "id": "F5",
+        "subject": "1987 SCMR 1618",
+        "predicate": "has transaction",
+        "object": "Sale from Farid to Hakim Ghulam Rasul",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F87",
+        "subject": "Sale from Farid to Hakim Ghulam Rasul",
+        "predicate": "from person",
+        "object": "Farid",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F93",
+        "subject": "Sale from Farid to Hakim Ghulam Rasul",
+        "predicate": "document type",
+        "object": "Sale mutation",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F94",
+        "subject": "Sale from Farid to Hakim Ghulam Rasul",
+        "predicate": "transaction date",
+        "object": "1959-05-19",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F98",
+        "subject": "Allotment from Settlement authorities to Faqiria",
+        "predicate": "transaction of",
+        "object": "Khasra No. 681/108/1/2, village Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F99",
+        "subject": "Allotment from Settlement authorities to Faqiria",
+        "predicate": "transaction of",
+        "object": "Khasra No. 736/257, village Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F100",
+        "subject": "Allotment from Settlement authorities to Faqiria",
+        "predicate": "transaction of",
+        "object": "Khasra No. 737/257, village Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F101",
+        "subject": "Allotment from Settlement authorities to Faqiria",
+        "predicate": "transaction of",
+        "object": "Khasra No. 856/544/502/3, village Khokharke",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F104",
+        "subject": "Allotment from Settlement authorities to Faqiria",
+        "predicate": "court note",
+        "object": "Allotted 6-2-1959, confirmed 7-3-1959; inherited by sole heir Farid.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F110",
+        "subject": "Khasra No. 736/257, village Khokharke",
+        "predicate": "Khasra number",
+        "object": "736/257",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F111",
+        "subject": "Khasra No. 736/257, village Khokharke",
+        "predicate": "area",
+        "object": "15 Marlas",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F117",
+        "subject": "Khasra No. 737/257, village Khokharke",
+        "predicate": "Khasra number",
+        "object": "737/257",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F118",
+        "subject": "Khasra No. 737/257, village Khokharke",
+        "predicate": "area",
+        "object": "15 Marlas",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F126",
+        "subject": "Khasra No. 856/544/502/3, village Khokharke",
+        "predicate": "Khasra number",
+        "object": "856/544/502/3",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F127",
+        "subject": "Khasra No. 856/544/502/3, village Khokharke",
+        "predicate": "area",
+        "object": "4.5 Marlas",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F133",
+        "subject": "Khasra No. 681/108/1/2, village Khokharke",
+        "predicate": "Khasra number",
+        "object": "681/108/1/2",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F134",
+        "subject": "Khasra No. 681/108/1/2, village Khokharke",
+        "predicate": "area",
+        "object": "4 Marlas",
+        "kind": "explicit",
+        "why": ""
+      }
+    ]
+  },
+  "CQ14": {
+    "question": "Who received property with a fraud warning sign, either from a pardanashin woman or from an attorney who had no power to sell?",
+    "answer": "Ghulam Muhammad received inherited land from an illiterate pardanashin woman in a transaction held to be fraudulent [F3, F6, F11, F14]. Additionally, the real brother of an attorney received property under a disputed power of attorney where the attorney had no power to sell and the transaction was declared fraudulent and void [F37, F39, F42, F43, F53].",
+    "cases": [
+      "2002 SCMR 1801",
+      "2008 SCMR 1199",
+      "2014 SCMR 1469"
+    ],
+    "used": [
+      {
+        "id": "F3",
+        "subject": "2002 SCMR 1801",
+        "predicate": "outcome",
+        "object": "Leave refused; power of attorney and sale to the lady's brother held fraudulent",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F6",
+        "subject": "2002 SCMR 1801",
+        "predicate": "has transaction",
+        "object": "Power Of Attorney from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F11",
+        "subject": "Power Of Attorney from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad",
+        "predicate": "transaction of",
+        "object": "Inherited land of an illiterate pardanashin lady",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F14",
+        "subject": "2002 SCMR 1801",
+        "predicate": "has transaction",
+        "object": "Sale from Illiterate pardanashin lady (predecessor of respondents) to Ghulam Muhammad",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F37",
+        "subject": "2008 SCMR 1199",
+        "predicate": "main point",
+        "object": "A sale by an attorney under a power of attorney obtained by fraud and conferring no power to sell - especially a transfer to the attorney's own relative - is void.",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F39",
+        "subject": "2008 SCMR 1199",
+        "predicate": "has transaction",
+        "object": "Sale from Attorney (petitioners' side) to Real brother of the attorney",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F42",
+        "subject": "Sale from Attorney (petitioners' side) to Real brother of the attorney",
+        "predicate": "to person",
+        "object": "Real brother of the attorney",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F43",
+        "subject": "Sale from Attorney (petitioners' side) to Real brother of the attorney",
+        "predicate": "transaction of",
+        "object": "Land of the respondents sold under the disputed power of attorney",
+        "kind": "explicit",
+        "why": ""
+      },
+      {
+        "id": "F53",
+        "subject": "Power Of Attorney from Muhammad Ramzan to Attorney (petitioners' side)",
+        "predicate": "can sell",
+        "object": "false",
+        "kind": "explicit",
+        "why": ""
+      }
+    ]
+  }
+}

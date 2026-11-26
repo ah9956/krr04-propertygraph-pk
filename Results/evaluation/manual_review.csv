@@ -1,0 +1,11 @@
+CQ,LLM only correct? (checked by us),LLM only notes,KG-grounded correct? (checked by us),KG-grounded notes
+CQ1,no,"Names 3 other cases (2005 SCMR 926, PLD 1994 SC 435, PLD 1974 SC 333) that are not in our graph and does not name 2003 SCMR 41 or 2016 SCMR 662.",yes,Names both cases and the reason (no delivery of possession). 14 facts cited.
+CQ2,yes,"Gets the legal point right (different Khasra, so no Res Judicata) but gives an unsupported citation (PLD 2021 SC 85) and does not name 1987 SCMR 1618.",yes,"Same answer, backed by the 1963 decision covering only 736/257 and the inferred notBarredBy fact."
+CQ3,no,Invents the holding: says the land was evacuee trust property and the allotment was set aside. The Court actually upheld a remand.,yes,"Correct: claimed Ghair Mumkin house, Section 10 only covers agricultural land, never examined, remand upheld. Auto check gave 75% only because it wrote 'had never been examined'."
+CQ4,no,"Says it has no access to our data, then cites 2 cases not in our graph.",yes,"Correct counts: gift 6 cases (4 void or not proved), Khasra 3 (2), power of attorney 3 (4). One fact number points to the transaction instead of its status."
+CQ5,no,"Cannot know our collection; names other judges (Saqib Nisar, Gulzar Ahmed and others) instead.",yes,"Rana Bhagwandas and Shafiur Rahman, with the cases for each."
+CQ6,no,Generic answer about Punjab districts; 3 citations not in our graph.,yes,"Lists all 13 properties with district and village, and says where the village is missing from the data."
+CQ7,no,Lists general warning signs but no actual case or result; 2 citations not in our graph.,yes,All three cases with the right result and the warning signs the Court noted.
+CQ10,no,Lists 4 different cases with parties not in our graph; one citation is malformed (PL2 1987 SC 453).,yes,"Both cases and all 4 parties, using the inferred satOn and hasParty facts."
+CQ11,no,Says it has no access to revenue records; cites 2022 SCMR 1389.,yes,"All 4 Khasra numbers with sizes, and the later sale by Farid to Hakim Ghulam Rasul."
+CQ14,no,General law on pardanashin women; 2 citations not in our graph.,partly,Finds Ghulam Muhammad (2002) and the attorney's brother (2008) but misses the attorney of Mst. Zaitoon Begum (2014).
