@@ -1,0 +1,25 @@
+case,relation,suggested target,hybrid score,rule score
+1987 SCMR 1618,pg:discussesPrinciple,Fraud and misrepresentation,0.501,0.5
+1987 SCMR 1618,pg:appliesSection,"Section 2(3), Land Settlement Act 1958",0.501,0.5
+1993 SCMR 2018,pg:discussesPrinciple,Mutation procedure under the Land Revenue Act,0.801,0.8
+1993 SCMR 2018,pg:appliesSection,"Section 42, Land Revenue Act 1967",0.402,0.4
+1994 SCMR 456,pg:discussesPrinciple,Fraud and misrepresentation,0.501,0.5
+1994 SCMR 456,pg:appliesSection,"Section 10, Land Settlement Act 1958",1.002,1.0
+2000 SCMR 1021,pg:discussesPrinciple,Delivery of possession (qabza) in gifts,0.602,0.6
+2000 SCMR 1021,pg:appliesSection,"Section 42, Land Revenue Act 1967",0.403,0.4
+2002 SCMR 1801,pg:discussesPrinciple,Protection of bona fide purchaser for value,0.376,0.375
+2002 SCMR 1801,pg:appliesSection,"Section 12(2), CPC",0.376,0.375
+2003 SCMR 41,pg:discussesPrinciple,Marz-ul-Maut (death-illness gift),0.401,0.4
+2003 SCMR 41,pg:appliesSection,"Section 42, Land Revenue Act 1967",0.402,0.4
+2005 SCMR 911,pg:discussesPrinciple,Delivery of possession (qabza) in gifts,0.602,0.6
+2005 SCMR 911,pg:appliesSection,"Section 96, CPC",0.401,0.4
+2006 SCMR 562,pg:discussesPrinciple,Laches (delay),0.35,0.35
+2006 SCMR 562,pg:appliesSection,"Section 11, Land Settlement Act 1958",0.702,0.7
+2008 SCMR 1199,pg:discussesPrinciple,Protection of illiterate / pardanashin women,0.836,0.833
+2008 SCMR 1199,pg:appliesSection,"Section 12(2), CPC",0.417,0.417
+2014 SCMR 1469,pg:discussesPrinciple,Burden of proof on the beneficiary of a transaction,0.502,0.5
+2014 SCMR 1469,pg:appliesSection,"Section 42, Land Revenue Act 1967",0.127,0.125
+2016 SCMR 662,pg:discussesPrinciple,Mutation procedure under the Land Revenue Act,0.801,0.8
+2016 SCMR 662,pg:appliesSection,"Section 42, Land Revenue Act 1967",0.402,0.4
+2020 SCMR 276,pg:discussesPrinciple,Delivery of possession (qabza) in gifts,0.515,0.514
+2020 SCMR 276,pg:appliesSection,"Section 42(7), Land Revenue Act 1967",0.345,0.343

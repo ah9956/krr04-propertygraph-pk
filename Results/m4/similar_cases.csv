@@ -1,0 +1,37 @@
+case,similar case,hybrid score,TransE cosine,Jaccard,shared principles/sections/type
+1987 SCMR 1618,1994 SCMR 456,0.423,0.446,0.4,"Classification of land (agricultural vs Ghair Mumkin); Khasra (plot number) and evacuee land dispute; Section 11, Land Settlement Act 1958; Settlement of evacuee property / allotment"
+1987 SCMR 1618,2006 SCMR 562,0.373,0.346,0.4,"Classification of land (agricultural vs Ghair Mumkin); Khasra (plot number) and evacuee land dispute; Section 10, Land Settlement Act 1958; Settlement of evacuee property / allotment"
+1987 SCMR 1618,1993 SCMR 2018,0.203,0.406,0.0,
+1993 SCMR 2018,2003 SCMR 41,0.386,0.396,0.375,"Delivery of possession (qabza) in gifts; Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute"
+1993 SCMR 2018,2005 SCMR 911,0.361,0.39,0.333,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Marz-ul-Maut (death-illness gift)"
+1993 SCMR 2018,2016 SCMR 662,0.328,0.407,0.25,"Delivery of possession (qabza) in gifts; Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute"
+1994 SCMR 456,1987 SCMR 1618,0.423,0.446,0.4,"Classification of land (agricultural vs Ghair Mumkin); Khasra (plot number) and evacuee land dispute; Section 11, Land Settlement Act 1958; Settlement of evacuee property / allotment"
+1994 SCMR 456,2006 SCMR 562,0.385,0.437,0.333,Classification of land (agricultural vs Ghair Mumkin); Khasra (plot number) and evacuee land dispute; Settlement of evacuee property / allotment
+1994 SCMR 456,2008 SCMR 1199,0.165,0.33,0.0,
+2000 SCMR 1021,2005 SCMR 911,0.382,0.364,0.4,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Mutation procedure under the Land Revenue Act; Section 42(7), Land Revenue Act 1967"
+2000 SCMR 1021,2003 SCMR 41,0.377,0.453,0.3,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Mutation procedure under the Land Revenue Act"
+2000 SCMR 1021,2020 SCMR 276,0.278,0.324,0.231,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Mutation procedure under the Land Revenue Act"
+2002 SCMR 1801,2014 SCMR 1469,0.511,0.45,0.571,Deference to concurrent findings of fact; Fraud and misrepresentation; Power of attorney fraud dispute; Protection of illiterate / pardanashin women
+2002 SCMR 1801,2008 SCMR 1199,0.421,0.414,0.429,Deference to concurrent findings of fact; Fraud and misrepresentation; Power of attorney fraud dispute
+2002 SCMR 1801,2020 SCMR 276,0.284,0.402,0.167,Burden of proof on the beneficiary of a transaction; Protection of illiterate / pardanashin women
+2003 SCMR 41,1993 SCMR 2018,0.386,0.396,0.375,"Delivery of possession (qabza) in gifts; Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute"
+2003 SCMR 41,2000 SCMR 1021,0.377,0.453,0.3,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Mutation procedure under the Land Revenue Act"
+2003 SCMR 41,2005 SCMR 911,0.344,0.388,0.3,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Mutation procedure under the Land Revenue Act"
+2005 SCMR 911,2000 SCMR 1021,0.382,0.364,0.4,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Mutation procedure under the Land Revenue Act; Section 42(7), Land Revenue Act 1967"
+2005 SCMR 911,2020 SCMR 276,0.361,0.39,0.333,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Mutation procedure under the Land Revenue Act; Section 42, Land Revenue Act 1967"
+2005 SCMR 911,1993 SCMR 2018,0.361,0.39,0.333,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Marz-ul-Maut (death-illness gift)"
+2006 SCMR 562,1994 SCMR 456,0.385,0.437,0.333,Classification of land (agricultural vs Ghair Mumkin); Khasra (plot number) and evacuee land dispute; Settlement of evacuee property / allotment
+2006 SCMR 562,1987 SCMR 1618,0.373,0.346,0.4,"Classification of land (agricultural vs Ghair Mumkin); Khasra (plot number) and evacuee land dispute; Section 10, Land Settlement Act 1958; Settlement of evacuee property / allotment"
+2006 SCMR 562,2002 SCMR 1801,0.276,0.451,0.1,Fraud and misrepresentation
+2008 SCMR 1199,2014 SCMR 1469,0.425,0.475,0.375,Deference to concurrent findings of fact; Fraud and misrepresentation; Power of attorney fraud dispute
+2008 SCMR 1199,2002 SCMR 1801,0.421,0.414,0.429,Deference to concurrent findings of fact; Fraud and misrepresentation; Power of attorney fraud dispute
+2008 SCMR 1199,2006 SCMR 562,0.209,0.319,0.1,Fraud and misrepresentation
+2014 SCMR 1469,2002 SCMR 1801,0.511,0.45,0.571,Deference to concurrent findings of fact; Fraud and misrepresentation; Power of attorney fraud dispute; Protection of illiterate / pardanashin women
+2014 SCMR 1469,2008 SCMR 1199,0.425,0.475,0.375,Deference to concurrent findings of fact; Fraud and misrepresentation; Power of attorney fraud dispute
+2014 SCMR 1469,2020 SCMR 276,0.225,0.379,0.071,Protection of illiterate / pardanashin women
+2016 SCMR 662,1993 SCMR 2018,0.328,0.407,0.25,"Delivery of possession (qabza) in gifts; Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute"
+2016 SCMR 662,2003 SCMR 41,0.314,0.396,0.231,"Delivery of possession (qabza) in gifts; Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute"
+2016 SCMR 662,2000 SCMR 1021,0.261,0.307,0.214,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Section 96, CPC"
+2020 SCMR 276,2005 SCMR 911,0.361,0.39,0.333,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Mutation procedure under the Land Revenue Act; Section 42, Land Revenue Act 1967"
+2020 SCMR 276,2002 SCMR 1801,0.284,0.402,0.167,Burden of proof on the beneficiary of a transaction; Protection of illiterate / pardanashin women
+2020 SCMR 276,2000 SCMR 1021,0.278,0.324,0.231,"Essentials of a valid Hiba (offer, acceptance, delivery of possession); Gift (Hiba) dispute; Mutation procedure under the Land Revenue Act"

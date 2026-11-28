@@ -1,0 +1,416 @@
+{
+  "1987 SCMR 1618": [
+    {
+      "case": "1994 SCMR 456",
+      "score": 0.423,
+      "transe_cosine": 0.446,
+      "jaccard": 0.4,
+      "shared": [
+        "Classification of land (agricultural vs Ghair Mumkin)",
+        "Khasra (plot number) and evacuee land dispute",
+        "Section 11, Land Settlement Act 1958",
+        "Settlement of evacuee property / allotment"
+      ]
+    },
+    {
+      "case": "2006 SCMR 562",
+      "score": 0.373,
+      "transe_cosine": 0.346,
+      "jaccard": 0.4,
+      "shared": [
+        "Classification of land (agricultural vs Ghair Mumkin)",
+        "Khasra (plot number) and evacuee land dispute",
+        "Section 10, Land Settlement Act 1958",
+        "Settlement of evacuee property / allotment"
+      ]
+    },
+    {
+      "case": "1993 SCMR 2018",
+      "score": 0.203,
+      "transe_cosine": 0.406,
+      "jaccard": 0.0,
+      "shared": []
+    }
+  ],
+  "1993 SCMR 2018": [
+    {
+      "case": "2003 SCMR 41",
+      "score": 0.386,
+      "transe_cosine": 0.396,
+      "jaccard": 0.375,
+      "shared": [
+        "Delivery of possession (qabza) in gifts",
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute"
+      ]
+    },
+    {
+      "case": "2005 SCMR 911",
+      "score": 0.361,
+      "transe_cosine": 0.39,
+      "jaccard": 0.333,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Marz-ul-Maut (death-illness gift)"
+      ]
+    },
+    {
+      "case": "2016 SCMR 662",
+      "score": 0.328,
+      "transe_cosine": 0.407,
+      "jaccard": 0.25,
+      "shared": [
+        "Delivery of possession (qabza) in gifts",
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute"
+      ]
+    }
+  ],
+  "1994 SCMR 456": [
+    {
+      "case": "1987 SCMR 1618",
+      "score": 0.423,
+      "transe_cosine": 0.446,
+      "jaccard": 0.4,
+      "shared": [
+        "Classification of land (agricultural vs Ghair Mumkin)",
+        "Khasra (plot number) and evacuee land dispute",
+        "Section 11, Land Settlement Act 1958",
+        "Settlement of evacuee property / allotment"
+      ]
+    },
+    {
+      "case": "2006 SCMR 562",
+      "score": 0.385,
+      "transe_cosine": 0.437,
+      "jaccard": 0.333,
+      "shared": [
+        "Classification of land (agricultural vs Ghair Mumkin)",
+        "Khasra (plot number) and evacuee land dispute",
+        "Settlement of evacuee property / allotment"
+      ]
+    },
+    {
+      "case": "2008 SCMR 1199",
+      "score": 0.165,
+      "transe_cosine": 0.33,
+      "jaccard": 0.0,
+      "shared": []
+    }
+  ],
+  "2000 SCMR 1021": [
+    {
+      "case": "2005 SCMR 911",
+      "score": 0.382,
+      "transe_cosine": 0.364,
+      "jaccard": 0.4,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Mutation procedure under the Land Revenue Act",
+        "Section 42(7), Land Revenue Act 1967"
+      ]
+    },
+    {
+      "case": "2003 SCMR 41",
+      "score": 0.377,
+      "transe_cosine": 0.453,
+      "jaccard": 0.3,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Mutation procedure under the Land Revenue Act"
+      ]
+    },
+    {
+      "case": "2020 SCMR 276",
+      "score": 0.278,
+      "transe_cosine": 0.324,
+      "jaccard": 0.231,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Mutation procedure under the Land Revenue Act"
+      ]
+    }
+  ],
+  "2002 SCMR 1801": [
+    {
+      "case": "2014 SCMR 1469",
+      "score": 0.511,
+      "transe_cosine": 0.45,
+      "jaccard": 0.571,
+      "shared": [
+        "Deference to concurrent findings of fact",
+        "Fraud and misrepresentation",
+        "Power of attorney fraud dispute",
+        "Protection of illiterate / pardanashin women"
+      ]
+    },
+    {
+      "case": "2008 SCMR 1199",
+      "score": 0.421,
+      "transe_cosine": 0.414,
+      "jaccard": 0.429,
+      "shared": [
+        "Deference to concurrent findings of fact",
+        "Fraud and misrepresentation",
+        "Power of attorney fraud dispute"
+      ]
+    },
+    {
+      "case": "2020 SCMR 276",
+      "score": 0.284,
+      "transe_cosine": 0.402,
+      "jaccard": 0.167,
+      "shared": [
+        "Burden of proof on the beneficiary of a transaction",
+        "Protection of illiterate / pardanashin women"
+      ]
+    }
+  ],
+  "2003 SCMR 41": [
+    {
+      "case": "1993 SCMR 2018",
+      "score": 0.386,
+      "transe_cosine": 0.396,
+      "jaccard": 0.375,
+      "shared": [
+        "Delivery of possession (qabza) in gifts",
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute"
+      ]
+    },
+    {
+      "case": "2000 SCMR 1021",
+      "score": 0.377,
+      "transe_cosine": 0.453,
+      "jaccard": 0.3,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Mutation procedure under the Land Revenue Act"
+      ]
+    },
+    {
+      "case": "2005 SCMR 911",
+      "score": 0.344,
+      "transe_cosine": 0.388,
+      "jaccard": 0.3,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Mutation procedure under the Land Revenue Act"
+      ]
+    }
+  ],
+  "2005 SCMR 911": [
+    {
+      "case": "2000 SCMR 1021",
+      "score": 0.382,
+      "transe_cosine": 0.364,
+      "jaccard": 0.4,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Mutation procedure under the Land Revenue Act",
+        "Section 42(7), Land Revenue Act 1967"
+      ]
+    },
+    {
+      "case": "2020 SCMR 276",
+      "score": 0.361,
+      "transe_cosine": 0.39,
+      "jaccard": 0.333,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Mutation procedure under the Land Revenue Act",
+        "Section 42, Land Revenue Act 1967"
+      ]
+    },
+    {
+      "case": "1993 SCMR 2018",
+      "score": 0.361,
+      "transe_cosine": 0.39,
+      "jaccard": 0.333,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Marz-ul-Maut (death-illness gift)"
+      ]
+    }
+  ],
+  "2006 SCMR 562": [
+    {
+      "case": "1994 SCMR 456",
+      "score": 0.385,
+      "transe_cosine": 0.437,
+      "jaccard": 0.333,
+      "shared": [
+        "Classification of land (agricultural vs Ghair Mumkin)",
+        "Khasra (plot number) and evacuee land dispute",
+        "Settlement of evacuee property / allotment"
+      ]
+    },
+    {
+      "case": "1987 SCMR 1618",
+      "score": 0.373,
+      "transe_cosine": 0.346,
+      "jaccard": 0.4,
+      "shared": [
+        "Classification of land (agricultural vs Ghair Mumkin)",
+        "Khasra (plot number) and evacuee land dispute",
+        "Section 10, Land Settlement Act 1958",
+        "Settlement of evacuee property / allotment"
+      ]
+    },
+    {
+      "case": "2002 SCMR 1801",
+      "score": 0.276,
+      "transe_cosine": 0.451,
+      "jaccard": 0.1,
+      "shared": [
+        "Fraud and misrepresentation"
+      ]
+    }
+  ],
+  "2008 SCMR 1199": [
+    {
+      "case": "2014 SCMR 1469",
+      "score": 0.425,
+      "transe_cosine": 0.475,
+      "jaccard": 0.375,
+      "shared": [
+        "Deference to concurrent findings of fact",
+        "Fraud and misrepresentation",
+        "Power of attorney fraud dispute"
+      ]
+    },
+    {
+      "case": "2002 SCMR 1801",
+      "score": 0.421,
+      "transe_cosine": 0.414,
+      "jaccard": 0.429,
+      "shared": [
+        "Deference to concurrent findings of fact",
+        "Fraud and misrepresentation",
+        "Power of attorney fraud dispute"
+      ]
+    },
+    {
+      "case": "2006 SCMR 562",
+      "score": 0.209,
+      "transe_cosine": 0.319,
+      "jaccard": 0.1,
+      "shared": [
+        "Fraud and misrepresentation"
+      ]
+    }
+  ],
+  "2014 SCMR 1469": [
+    {
+      "case": "2002 SCMR 1801",
+      "score": 0.511,
+      "transe_cosine": 0.45,
+      "jaccard": 0.571,
+      "shared": [
+        "Deference to concurrent findings of fact",
+        "Fraud and misrepresentation",
+        "Power of attorney fraud dispute",
+        "Protection of illiterate / pardanashin women"
+      ]
+    },
+    {
+      "case": "2008 SCMR 1199",
+      "score": 0.425,
+      "transe_cosine": 0.475,
+      "jaccard": 0.375,
+      "shared": [
+        "Deference to concurrent findings of fact",
+        "Fraud and misrepresentation",
+        "Power of attorney fraud dispute"
+      ]
+    },
+    {
+      "case": "2020 SCMR 276",
+      "score": 0.225,
+      "transe_cosine": 0.379,
+      "jaccard": 0.071,
+      "shared": [
+        "Protection of illiterate / pardanashin women"
+      ]
+    }
+  ],
+  "2016 SCMR 662": [
+    {
+      "case": "1993 SCMR 2018",
+      "score": 0.328,
+      "transe_cosine": 0.407,
+      "jaccard": 0.25,
+      "shared": [
+        "Delivery of possession (qabza) in gifts",
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute"
+      ]
+    },
+    {
+      "case": "2003 SCMR 41",
+      "score": 0.314,
+      "transe_cosine": 0.396,
+      "jaccard": 0.231,
+      "shared": [
+        "Delivery of possession (qabza) in gifts",
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute"
+      ]
+    },
+    {
+      "case": "2000 SCMR 1021",
+      "score": 0.261,
+      "transe_cosine": 0.307,
+      "jaccard": 0.214,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Section 96, CPC"
+      ]
+    }
+  ],
+  "2020 SCMR 276": [
+    {
+      "case": "2005 SCMR 911",
+      "score": 0.361,
+      "transe_cosine": 0.39,
+      "jaccard": 0.333,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Mutation procedure under the Land Revenue Act",
+        "Section 42, Land Revenue Act 1967"
+      ]
+    },
+    {
+      "case": "2002 SCMR 1801",
+      "score": 0.284,
+      "transe_cosine": 0.402,
+      "jaccard": 0.167,
+      "shared": [
+        "Burden of proof on the beneficiary of a transaction",
+        "Protection of illiterate / pardanashin women"
+      ]
+    },
+    {
+      "case": "2000 SCMR 1021",
+      "score": 0.278,
+      "transe_cosine": 0.324,
+      "jaccard": 0.231,
+      "shared": [
+        "Essentials of a valid Hiba (offer, acceptance, delivery of possession)",
+        "Gift (Hiba) dispute",
+        "Mutation procedure under the Land Revenue Act"
+      ]
+    }
+  ]
+}
